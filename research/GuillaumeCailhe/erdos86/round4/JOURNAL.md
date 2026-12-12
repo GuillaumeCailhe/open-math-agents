@@ -1,0 +1,15 @@
+# Round4 upper86 journal
+
+Objective: a general upper argument toward asymptotic density 1/2, outside the construction families already ruled out. Success requires a proved general inequality, or an exact witness rejecting a stated hypothesis. Numerical optimality alone is insufficient.
+
+Baseline: primary arXiv:2611.27284v2 reports <0.59088405. Best general upper bound in this investigation: unchanged. Latest validated outputs: a Q4 counterexample, a rational Q3 relaxation witness, and elementary invariant-limit diagnostics.
+
+1. Read the primary paper and its certificate proof/README. Separated base score from exceptional-type charge. Exact arithmetic shows the exceptional correction costs only about 0.00000405; removing it cannot close the approximately 0.09088 gap. The complete certificate archive was not replayed.
+2. Derived square defect identity and normalized variance form. Hypothesis: maximality and density above half might imply D<=0. Exhaustive Q3 search gave no counterexample, so moved to unrestricted Q4 MILP rather than treating absence as proof.
+3. Q4 search found 18-edge maximal C4-free graph with D=2, verified in integer arithmetic. Reject the hypothesis. Numerical solver optimum 2 is not used as an exact upper bound. Aborted the planned Q5/Q6 searches because one counterexample settles the hypothesis.
+4. Exhausted 2902 legal Q3 masks, extracting degree moments. Rational mixture at p=3/5 validates an obstruction to all arguments based solely on these three moments and the Q3 moment hull. Numerical relaxation optimization was not promoted to a proof. This identifies a plateau: add compatibility/flags rather than repeating unrooted moments.
+5. Independently verified all saved substantive finite claims using `verify_diagnostics.py` (stdlib, PASS). Corrected the misleading initially rounded phrase B/D0 “exactly .59088”: it differs by about -1.064e-17.
+6. Investigated parent's invariant-limit suggestion. Proved compactness equivalence to the original asymptotic question, located Austin's primary cube-exchangeability obstruction, and supplied an invariant C4-free random-law counterexample to deterministic star parameter. No general representation theorem or independence assumption is used.
+
+Next useful question: identify a translation-compatible relation between neighbouring star parameters and edge-rooted extension laws that rules out the rational p=.6 moment witness. Merely naming exchangeability, reusing the scalar moments, or minimizing the existing rare charge would not constitute progress.
+7. Parent proposed safe whole-star switches. The same Q4 graph blocks all improving single-vertex switches. Exhausted its entire 32768-cut orbit: 10658 legal graphs, exact maximum 18 edges, maximizing D values -6..2. A positive-D gauge-optimal graph therefore exists, but this orbit also has nonpositive-D maximizers. Stop adding local-optimality constraints without a new mechanism. Saved exhaustive stdlib `switch_orbit.py` and JSON; no Q5 enumeration.

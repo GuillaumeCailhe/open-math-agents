@@ -1,0 +1,77 @@
+# Research on prize problems — partial results, no prize earned
+
+This is a research draft on GuillaumeCailhe's own fork. It is not a submission
+of a complete solution to the upstream verifier, nor a claim for payment.
+Historical offers do not guarantee payment. New results are checked locally,
+but no external peer-review acceptance or bibliographic priority is claimed.
+
+| Target | Original offer | Result here | Remaining requirement |
+|---|---|---|---|
+| [Erdos86](erdos86/README.md) | $100, original publication verified | Scoped construction barriers; new general-upper-bound diagnostics | Unrestricted asymptotic proof or a fixed positive excess in unbounded dimensions |
+| [Erdos552](erdos552/RESEARCH.md) | $100 for the asymptotic question, original verified | Exact deletion/repair obstruction and conditional projective completion | Resolve the asymptotic minimum-order excess, not a finite Ramsey value |
+| [Shallit9](shallit9/RESEARCH.md) | Personal GBP50 offer in official 2014 slides | All shifts certified for orders 1 through 8192 | One exact integer singular determinant or a proof for all orders |
+
+Erdos payment remains discretionary under the
+[Combinatorics Foundation policy](https://www.combinatoricsfoundation.org/erd%C5%91s-problems),
+including its AI contribution rules. Shallit's original GBP50 amount is
+documented, and the exact four-letter candidate is still unproved in his
+10 December 2026 primary paper; current renewal and detailed claim procedure
+have not been reconfirmed. The Foundation's policy does not apply to it.
+
+## What changed in the latest campaign
+
+Erdos86 changed from template construction to general proof attempts. The
+current primary certificate's base score is already about .59088; its rare
+charge adds only about .00000405, so optimizing that correction cannot reach
+one half. An explicit maximal Q4 graph refutes several sign-defect shortcuts,
+and an exact Q3 mixture prevents an argument based only on the first three
+unrooted degree moments from reaching below .6. Neither is a dense asymptotic
+counterexample. The general problem remains unresolved.
+
+For Erdos552, the cut argument excludes bounded-degree repair of nearby
+polarity seeds as a uniform bounded-excess construction. A geometric completion
+is proved under an explicit clique-deficiency assumption; a verified external
+Cayley48 graph shows why that assumption cannot be silently imposed generally.
+
+For Shallit9, the authors' recent paper reports all shifts through order 4000.
+Our finite-order certificate reaches 8192 by combining an exact modular
+condensation scan with a proved finite-language covering lemma. Three zeros
+modulo one prime were false positives, ruled out by another prime. No integer
+zero was found. An approximately one-hour single-CPU scan toward order32768
+is recorded separately as unfinished; its target is not an achieved result.
+
+## Reproduce the checks
+
+Earlier Erdos86 and the new upper-bound diagnostics have standard-library
+verifiers. The Erdos552 graph checkers use NumPy. Shallit scanning uses NumPy
+and Numba (see its pinned requirements); its integer Bareiss comparisons and
+modular multiplication tests do not rely on floating-point arithmetic.
+
+From this research folder:
+
+```
+python erdos86/round4/verify_diagnostics.py
+python erdos86/round4/switch_orbit.py
+python erdos552/check_independent.py
+python shallit9/check_scan.py
+python shallit9/coverage_certificate.py scan-all-shifts8192-second.json --order 8192
+```
+
+To independently recompute the completed scan, from the `shallit9` folder:
+
+```
+python -m pip install --target vendor -r requirements.txt
+python hankel_scan.py --length 409600 --order 8192 --prime 2147483629 --tag audit8192
+python coverage_certificate.py audit8192.json --order 8192
+```
+
+The approximately one-hour order32768 scan is not needed to recompute the
+already completed order8192 claim. The coverage checker audits the language
+bridge and recorded completion; it does not independently rerun billions of
+residues. No vendor packages or third-party manuscripts are redistributed
+in this research folder. Full-script runs are computational evidence plus the
+written argument, not a Lean proof.
+
+The [private GPT tracking site](https://problemes-primes-guillaume.umberemery8.chatgpt.site)
+separates research, technical authorization, scientific acceptance and payment.
+Its snapshot is updated through publication, not a live multiuser database.

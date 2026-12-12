@@ -1,0 +1,382 @@
+[
+  {
+    "path": "erdos552/cayley48-results.json",
+    "bytes": 2290,
+    "sha256": "7a2f2e111723955c585c141f56598fc9a77b5d69c93945c99b205b893ccb3d39"
+  },
+  {
+    "path": "erdos552/cayley48_check.py",
+    "bytes": 2219,
+    "sha256": "b4a0e83effee8adb4168701f3931a0e4a1c64fd03389081c027dc583ab64aab6"
+  },
+  {
+    "path": "erdos552/check_independent.py",
+    "bytes": 1941,
+    "sha256": "1de9f5bb928aff5f69988307076be29fcf4e4e39e650f34251392c4aecd76376"
+  },
+  {
+    "path": "erdos552/deficiency-results.json",
+    "bytes": 1149,
+    "sha256": "139d2c160e00a3e013c3d83ba9ac12d14d43a6d23781922586aeb7981842b2d6"
+  },
+  {
+    "path": "erdos552/deficiency_geometry.py",
+    "bytes": 3254,
+    "sha256": "9e9209b699b0c3cf65e94c50b127c0575389623573b9201446e5124cf99c00e8"
+  },
+  {
+    "path": "erdos552/independent-results.json",
+    "bytes": 245,
+    "sha256": "e26fb73ad0ef56aad84a9b05106cf7057e84120fd7dac69584a469cb28c6045d"
+  },
+  {
+    "path": "erdos552/interpolation-results.json",
+    "bytes": 79103,
+    "sha256": "3fdd20a10f4fd40da68ef126aecfaf42e20732ea22faf398c19ce474f7e40a80"
+  },
+  {
+    "path": "erdos552/polarity_interpolation.py",
+    "bytes": 3671,
+    "sha256": "4d2392f6525b2ea0862f43c2c10da69f7e672f3ecf1269e7fc365f830912a8c1"
+  },
+  {
+    "path": "erdos552/RESEARCH.md",
+    "bytes": 11017,
+    "sha256": "01ba2d13a38741990424e66b626f0af8951e78901604c87e4ff0652af61223d3"
+  },
+  {
+    "path": "erdos86/check_constant_curvature.py",
+    "bytes": 1900,
+    "sha256": "846d59eb4568976e5ff52662a2c9a4c1643254bf2de3423af9d9be86f0c9b89a"
+  },
+  {
+    "path": "erdos86/constant-curvature-check.json",
+    "bytes": 228,
+    "sha256": "07a19b370bf9198747df393cf8cd00586203286c0dca0662643e4536dd443ab2"
+  },
+  {
+    "path": "erdos86/constant-curvature.md",
+    "bytes": 4446,
+    "sha256": "bd86fc393f3384b9bf824c2c43f16dcb157297287f83ceadcc317883fcf15ff7"
+  },
+  {
+    "path": "erdos86/prefix-exact-certificates.json",
+    "bytes": 14699,
+    "sha256": "534f7b7aafe4307d9c47cc94d11584c334989c0943ddee4cbdb52a67b0362767"
+  },
+  {
+    "path": "erdos86/PROOF-prefix-suffix.md",
+    "bytes": 8178,
+    "sha256": "87beff380d743341f02a8afe266fd8db75aca9623ad8542d2acb2657c1984181"
+  },
+  {
+    "path": "erdos86/README.md",
+    "bytes": 8295,
+    "sha256": "07bc91e285de0006e599bdfe5e107f44c7228936b447a5fd312ece6707ba15ec"
+  },
+  {
+    "path": "erdos86/results.json",
+    "bytes": 11977,
+    "sha256": "7343d58572edc01e12e2749cf3917a1168ea4786993f6976214db871548a79f1"
+  },
+  {
+    "path": "erdos86/round3/automata/extended-results.json",
+    "bytes": 79711,
+    "sha256": "5d63ad2c46e06b545933ad979da5e0115ec7145fe71de8b4e0afa8d612ca6980"
+  },
+  {
+    "path": "erdos86/round3/automata/extended_groups.py",
+    "bytes": 1083,
+    "sha256": "1b8c8d723b5bdb268fd7c256f6a2cd36a68590c4e9755d20f4dfa3084e1c9718"
+  },
+  {
+    "path": "erdos86/round3/automata/independent-verification.json",
+    "bytes": 12301,
+    "sha256": "4cde5e452819d5b6147520151c7f20fa36b51da838151d3689bc094e841b19f2"
+  },
+  {
+    "path": "erdos86/round3/automata/journal.json",
+    "bytes": 1798,
+    "sha256": "03f1c92c435173afc7882149e0a320489851f8c08229c9c8938b268f6adb8079"
+  },
+  {
+    "path": "erdos86/round3/automata/phase-results.json",
+    "bytes": 5320,
+    "sha256": "4d14c0534d16966f0a30e345b7ee43ff6b816dd40e3d9901f02da72525805fef"
+  },
+  {
+    "path": "erdos86/round3/automata/phase_groups.py",
+    "bytes": 656,
+    "sha256": "1666bc4dbfd5c1f3c681b863bcf4cf5fe42fc71c2ee4b3c50ae61de0cf853ebc"
+  },
+  {
+    "path": "erdos86/round3/automata/PROOF-right-zero.md",
+    "bytes": 4590,
+    "sha256": "e1054f00d63ebbf21170578c76041a8f4fbd3e3ca4bbe05e6f645b39091b0323"
+  },
+  {
+    "path": "erdos86/round3/automata/README.md",
+    "bytes": 8698,
+    "sha256": "6ecf62ad9998188f216e93509eea5f811cf117b84760fc648d0411948343b486"
+  },
+  {
+    "path": "erdos86/round3/automata/results.json",
+    "bytes": 60645,
+    "sha256": "f2db319a6d7a5527f25c1efd0d984302c58042f31cda388fa81f09c6b997702d"
+  },
+  {
+    "path": "erdos86/round3/automata/right-zero-certificates.json",
+    "bytes": 5644,
+    "sha256": "539e4010114b7a5b26ba7d0fc18b122de1a638479dc93ca2d53164d8c695cb21"
+  },
+  {
+    "path": "erdos86/round3/automata/search_monoids.py",
+    "bytes": 11155,
+    "sha256": "c18858ba2919ef531ec64e32a05e47a5e3dcbaf25b624ba96caade6ced514f96"
+  },
+  {
+    "path": "erdos86/round3/automata/verify_saved.py",
+    "bytes": 7305,
+    "sha256": "cf1d551c013ecb35ba55c947c7d0041118d4abcf2e9bcbc06d8f48567edeb4d3"
+  },
+  {
+    "path": "erdos86/round3/constructions/block-evaluation.json",
+    "bytes": 1115,
+    "sha256": "fb4e6d705d241737135a7cd844664db0cfd0021bede01e3ba5d85879045aac19"
+  },
+  {
+    "path": "erdos86/round3/constructions/block_attempt.py",
+    "bytes": 2284,
+    "sha256": "bc73155af4fc92dd4026a062924887049e654a4b9c7a5f9489ef6aad1ebbcbd5"
+  },
+  {
+    "path": "erdos86/round3/constructions/check_independent.py",
+    "bytes": 3173,
+    "sha256": "9d4f77fa69ebea7a5c04048b5b8b44d1397105136fb5df7273e7a4c639e24022"
+  },
+  {
+    "path": "erdos86/round3/constructions/evaluate_local.py",
+    "bytes": 2916,
+    "sha256": "58d3bd66802375db5225f7d4dddba81e66c3aea50998b553b45ffe6ee1e69307"
+  },
+  {
+    "path": "erdos86/round3/constructions/independent-check.json",
+    "bytes": 1147,
+    "sha256": "5bbb0a5a6c5bd51666ac58d3e00fa848579ad291dad59e88ff697aa580b92b99"
+  },
+  {
+    "path": "erdos86/round3/constructions/local-evaluation.json",
+    "bytes": 3786,
+    "sha256": "f840c2e860a524ff54f669168e804d13fb92159da0317b580f9effc378de3137"
+  },
+  {
+    "path": "erdos86/round3/constructions/README.md",
+    "bytes": 12695,
+    "sha256": "029f0ba0b0dac3b807bccb61138937aa6f24ad6ce0d78a01b8acf015d818fe87"
+  },
+  {
+    "path": "erdos86/round3/JOURNAL.md",
+    "bytes": 2942,
+    "sha256": "3310879bbd81ce916c7c4d7027edf2e3a97140ca46a7c62508bb0f864d18116f"
+  },
+  {
+    "path": "erdos86/round3/literature/bridges-and-barriers.md",
+    "bytes": 13017,
+    "sha256": "08efddc96134c0f059ee26980f83b0ea41600bfb1091ceef78634f1d323b1955"
+  },
+  {
+    "path": "erdos86/round3/literature/check_lifting.py",
+    "bytes": 3119,
+    "sha256": "04d1796ddca732b826c01a24170f6ac34b9e4e5561b233438ba81affc569a10c"
+  },
+  {
+    "path": "erdos86/round3/literature/checks.json",
+    "bytes": 200,
+    "sha256": "9b88d71085fa29aac654fd1abc4e09ce17cb6aad1c016f9b2113f33516249b43"
+  },
+  {
+    "path": "erdos86/round3/literature/lift-gains.json",
+    "bytes": 520,
+    "sha256": "4daa4bc8d34d0f4bd519ab688f56d763e1bd25be0daeb8221755a43699642854"
+  },
+  {
+    "path": "erdos86/round3/literature/lift-params.json",
+    "bytes": 1381,
+    "sha256": "fe0c00cd3765530c637a607dc411bd523bd9f68da493eab55f36e73a1e5f3bb0"
+  },
+  {
+    "path": "erdos86/round3/literature/matching-experiments.json",
+    "bytes": 7803,
+    "sha256": "7f7f822db1346b9394a058ee4c070003941df54e413bd930171f04396ed8ec15"
+  },
+  {
+    "path": "erdos86/round3/literature/search_matching_invariant.py",
+    "bytes": 3609,
+    "sha256": "02bee7c72b735a9fc05e70dbe57f7211148d9ea0e4716141caa86d6896a809b4"
+  },
+  {
+    "path": "erdos86/round3/manifest.json",
+    "bytes": 4473,
+    "sha256": "286a5d04f14b915eda9c61405a61104a2ab30e3c761d22f41d15807011e549a2"
+  },
+  {
+    "path": "erdos86/round4/D-lemma-results.json",
+    "bytes": 479,
+    "sha256": "010394bd8bdb43884a7ff7d7afed12f2dcb9e685e6da192140f0ef62fded71b5"
+  },
+  {
+    "path": "erdos86/round4/exchangeability.md",
+    "bytes": 3644,
+    "sha256": "b9cd2ae0aa6c141db300f5a17e6e5aefd983654c7fa5bc2e0f6bf77499eaf9b2"
+  },
+  {
+    "path": "erdos86/round4/JOURNAL.md",
+    "bytes": 3022,
+    "sha256": "f351ebf8ee44c75d703d63cdce5487a8bb9ff2c701885e5750ebc9d96723c284"
+  },
+  {
+    "path": "erdos86/round4/local-moment-results.json",
+    "bytes": 874,
+    "sha256": "67f223c921f449829179b0f802aa7cc3e5a9624c38cc3bee48edb2e8a4803e25"
+  },
+  {
+    "path": "erdos86/round4/local_moments.py",
+    "bytes": 5637,
+    "sha256": "68ade6321f035c3daeaba4f3a0fc11f7a36f747a59d86d8630f13416c3e18163"
+  },
+  {
+    "path": "erdos86/round4/README.md",
+    "bytes": 6429,
+    "sha256": "cda3820c44124a4dfd0cce50d4e3707fbbd9173fe6edebeed693a97022fea0d1"
+  },
+  {
+    "path": "erdos86/round4/switch-orbit-results.json",
+    "bytes": 256,
+    "sha256": "38963507fe40ab4a2938fe941ac67051205b6413e34cd45d0548bdac0e748c8e"
+  },
+  {
+    "path": "erdos86/round4/switch_orbit.py",
+    "bytes": 1664,
+    "sha256": "dcf2df22e1c952578fa3a17d4764667736d18b3707583643dad6913347f09dd8"
+  },
+  {
+    "path": "erdos86/round4/test_D_lemma.py",
+    "bytes": 3354,
+    "sha256": "6c39ead43e401884e34d262dc1aa6d3eeff38b1ac8dcbff6be0b46ba35b5198b"
+  },
+  {
+    "path": "erdos86/round4/verify_diagnostics.py",
+    "bytes": 2859,
+    "sha256": "88cd4b75ea023b8c6d203faf4fc33ef6dbb6cc0e144edd7f7aacc49f1b1ff5c1"
+  },
+  {
+    "path": "erdos86/verify_prefix_theorem.py",
+    "bytes": 5968,
+    "sha256": "bace1a9f77d50991e15c282b5154d92ee53162ee05d497fb808a79bb27d1e4af"
+  },
+  {
+    "path": "README.md",
+    "bytes": 4506,
+    "sha256": "64d3d0ad30948a58668d4a6d3607ca5ef861307ddf84261d77b46c8819d49bcf"
+  },
+  {
+    "path": "shallit9/check_scan.py",
+    "bytes": 3031,
+    "sha256": "abdb4c0e8686635e19035d56c7c968ebe81d24f16f927feafdf524639ea3f987"
+  },
+  {
+    "path": "shallit9/cli-guard-check.json",
+    "bytes": 111,
+    "sha256": "34acdce9606b359f305f4dc47094a8e73552e3509578be09061d983357a5a464"
+  },
+  {
+    "path": "shallit9/coverage_certificate.py",
+    "bytes": 1537,
+    "sha256": "0dbfc4393c26b2df622e9bd41fefe9bd70f08c1f1f1ea9dad27782daba1f5b01"
+  },
+  {
+    "path": "shallit9/executed-source-before-cli-patch.json",
+    "bytes": 565,
+    "sha256": "87bd25ab861d15927d8cb3dffedad0054713705ffd2d063331a14263e8452f0d"
+  },
+  {
+    "path": "shallit9/hankel_scan.py",
+    "bytes": 7023,
+    "sha256": "1b5c05600ec509e7ea87065b3f788578dcb27a83c2f59fd7ab4fc7e8dc166f3c"
+  },
+  {
+    "path": "shallit9/hankel_scan_before_cli_guard.py",
+    "bytes": 6941,
+    "sha256": "e5f14624611c19a24210a3e375c055543c5897e620cc7c3f0f665927c42658f9"
+  },
+  {
+    "path": "shallit9/journal.md",
+    "bytes": 4068,
+    "sha256": "d50141592b581a1fdd84be18ee88d18673ccfe1f34c17b784df56bcf6fa14701"
+  },
+  {
+    "path": "shallit9/kernel-constants.json",
+    "bytes": 367,
+    "sha256": "8ec8e13e8ec25a40100e68c358604d7011b8ad38ab4b0b6da7afabc6723eb434"
+  },
+  {
+    "path": "shallit9/kernel-output-maps.json",
+    "bytes": 793,
+    "sha256": "c18222ee11355fd51e481fa825a2e022bae9e7ff3b20259c7ad8f74bb40e259b"
+  },
+  {
+    "path": "shallit9/long-run-snapshot.json",
+    "bytes": 310,
+    "sha256": "f979af7a01f9af6312908db77d2bfee1a60e1457d8fc6773377a4d5fe54fe5f8"
+  },
+  {
+    "path": "shallit9/requirements.txt",
+    "bytes": 47,
+    "sha256": "3dc3792ef4b15a76fe071f4122044fbc23037fa98bccbdc016dd8d0a7578bcf0"
+  },
+  {
+    "path": "shallit9/RESEARCH.md",
+    "bytes": 9722,
+    "sha256": "3810adbe0acb44606a974a009f76250d9bb8b4aacd01280beea6b48b358ab863"
+  },
+  {
+    "path": "shallit9/scan-all-shifts8192-second-coverage.json",
+    "bytes": 672,
+    "sha256": "063a72e57fede6b2f240c33a801f733995a92b9f9a3bf69c8edc6c4c3ca77cb2"
+  },
+  {
+    "path": "shallit9/scan-all-shifts8192-second.json",
+    "bytes": 478,
+    "sha256": "21821cae8b3f2de9b0c598f89d334d243d0b7b2338503b8a236cc1797f3bfd08"
+  },
+  {
+    "path": "shallit9/scan-all-shifts8192.json",
+    "bytes": 566,
+    "sha256": "0aad2e91be27f24b569f71987ebbf3e57e9072e465ac9e75be423f7921b24996"
+  },
+  {
+    "path": "shallit9/scan-checks.json",
+    "bytes": 432,
+    "sha256": "778f5c604ec9c934f7f4607245243c2febf1548788dbb773ebea992df013160b"
+  },
+  {
+    "path": "shallit9/scan-large.json",
+    "bytes": 478,
+    "sha256": "d7dd90dd5c2d207d9473dd1bb6cfb3bf15e78f45f9e8546d0ca99085e0f2070e"
+  },
+  {
+    "path": "shallit9/structural-probe.json",
+    "bytes": 1750,
+    "sha256": "bb5439a32c29afd8614269ca44d8806f9e81f62357d3c7e869df4f4be0303d68"
+  },
+  {
+    "path": "shallit9/structural_probe.py",
+    "bytes": 2567,
+    "sha256": "a75b8c41b3b877a102bd6efa36092821d5bbef60fe13c3b32ae4b74eb0942a5f"
+  },
+  {
+    "path": "shallit9/target.json",
+    "bytes": 2509,
+    "sha256": "fd8599c77c31a0ab3823d192320d3fdbc972c8ca5643df804f315040a955fe10"
+  }
+]

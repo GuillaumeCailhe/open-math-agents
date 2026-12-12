@@ -1,0 +1,19 @@
+# Journal Shallit9 — 12 décembre 2026
+
+Périmètre : `work/prize-round4/third-target/` exclusivement. Aucune communication externe, aucun compte modifié.
+
+1. Recensement des prix réellement documentables. Plusieurs petites offres Erdős reposent seulement sur des témoignages secondaires, d’autres sont déjà réglées. Une recherche de petite prime n’implique pas une faible difficulté.
+2. Cible Shallit9 : PDF original BCTCS2014 téléchargé, offre£50 personnellement vue page35 ; définition avec décalage page32. Fiche `target.json` explicite les conditions personnelles non publiées et l’absence de reconfirmation du paiement.
+3. Lecture de la source arXiv2612.10148v2 du10 décembre2026 : le candidat4lettres reste ouvert ; la construction7/8lettres est distincte. Référence finie actuelle4000 pour tous les shifts et20000 dans le domaine triangulaire. Éviter de refaire seulement les800termes des slides2014.
+4. Implémentation indépendante de condensation modulaire avec inverse de produit par ligne.31bits, pas de débordement64bits ;1CPU priorité BelowNormal.
+5. `scan-large.json` :805322752 cellules non nulles, préfixe65536 ordres≤16384,61.19s. Pas de conclusion sur tous les décalages à ces ordres.
+6. `check_scan.py` :390 comparaisons Bareiss entières31bits,156comparaisons61bits,256comparaisons générateur/automate ; contrôles singulier et faux positif modulaire, tous réussis.
+7. Preuve de couverture des facteurs par les9bigrammes et leur préfixe témoin25. Cette preuve permet tous les shifts à ordre borné, sans limiter les shifts par une recherche arbitraire.
+8. `scan-all-shifts8192.json` : arrêt à3résidus nuls ordre7671, pas de contre-exemple revendiqué. `scan-all-shifts8192-second.json` au second module :3288342528cellules non nulles, fin8192 en224.08s. Les trois candidats sont donc faux ; `scan-all-shifts8192-second-coverage.json` certifie tous les shifts jusqu’à8192.
+9. Branche structure :2-kernel79sorties, dont4constantes ; matrices couplées par parité et obstruction à la formule de déterminant par blocs non commutants. Sondage entier49280cellules jusque128, sans extrapolation de valuations. Transmis à l’agent preuve travaillant dans un autre dossier.
+10. BackendMersenne61 pour grand run :10081produits comparés aux entiers Python,100inverses, Lucas–Lehmer et156Bareiss réussis. Installation des dépendances dans `vendor/` seulement.
+11. Grand run lancé : préfixe1638400, ordre32768, module2305843009213693951. État/progression distincts du meilleur résultat terminé8192. Garde mémoire300MiB, priorité BelowNormal, affinité un seul processeur logique. Aucun ordre futur revendiqué avant achèvement et certificat de couverture.
+12. Audit indépendant :192 tests gaussiens moduloM61 construits via lectureMSB (autre agent), ordres≤64 et shifts128bits, réussis. Audit de couverture et de dépassement également positif. DéfautCLI hors paramètres utilisés : primes2/3 pouvaient être acceptés malgré les zéros dans la ligne initiale. Garde `prime>4` ajoutée uniquement dans main, avec tests de rejet à ordre1. Snapshot exact de la source du grand run conservé dans `hankel_scan_before_cli_guard.py`, SHA256 `0783bff72ae83e8a908f9beedd5cffff42441f8f8224dc53d1f04b607173d8d1`. `executed-source-before-cli-patch.json` vérifie l’identitéAST des fonctions de calcul avant/après. Le processus actif conserve sa source chargée et n’est pas perturbé.
+13. Optimisation de couverture essayée : classement exact des facteurs par paires de rangs,64contrechecks de facteurs bruts. Pour longueur65535,458738facteurs distincts et préfixe minimal couvrant1638398, contre1638400 utilisé. Gain de2lettres seulement ; grand run inchangé.
+
+Meilleur résultat terminé : non-nullité de tous les Hankels décalés pour1≤n≤8192. Problème infini et prime non résolus. Dernier essai : grand run en cours, voir progression. Les fichiers `vendor/`, caches et logs sont intermédiaires ; ne pas les traiter comme livrables de preuve à publier.

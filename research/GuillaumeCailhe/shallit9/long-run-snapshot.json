@@ -1,0 +1,11 @@
+{
+  "order": 10753,
+  "residues": 17502098944,
+  "seconds": 998.48,
+  "zero_candidates": 0,
+  "peak_working_set_bytes": 217436160,
+  "stage": "in_progress_snapshot",
+  "requested_order": 32768,
+  "all_shifts_32768_certified": false,
+  "note": "A progress snapshot is not a completed certificate."
+}

@@ -86,3 +86,14 @@ their optimizer choices is unnecessary for auditing saved certificates.
 External full manuscripts are cited rather than copied into this draft.
 See [iteration journal](round3/JOURNAL.md) for the measured decisions and
 the unresolved next criterion. No cash entitlement or novelty is asserted.
+
+## Round 4: a genuinely different general-upper-bound approach
+
+See [round4/README.md](round4/README.md). This round investigates unrestricted
+square counts, degree moments, switching optimality and invariant limits,
+rather than another construction template. It audits the base-score bottleneck
+in the recent primary bound, provides exact counterexamples to proof shortcuts,
+and records where the proposed approaches stop. No improved general upper
+bound is claimed. The integration corrected a transcription factor in the
+double-count explanation; the displayed final identities and verifier were
+already correct. The standard-library checks were rerun by the integrating agent.
