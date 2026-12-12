@@ -1,0 +1,213 @@
+{
+  "status": "PASS_LIMITED_SYMBOLIC_AND_RECEIPT_REVIEW",
+  "node_version": "v20.10.0",
+  "cpu": {
+    "priority": "0x4000",
+    "affinity": 1
+  },
+  "source_sha256": {
+    "check-circuit.mjs": "ec58b52423ed401798c96140f720daaa561cc3454416b8b43b8cdb583a36eefd",
+    "circuit.json": "23a23517fc14dfb71799429b625d3c82849d1c42abcdb0531809ca96ebe2be5b",
+    "host.mjs": "babffd7dfb845fe02cd3a146ba7d3d73dc7052ea81b65a7cad4b4e26ad366cb3",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "run.mjs": "d4a88dea842172ff0eb7a3ac6c9b9851125ca1a1b0e31ab3addc2b7c093c8551",
+    "test.mjs": "e3f2589620790ad01329496af0e4cd51b220b4e11db3534d8b0594be3c2fcf02",
+    "notes\\01-representation.md": "dbaf2eadc6fd1019d853738967f0412fc91904a014c612554a765b7e868fa6ad",
+    "notes\\02-accumulator.md": "b68edeef6a36ec5cc4174ba63f6c52d8ba332702ec9f76303b8c3b100037caeb",
+    "notes\\03-phase.md": "6f7b876d99d5cc3a4fd84a2a13501a421b77948aef22db5b89136d56345442f8",
+    "notes\\04-counts.md": "46964d8d9331b6835229777af22de2498f7eaab13fbf4c86abe71ead1ced76a8",
+    "notes\\05-evidence.md": "c6f6f042e33512e967f971b7a904323d76a335a6d7666de0673f619b12a965a0",
+    "proof\\accumulator.receipt.json": "26257df3d0179c4409296645746f15657744b018910f47e258184024924426cd",
+    "proof\\baseline-results.json": "d3d92f8f7ccb810acf6b2989ab959e2a521e0939f0e846254520c57f68c016db",
+    "proof\\corruption-rejection.json": "25cd7b91f31da9267326342c137ec70e860f158c1b85921dde3831abac2cad8b",
+    "proof\\counts.receipt.json": "6b519dc7202d563ca457b27121f2f55a82939656cf67725f5aba6745e697e8fd",
+    "proof\\evidence.receipt.json": "068d092e473229f334b7877229146ef22f40aaf8a6f6d2b42cb6e5b641f2ff0e",
+    "proof\\export-report.json": "fca6bbaea08fb9b88234bde06c31306c1c2d4a8b6103a66965c036255c9d5adb",
+    "proof\\export.json": "6df7129d21365a7484a0a5048ddac78a7a31cbbba6deb1519b02d9bfc9d9cced",
+    "proof\\files.v5": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
+    "proof\\host-decisions.json": "6bdbb909e9443f0a28f69b0b07ab07c95030ad8b154e5872b2f348ff5c47999c",
+    "proof\\phase.receipt.json": "72ab5b269ef1f0526a844f1cee8442983716fc251ff8534c0284ee7f7c814206",
+    "proof\\receipt-output.json": "af41e2a7a0bc946779c500622308741bab3d1fbcf1496a35e4a9b9d4e9b413ea",
+    "proof\\representation.receipt.json": "101d6d03907881ee5cd5b24045f999450ad589fdddef749f1d5989895dace597",
+    "proof\\results.json": "ff8667c22947de119284d2518742e373462e4a41217c79009a82f6e2868e76c8",
+    "proof\\wrong-pin-rejection.json": "25cd7b91f31da9267326342c137ec70e860f158c1b85921dde3831abac2cad8b"
+  },
+  "test_exit": 0,
+  "test_stdout": "TAP version 13\n# Subtest: baseline 144 operand basis pairs\nok 1 - baseline 144 operand basis pairs\n  ---\n  duration_ms: 60.8715\n  ...\n# Subtest: exact 36-variable Boolean certificate includes arbitrary accumulator\nok 2 - exact 36-variable Boolean certificate includes arbitrary accumulator\n  ---\n  duration_ms: 20.6272\n  ...\n# Subtest: independent concrete convolution at nonzero accumulators\nok 3 - independent concrete convolution at nonzero accumulators\n  ---\n  duration_ms: 5.8437\n  ...\n# Subtest: wrong requested modulus rejected\nok 4 - wrong requested modulus rejected\n  ---\n  duration_ms: 2.4452\n  ...\n# Subtest: gate corruption rejected\nok 5 - gate corruption rejected\n  ---\n  duration_ms: 15.931\n  ...\n# Subtest: phase gate and aliasing rejected\nok 6 - phase gate and aliasing rejected\n  ---\n  duration_ms: 37.7822\n  ...\n1..6\n# tests 6\n# suites 0\n# pass 6\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 512.4518\n",
+  "test_stderr": "",
+  "test_seconds": 1.3295448000426404,
+  "author_files_unchanged": true,
+  "independent_mutations": {
+    "certificate": {
+      "ok": true,
+      "method": "exact square-free Boolean ANF equality",
+      "symbolicInputs": 36,
+      "assignmentsCovered": "68719476736",
+      "outputIdentities": 36,
+      "monomialProducts": 144,
+      "counts": {
+        "CX": 1005,
+        "CCX": 42
+      },
+      "phaseArgument": "standard CX/CCX are phase-free permutation matrices"
+    },
+    "mutations": {
+      "same_counts_changed_ccx_control": "ANF output wire 28",
+      "same_counts_changed_cx_control": "ANF output wire 0",
+      "wire36": "false == true",
+      "fractional_wire": "false == true",
+      "negative_wire": "false == true",
+      "phase_Z": "unknown phase/gate vocabulary",
+      "reset_R": "unknown phase/gate vocabulary",
+      "wrong_certificate_modulus": "wrong requested representation",
+      "wrong_wire_order": "Expected values to be strictly deep-equal:"
+    }
+  },
+  "gate_list_equals_independently_reviewed_adapter": true,
+  "symbolic_certificate_sha256": "23a23517fc14dfb71799429b625d3c82849d1c42abcdb0531809ca96ebe2be5b",
+  "final_test_stdout": "TAP version 13\n# Subtest: host requires the pinned certificate bytes\nok 1 - host requires the pinned certificate bytes\n  ---\n  duration_ms: 95.2078\n  ...\n# Subtest: a pinned but false circuit fails independent algebra\nok 2 - a pinned but false circuit fails independent algebra\n  ---\n  duration_ms: 38.7645\n  ...\n# Subtest: valid receipt flags cannot bypass missing notes or representation\nok 3 - valid receipt flags cannot bypass missing notes or representation\n  ---\n  duration_ms: 0.5224\n  ...\n# Subtest: baseline 144 operand basis pairs\nok 4 - baseline 144 operand basis pairs\n  ---\n  duration_ms: 230.9121\n  ...\n# Subtest: exact 36-variable Boolean certificate includes arbitrary accumulator\nok 5 - exact 36-variable Boolean certificate includes arbitrary accumulator\n  ---\n  duration_ms: 52.8056\n  ...\n# Subtest: independent concrete convolution at nonzero accumulators\nok 6 - independent concrete convolution at nonzero accumulators\n  ---\n  duration_ms: 15.8035\n  ...\n# Subtest: wrong requested modulus rejected\nok 7 - wrong requested modulus rejected\n  ---\n  duration_ms: 1.8576\n  ...\n# Subtest: gate corruption rejected\nok 8 - gate corruption rejected\n  ---\n  duration_ms: 33.3424\n  ...\n# Subtest: phase gate and aliasing rejected\nok 9 - phase gate and aliasing rejected\n  ---\n  duration_ms: 67.5248\n  ...\n1..9\n# tests 9\n# suites 0\n# pass 9\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 3601.1148\n",
+  "direct_cli_check": true,
+  "independently_reverified_receipts": [
+    {
+      "topic": "representation",
+      "verification": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_2332cefa404e425a8b2f785d",
+        "byteSha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
+        "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      }
+    },
+    {
+      "topic": "accumulator",
+      "verification": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_a6868d53dda940989beff5be",
+        "byteSha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
+        "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      }
+    },
+    {
+      "topic": "phase",
+      "verification": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_194f1bc4fadb4676881f3baa",
+        "byteSha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
+        "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      }
+    },
+    {
+      "topic": "counts",
+      "verification": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_587e75e236904ed1a4ca39e7",
+        "byteSha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
+        "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      }
+    },
+    {
+      "topic": "evidence",
+      "verification": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_2e440b2423834e23b876ac1c",
+        "byteSha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
+        "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      }
+    }
+  ],
+  "artifact_sha256": {
+    "accumulator.receipt.json": "26257df3d0179c4409296645746f15657744b018910f47e258184024924426cd",
+    "corruption-rejection.json": "25cd7b91f31da9267326342c137ec70e860f158c1b85921dde3831abac2cad8b",
+    "counts.receipt.json": "6b519dc7202d563ca457b27121f2f55a82939656cf67725f5aba6745e697e8fd",
+    "evidence.receipt.json": "068d092e473229f334b7877229146ef22f40aaf8a6f6d2b42cb6e5b641f2ff0e",
+    "export-report.json": "7b06a63be78790dadf26f996683b1ba3dec31d8e74ccb0b588b691774e37bab5",
+    "export.json": "6df7129d21365a7484a0a5048ddac78a7a31cbbba6deb1519b02d9bfc9d9cced",
+    "files.v5": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
+    "host-decisions.json": "6bdbb909e9443f0a28f69b0b07ab07c95030ad8b154e5872b2f348ff5c47999c",
+    "phase.receipt.json": "72ab5b269ef1f0526a844f1cee8442983716fc251ff8534c0284ee7f7c814206",
+    "receipt-output.json": "af41e2a7a0bc946779c500622308741bab3d1fbcf1496a35e4a9b9d4e9b413ea",
+    "representation.receipt.json": "101d6d03907881ee5cd5b24045f999450ad589fdddef749f1d5989895dace597",
+    "results.json": "ff8667c22947de119284d2518742e373462e4a41217c79009a82f6e2868e76c8",
+    "wrong-pin-rejection.json": "25cd7b91f31da9267326342c137ec70e860f158c1b85921dde3831abac2cad8b"
+  },
+  "independent_host_checks": {
+    "valid": {
+      "decision": "CERTIFIED_COMPONENT",
+      "reason": "bound certificate checked independently; full benchmark and optimality unproved"
+    },
+    "syntheticBoundCorruptCircuit": {
+      "decision": "ABSTAIN",
+      "reason": "circuit identity failed"
+    },
+    "validReceiptWrongModulus": {
+      "decision": "ABSTAIN",
+      "reason": "representation mismatch"
+    },
+    "scope": "host decision-unit test with synthetic preverified receipt flags, not a forged pack or cryptographic replay"
+  },
+  "final_test_count": 9,
+  "final_source_sha256": {
+    "check-circuit.mjs": "745c126e2048e60da14481fd122f85a823ff688273748486bd1fc81c525578fc",
+    "circuit.json": "23a23517fc14dfb71799429b625d3c82849d1c42abcdb0531809ca96ebe2be5b",
+    "host.mjs": "dc05b4e3cb70b6019633fcce4f741c3034725af56d02671c146714d25ec6e9a4",
+    "host.test.mjs": "bbe5a1e5d4fb570733f384eed761420800c4fa922d17a9a9c5bab7aa33acac27",
+    "JOURNAL.md": "d56843ef8f3c567e06b58c7abf3994ca1fd527837a48385b6bfb7f2b222c4919",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "af5d951052f385c3ce2345ad57c3d917a80981971bff3b0e028c690fb055a364",
+    "replay.mjs": "09a3e29695b02fb77cddea980fe14f7ce56f12def2319ad81ae810efb41183e7",
+    "run.mjs": "ba884c663e9eeb1452d3991996f8e07fc9bbe8437493ae267a55d87c5dfb4ae4",
+    "test.mjs": "fa4b26041c88557509f055fe9ad09e978b2718db66c0f7fd639ea6a83fe3c07b",
+    "notes\\01-representation.md": "dbaf2eadc6fd1019d853738967f0412fc91904a014c612554a765b7e868fa6ad",
+    "notes\\02-accumulator.md": "b68edeef6a36ec5cc4174ba63f6c52d8ba332702ec9f76303b8c3b100037caeb",
+    "notes\\03-phase.md": "6f7b876d99d5cc3a4fd84a2a13501a421b77948aef22db5b89136d56345442f8",
+    "notes\\04-counts.md": "46964d8d9331b6835229777af22de2498f7eaab13fbf4c86abe71ead1ced76a8",
+    "notes\\05-evidence.md": "c6f6f042e33512e967f971b7a904323d76a335a6d7666de0673f619b12a965a0",
+    "proof\\accumulator.receipt.json": "26257df3d0179c4409296645746f15657744b018910f47e258184024924426cd",
+    "proof\\baseline-results.json": "d3d92f8f7ccb810acf6b2989ab959e2a521e0939f0e846254520c57f68c016db",
+    "proof\\corruption-rejection.json": "25cd7b91f31da9267326342c137ec70e860f158c1b85921dde3831abac2cad8b",
+    "proof\\counts.receipt.json": "6b519dc7202d563ca457b27121f2f55a82939656cf67725f5aba6745e697e8fd",
+    "proof\\evidence.receipt.json": "068d092e473229f334b7877229146ef22f40aaf8a6f6d2b42cb6e5b641f2ff0e",
+    "proof\\export-report.json": "fca6bbaea08fb9b88234bde06c31306c1c2d4a8b6103a66965c036255c9d5adb",
+    "proof\\export.json": "6df7129d21365a7484a0a5048ddac78a7a31cbbba6deb1519b02d9bfc9d9cced",
+    "proof\\files.v5": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
+    "proof\\host-decisions.json": "6bdbb909e9443f0a28f69b0b07ab07c95030ad8b154e5872b2f348ff5c47999c",
+    "proof\\phase.receipt.json": "72ab5b269ef1f0526a844f1cee8442983716fc251ff8534c0284ee7f7c814206",
+    "proof\\receipt-output.json": "af41e2a7a0bc946779c500622308741bab3d1fbcf1496a35e4a9b9d4e9b413ea",
+    "proof\\representation.receipt.json": "101d6d03907881ee5cd5b24045f999450ad589fdddef749f1d5989895dace597",
+    "proof\\results.json": "ff8667c22947de119284d2518742e373462e4a41217c79009a82f6e2868e76c8",
+    "proof\\runtime-versions.json": "159339671f6a622c76ee7f74358fae84dad5b6f70d1d0f156a7a90f0a7ea3770",
+    "proof\\wrong-pin-rejection.json": "25cd7b91f31da9267326342c137ec70e860f158c1b85921dde3831abac2cad8b"
+  },
+  "final_pack_receipts_match_independently_verified_artifacts": true,
+  "README_reviewed": true,
+  "final_revision": "post-formatting and host tests"
+}

@@ -423,3 +423,32 @@ Erdős86 remains open in our work; no award earned. New independent fronts:
 Cross-reviews are by AI agents, not external scientific acceptance. The
 initial GF512 circuit is retained with the correction that DQI uses12bits.
 Private participant eligibility context is not included in this tree.
+
+
+## Cycle12: official runtime checks and a small-prize submission packet
+
+* [GF12 component](round12/quantum-component/README.md): official kickmix
+  parser/runtime acceptance,42Toffoli/1005CX/36qubits, opt-in control wrapper
+  and measurement cleanup. Independent review and standalone-layout replay
+  pass. Focused PR2 is open in this research fork; not a Qualtran/Kaggle entry.
+* [Knolo Lane3 packet](round12/knolo-pack/README.md): five original
+  Apache-2.0 notes and a pinned image, five actual MCP retrievals and portable
+  receipt exports/verifications/citations. A separate Boolean ANF checker
+  proves36wire identities for all2^36inputs, including arbitrary accumulator.
+  Nine targeted tests pass, including corruption and abstention checks.
+  **Prepared, not submitted to the challenge yet.** The organizer advertises
+  competitive100–400USD awards; a PR or merge alone earns no payment.
+* [Small-prize audit](round12/small-prizes/RESEARCH.md): old low dollar
+  amounts are not automatically easy or still payable. Kimberling changed
+  to OEIS donations; several Shallit offers are solved/stale. Some current
+  code bounties are collaborator-only and overlap existing contributions.
+* [Finite-target scope corrections](round12/finite-targets/README.md):
+  reproduce known unitary-perfect examples, not new discoveries. Erdős32's
+  quoted reward asks for O(logN), stronger than a site's o(log²N) target;
+  no reward corroborated for the infinitude variant of470.
+
+No unrestricted math prize problem solved or award earned. Full Knolo
+monorepo release gate could not run without workspace build dependencies
+(`tsc` missing); it is not claimed green. The complete standalone published-
+runtime pack workflow was independently replayed successfully. No code
+was changed to weaken those checks, and no environment/vendor is committed.

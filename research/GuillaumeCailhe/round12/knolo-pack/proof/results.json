@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "iteration": 2,
+  "license": "Apache-2.0",
+  "modelCalled": false,
+  "networkDuringReplay": false,
+  "node": "v20.10.0",
+  "pin": {
+    "sha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
+    "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0"
+  },
+  "certificateSha256": "23a23517fc14dfb71799429b625d3c82849d1c42abcdb0531809ca96ebe2be5b",
+  "baseline": {
+    "ok": true,
+    "cases": 144,
+    "scope": "sampled basis operands, zero accumulator only; alone not a general circuit proof"
+  },
+  "candidate": {
+    "ok": true,
+    "method": "exact square-free Boolean ANF equality",
+    "symbolicInputs": 36,
+    "assignmentsCovered": "68719476736",
+    "outputIdentities": 36,
+    "monomialProducts": 144,
+    "counts": {
+      "CX": 1005,
+      "CCX": 42
+    },
+    "phaseArgument": "standard CX/CCX are phase-free permutation matrices"
+  },
+  "retrieval": [
+    {
+      "topic": "representation",
+      "completeHits": 2,
+      "matchedRequiredNote": true,
+      "exportExit": 0
+    },
+    {
+      "topic": "accumulator",
+      "completeHits": 1,
+      "matchedRequiredNote": true,
+      "exportExit": 0
+    },
+    {
+      "topic": "phase",
+      "completeHits": 1,
+      "matchedRequiredNote": true,
+      "exportExit": 0
+    },
+    {
+      "topic": "counts",
+      "completeHits": 1,
+      "matchedRequiredNote": true,
+      "exportExit": 0
+    },
+    {
+      "topic": "evidence",
+      "completeHits": 1,
+      "matchedRequiredNote": true,
+      "exportExit": 0
+    }
+  ],
+  "tests": {
+    "topicsRetrieved": 5,
+    "receiptsVerified": 5,
+    "citationsEmitted": 5,
+    "byteCorruptionRejected": true,
+    "wrongPinRejected": true,
+    "certificateBoundToPinnedNote": true,
+    "hostAbstentionCases": 5,
+    "validReceiptWrongModulus": "ABSTAIN",
+    "validReceiptMissingTopics": "ABSTAIN",
+    "validReceiptInvalidCircuit": "ABSTAIN"
+  },
+  "decision": "CERTIFIED_COMPONENT",
+  "scope": "attached phase-free multiply-accumulate component, not a full benchmark or optimality claim"
+}

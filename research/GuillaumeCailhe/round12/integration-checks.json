@@ -1,0 +1,13 @@
+{
+  "targeted_tests": 9,
+  "targeted_failures": 0,
+  "root_full_pack_workflow": "PASS",
+  "receipts": 5,
+  "corruption_rejected": true,
+  "wrong_pin_rejected": true,
+  "symbolic_circuit_inputs": 36,
+  "enumerated_2_to_36": false,
+  "full_knolo_release_gate": "blocked: uninstalled monorepo build dependencies (tsc missing)",
+  "organizer_submission": "not yet submitted",
+  "prize_earned": 0
+}
