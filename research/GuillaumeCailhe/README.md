@@ -109,3 +109,47 @@ The [funding audit and fallback](erdos552/round5/README.md) recheck the original
 new easier alternative met all funding checks. A general irregular defect
 identity is proved and checked; the regular specialization is credited to
 existing work and is not a new solution. No claim or third-party contact was made.
+
+### Quantitative positive proofs, with their hypotheses
+
+[Constant and slowly varying curvature](erdos86/round5/entropy-proof/PROOF-curvature.md):
+for constant pairwise square curvature, selecting the directions whose edge
+density exceeds1/2 gives p<=1/2+1/(2sqrt(n)), removing the earlier Ramsey loss.
+For general curvature an explicit random-face inequality shows that mean
+normalized curvature influence tending to zero suffices for asymptotic1/2.
+This hypothesis is not universal: an explicit family has p=1/2+1/(2n) and
+normalized curvature influence tending to its maximum2/3, despite zero Fourier
+entropy. It reuses a prefix/suffix construction as an obstruction to a proposed
+regularity lemma, not as a new dense construction.
+
+[Gauge proof workshop](erdos86/round5/gauge-proof/README.md): the global
+criterion D<=0 is proved for every admissible maximizer in an orbit with ONE
+edge defect from an all-odd orbit, in every dimension. A multi-defect estimate
+retains its unproved energy-gap hypothesis explicitly. Hamming-code star forests
+prove that even strict optimality under all admissible switches of sublinear
+support cannot replace global optimality in general; these traps have density
+tending to zero and do not refute a dense-extremizer statement.
+
+The [Ramsey proof attempt](erdos552/round5/proof-attempt/attempt.md) audits
+why its proposed moment argument stops: explicit positive real spectral weights
+satisfy the stated relaxed moment and triangle conditions for any fixed linear
+excess. This is a relaxation model, not a graph or a disproof of552(ii).
+
+These proofs and countermodels narrow particular approaches. No unrestricted
+conjecture, scientific acceptance or payment is asserted. Internal mathematical
+review and exact regression checks do not constitute external peer review.
+
+### All quadratic edge phases: a larger restricted-class theorem
+
+The [parity-span proof](erdos86/round5/parity-sunflower/PROOF.md) uses a strong
+subspace sunflower and conditional independence to prove asymptotic density
+at most1/2 for all C4-free graphs whose edge functions depend on boundedly many
+parities. Quadratic Gauss bias then extends the conclusion to ALL quadratic
+F2 edge phases, allowing ranks and coefficients to grow with n: only the
+positively biased directions need a bounded parity span. The proof states
+an explicit finite-n bound with very large constants and takes n to infinity
+before the auxiliary parameter. Balanced high-rank phases are not silently
+treated as low-rank. A separate agent reviewed every step, and the integrating
+agent reran the exact small checks. Arbitrary vertex gauges and general
+higher-degree edge functions remain outside the theorem. No novelty priority
+or unrestricted solution is asserted.

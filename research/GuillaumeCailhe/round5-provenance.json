@@ -50,6 +50,116 @@
       "path": "erdos552/round5/defect-checks.json",
       "original_raw_sha256": "9480929d14676ca9ee7c480fb0b887211f05946d9212a9e0e93e397e75719163",
       "published_utf8_lf_sha256": "27960b97baca875b390acb400c9f68626685eca6c2b0f33fd7296776868782e3"
+    },
+    {
+      "path": "erdos86/round5/gauge-proof/JOURNAL.md",
+      "original_raw_sha256": "f750700d30827835eac85bdc98a4a77cc2bcaf523f7a76f05edfb7934453151e",
+      "published_utf8_lf_sha256": "f750700d30827835eac85bdc98a4a77cc2bcaf523f7a76f05edfb7934453151e"
+    },
+    {
+      "path": "erdos86/round5/gauge-proof/README.md",
+      "original_raw_sha256": "a941cbabec7f62d5058b805cb0d52764e8dbc66df090e93975b503b2fd032498",
+      "published_utf8_lf_sha256": "a941cbabec7f62d5058b805cb0d52764e8dbc66df090e93975b503b2fd032498"
+    },
+    {
+      "path": "erdos86/round5/gauge-proof/REVIEW-parity.md",
+      "original_raw_sha256": "5633c6b9e2ef3c6d84a477696cc748a0ae0c14c87d31a88212025d8acfcd3aa6",
+      "published_utf8_lf_sha256": "5633c6b9e2ef3c6d84a477696cc748a0ae0c14c87d31a88212025d8acfcd3aa6"
+    },
+    {
+      "path": "erdos86/round5/gauge-proof/verification.json",
+      "original_raw_sha256": "0c102fc269cbd338965b2d8d31a0b65fd79af09c3818f98494d97107e8661852",
+      "published_utf8_lf_sha256": "0c102fc269cbd338965b2d8d31a0b65fd79af09c3818f98494d97107e8661852"
+    },
+    {
+      "path": "erdos86/round5/gauge-proof/verify.py",
+      "original_raw_sha256": "5a86aa27f85133d3eabe1a8e3f1644951dc94029f9df0a5de438b336c4fb2ee5",
+      "published_utf8_lf_sha256": "5a86aa27f85133d3eabe1a8e3f1644951dc94029f9df0a5de438b336c4fb2ee5"
+    },
+    {
+      "path": "erdos86/round5/entropy-proof/checks.json",
+      "original_raw_sha256": "6aa378bcc7b7bc3fa7107984787f479aecad3ce8a29f76f6154b51fd92947a3f",
+      "published_utf8_lf_sha256": "09239d6efb5bed40cc140607c24b27a451d851e0e809b4f8ae33b2041ca176f2"
+    },
+    {
+      "path": "erdos86/round5/entropy-proof/HIGH-INFLUENCE.md",
+      "original_raw_sha256": "28f10d68db991ecf2032d13924fb914fca305756fd2d49cd505acb7a2736c85c",
+      "published_utf8_lf_sha256": "28f10d68db991ecf2032d13924fb914fca305756fd2d49cd505acb7a2736c85c"
+    },
+    {
+      "path": "erdos86/round5/entropy-proof/JOURNAL.md",
+      "original_raw_sha256": "0f3f94a12396c7ef0668f6b379519e04a161252bbb7fe5f397eb6513c43d0418",
+      "published_utf8_lf_sha256": "0f3f94a12396c7ef0668f6b379519e04a161252bbb7fe5f397eb6513c43d0418"
+    },
+    {
+      "path": "erdos86/round5/entropy-proof/PROOF-curvature.md",
+      "original_raw_sha256": "36bad5d230bcfe823f1eb20f84b82da7c80b87d1ee2edf4a2710cedab2df3aa7",
+      "published_utf8_lf_sha256": "e546f81b7c3b50778b929b506b1c85b41ea7e2b00bdc9173323f3f186d22867a"
+    },
+    {
+      "path": "erdos86/round5/entropy-proof/README.md",
+      "original_raw_sha256": "f53fba6b2c33ff59612fd8366aac393aebadd599419fc9ce9e8a5d41ca0e028c",
+      "published_utf8_lf_sha256": "fb79e1dfd322c3fd071047fa60e70b72656ebc668307b41735904bb7d2e36db9"
+    },
+    {
+      "path": "erdos86/round5/entropy-proof/verify.py",
+      "original_raw_sha256": "ae0e02711505aa351765527e944eeda2c8ca3daf3fdde0610c2ab0ee4d6ce152",
+      "published_utf8_lf_sha256": "ae0e02711505aa351765527e944eeda2c8ca3daf3fdde0610c2ab0ee4d6ce152"
+    },
+    {
+      "path": "erdos86/round5/parity-sunflower/checks.json",
+      "original_raw_sha256": "b7b32d0b6253e0c7a8aa46adbccb92147a85816d3548e97ba836bdbaa399f3d5",
+      "published_utf8_lf_sha256": "b7b32d0b6253e0c7a8aa46adbccb92147a85816d3548e97ba836bdbaa399f3d5"
+    },
+    {
+      "path": "erdos86/round5/parity-sunflower/JOURNAL.md",
+      "original_raw_sha256": "85ccfaa94154ce4f4020e7a9431b48d0fa1f3367c1b97ea1fcee95cd692c6b2f",
+      "published_utf8_lf_sha256": "85ccfaa94154ce4f4020e7a9431b48d0fa1f3367c1b97ea1fcee95cd692c6b2f"
+    },
+    {
+      "path": "erdos86/round5/parity-sunflower/PROOF.md",
+      "original_raw_sha256": "07f91ed4c1d2b7a64bd3b01acc82e9f789b6e8cc8fb7f2984495d289dd5920e7",
+      "published_utf8_lf_sha256": "07f91ed4c1d2b7a64bd3b01acc82e9f789b6e8cc8fb7f2984495d289dd5920e7"
+    },
+    {
+      "path": "erdos86/round5/parity-sunflower/README.md",
+      "original_raw_sha256": "2bc561c2278bb68a20b6a01be28b1b2e71a4bb799fab0f90d448733d81a18c01",
+      "published_utf8_lf_sha256": "2bc561c2278bb68a20b6a01be28b1b2e71a4bb799fab0f90d448733d81a18c01"
+    },
+    {
+      "path": "erdos86/round5/parity-sunflower/verify.py",
+      "original_raw_sha256": "b51661521ee63313117d821aae925a6f3f1f41cc1e5896c5a7d7fbe21e25bd71",
+      "published_utf8_lf_sha256": "b51661521ee63313117d821aae925a6f3f1f41cc1e5896c5a7d7fbe21e25bd71"
+    },
+    {
+      "path": "erdos552/round5/proof-attempt/attempt.md",
+      "original_raw_sha256": "e5d2be79017b014d09ea222a28b2f08bac23a47df0c4d4b4c3bd5951d4f33d5b",
+      "published_utf8_lf_sha256": "e5d2be79017b014d09ea222a28b2f08bac23a47df0c4d4b4c3bd5951d4f33d5b"
+    },
+    {
+      "path": "erdos552/round5/proof-attempt/check_moment_model.py",
+      "original_raw_sha256": "d3a568dbd7fdccc732f57dc6eb435d15d13771b36847331e4e48c05ef8cbbb84",
+      "published_utf8_lf_sha256": "d3a568dbd7fdccc732f57dc6eb435d15d13771b36847331e4e48c05ef8cbbb84"
+    },
+    {
+      "path": "erdos552/round5/proof-attempt/journal.md",
+      "original_raw_sha256": "3b3ff06798bec2217e1bcd3d8ddf93018587b72d07e7ee8e7dadbf34cb90e1c1",
+      "published_utf8_lf_sha256": "3b3ff06798bec2217e1bcd3d8ddf93018587b72d07e7ee8e7dadbf34cb90e1c1"
+    },
+    {
+      "path": "erdos552/round5/proof-attempt/moment-model-checks.json",
+      "original_raw_sha256": "33b6cefd0045783dfc37c5370c2b9072a71cd3b2ff85bd4cc08b88fee14bb18f",
+      "published_utf8_lf_sha256": "d523832a63b9e88301e977f78cd814a2423335a0c79c9c13fe8b06ed38074b71"
+    },
+    {
+      "path": "erdos552/round5/proof-attempt/REVIEW-curvature.md",
+      "original_raw_sha256": "86fce2ea4bcc323e7179bff54119b8446d3cdc2bd8c7e0e850392b8d3ee16b7c",
+      "published_utf8_lf_sha256": "86fce2ea4bcc323e7179bff54119b8446d3cdc2bd8c7e0e850392b8d3ee16b7c"
+    },
+    {
+      "path": "erdos552/round5/proof-attempt/source-checks.json",
+      "original_raw_sha256": "eeb3fb020454e4aa8c626e522495a1d8178eccd56cf2e98cb7e7b34e0fb18b10",
+      "published_utf8_lf_sha256": "eeb3fb020454e4aa8c626e522495a1d8178eccd56cf2e98cb7e7b34e0fb18b10"
     }
   ]
 }
