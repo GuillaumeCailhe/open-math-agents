@@ -9,7 +9,7 @@ but no external peer-review acceptance or bibliographic priority is claimed.
 |---|---|---|---|
 | [Erdos86](erdos86/README.md) | $100, original publication verified | Scoped construction barriers; new general-upper-bound diagnostics | Unrestricted asymptotic proof or a fixed positive excess in unbounded dimensions |
 | [Erdos552](erdos552/RESEARCH.md) | $100 for the asymptotic question, original verified | Exact deletion/repair obstruction and conditional projective completion | Resolve the asymptotic minimum-order excess, not a finite Ramsey value |
-| [Shallit9](shallit9/RESEARCH.md) | Personal GBP50 offer in official 2014 slides | All shifts certified for orders 1 through 8192 | One exact integer singular determinant or a proof for all orders |
+| [Shallit9](shallit9/RESEARCH.md) | Personal GBP50 offer in official 2014 slides | All shifts certified for orders 1 through 32768 | One exact integer singular determinant or a proof for all orders |
 
 Erdos payment remains discretionary under the
 [Combinatorics Foundation policy](https://www.combinatoricsfoundation.org/erd%C5%91s-problems),
@@ -34,11 +34,19 @@ is proved under an explicit clique-deficiency assumption; a verified external
 Cayley48 graph shows why that assumption cannot be silently imposed generally.
 
 For Shallit9, the authors' recent paper reports all shifts through order 4000.
-Our finite-order certificate reaches 8192 by combining an exact modular
+Our finite-order certificate reaches 32768 by combining an exact modular
 condensation scan with a proved finite-language covering lemma. Three zeros
 modulo one prime were false positives, ruled out by another prime. No integer
-zero was found. An approximately one-hour single-CPU scan toward order32768
-is recorded separately as unfinished; its target is not an achieved result.
+zero was found. The completed single-CPU scan through order32768 checked
+52613382144 nonzero residues in 2000.47 seconds (33 minutes20seconds),
+with a peak working set of about207MiB. Its separate language certificate
+covers every shift. This is a finite-order result, not an infinite-order proof.
+
+The [independent audit](shallit9/audit/REVIEW.md) checks the language bridge,
+overflow bounds and 192 Gaussian-elimination comparisons at shifts up to
+128 bits. A [separate parity-series argument](shallit9/audit/NONHYPERQUADRATIC.md)
+proves exact algebraic degree8 and rules out a simple Mobius/Frobenius cycle;
+this obstructs one proof route, without settling integer Hankel determinants.
 
 ## Reproduce the checks
 
@@ -65,8 +73,9 @@ python hankel_scan.py --length 409600 --order 8192 --prime 2147483629 --tag audi
 python coverage_certificate.py audit8192.json --order 8192
 ```
 
-The approximately one-hour order32768 scan is not needed to recompute the
-already completed order8192 claim. The coverage checker audits the language
+To replay the completed larger scan, use `--length 1638400 --order 32768
+--prime 2305843009213693951 --tag audit32768`, then run the coverage checker
+on `audit32768.json --order 32768`. The coverage checker audits the language
 bridge and recorded completion; it does not independently rerun billions of
 residues. No vendor packages or third-party manuscripts are redistributed
 in this research folder. Full-script runs are computational evidence plus the

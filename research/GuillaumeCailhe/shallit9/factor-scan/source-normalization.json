@@ -1,0 +1,25 @@
+{
+  "scope": "Only published dependency/source lookup paths and line endings differ from the executed workspace source. Every function AST in factor_scan.py is identical.",
+  "executed_local_sha256": "4760176323d661e64ee6e698a7dff09884fae838e707ae811035873d0450443a",
+  "published_sha256": "2d60a0372c983b277929c8a6cdce5288535d6878a60d10a9960e82c8e189e575",
+  "identical_function_names": [
+    "low_cpu",
+    "word",
+    "cover_length",
+    "suffix_array",
+    "lcp_array",
+    "events",
+    "mul61",
+    "multiply",
+    "power_mod",
+    "ancestor",
+    "baseline_step",
+    "baseline",
+    "initial_state",
+    "advance",
+    "advance_state",
+    "scan",
+    "prepare",
+    "benchmark"
+  ]
+}

@@ -1,0 +1,1 @@
+{"field":"F2","equation":"z^2(1+z)^3*(G^8+G^4)+(1+z)^3*G^2+(1+z)^2*G+z=0","G":"sum (a_n mod2) z^n","G_constant":1,"truncated_coefficient_check":4096,"scope":"Identity proved by indicator decimation in README; finite check is regression, not proof of all Hankel nonvanishing."}

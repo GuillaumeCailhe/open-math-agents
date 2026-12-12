@@ -97,3 +97,18 @@ and records where the proposed approaches stop. No improved general upper
 bound is claimed. The integration corrected a transcription factor in the
 double-count explanation; the displayed final identities and verifier were
 already correct. The standard-library checks were rerun by the integrating agent.
+
+## A global optimization criterion, still open
+
+[The gauge-existence investigation](gauge-global/README.md) asks whether each
+switching orbit with a C4-free member has a maximum-edge C4-free member with
+nonpositive square defect D. A proof in every dimension would imply the
+desired asymptotic bound. It is not assumed true here.
+
+Exact enumeration found this property in all32 Q3 orbits and all131072 Q4
+orbits (covering all2^32 Q4 edge sets). The compressed per-orbit data are
+included. The independent checker validates every saved witness, replays
+eight whole orbit optima, and recounts all1226436381 legal Q4 graphs by a
+different deletion/contraction computation. This finite result is not a
+general theorem or a prize solution. The source audit also corrects an
+unpublished memory error: the known Q6 extremal value is132, not134.

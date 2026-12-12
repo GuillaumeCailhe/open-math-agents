@@ -1,11 +1,25 @@
 {
-  "order": 14849,
-  "residues": 24108123648,
-  "seconds": 1321.91,
-  "zero_candidates": 0,
-  "peak_working_set_bytes": 217436160,
-  "stage": "in_progress_snapshot",
+  "task": "Shallit9",
+  "length": 1638400,
   "requested_order": 32768,
-  "all_shifts_32768_certified": false,
-  "note": "A progress snapshot is not a completed certificate."
+  "modulus": 2305843009213693951,
+  "completed_order": 32768,
+  "all_nonzero_through_order": 32768,
+  "integer_determinants_certified_nonzero": 52613382144,
+  "modular_zero_count": 0,
+  "modular_zero_candidates": [],
+  "counterexample_found": false,
+  "scope": "Only shifts k>=0 with k+2*order-2<length, not all shifts of the infinite word; a separate language-cover proof can extend this",
+  "settings": {
+    "priority": "BelowNormal",
+    "affinity_mask": 1,
+    "numba_parallel": false,
+    "threads": 1
+  },
+  "peak_working_set_bytes": 217436160,
+  "seconds": 2000.4689999999828,
+  "stage": "completed",
+  "all_shifts_32768_certified": true,
+  "coverage_proof": "scan-all-shifts32768-coverage.json",
+  "note": "Finite-order certificate only; unrestricted problem remains open."
 }

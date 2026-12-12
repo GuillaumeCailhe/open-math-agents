@@ -30,7 +30,7 @@ Deuxième essai : préfixe409600, objectif ordres≤8192 pour tous les décalage
 
 Le second module2147483629 a maintenant terminé :3288342528 résidus non nuls, ordres≤8192,224.08s. Les trois candidats modulaires précédents sont donc **des faux positifs démontrés**. Le certificat `scan-all-shifts8192-second-coverage.json`, produit par `coverage_certificate.py`, applique le lemme de langage et établit D(k,n)≠0 pour tous k≥0 et1≤n≤8192. C’est une borne finie plus grande que4000 annoncée dans la source citée ; sa priorité bibliographique globale n’est pas certifiée et elle ne règle pas le problème infini.
 
-Le grand essai de longueur1638400 et ordre32768 a été lancé au module2^61−1, un CPU BelowNormal. Son état est dans `scan-all-shifts32768-progress.json` et son résultat final sera dans `scan-all-shifts32768.json`. Tant que ce dernier n’existe pas avec achèvement et sans résidu nul, l’ordre32768 n’est pas certifié.
+Le grand essai de longueur1638400 et ordre32768 est **terminé** au module2^61−1 :52613382144 résidus non nuls, en2000.47s (33min20s), un CPU BelowNormal, pic mémoire217436160octets (207.36MiB). Exit code0. Son résultat final est `scan-all-shifts32768.json` ; `scan-all-shifts32768-coverage.json` applique la preuve de langage et certifie D(k,n)≠0 pour **tous k≥0 et1≤n≤32768**. Le problème pour tous les ordres demeure ouvert. Aucune prime n’est gagnée par cette borne finie.
 
 `check_scan.py` compare390 cellules31bits et156 cellules61bits avec une élimination de Bareiss entière indépendante (ordres2 à40), et contrôle un cas singulier réel ainsi qu’un entier non nul divisible par le module. Les préfixes sont aussi vérifiés via l’automate de décimation, indépendamment de la substitution explicite. Tous ces tests passent.
 
@@ -73,6 +73,12 @@ La formule abusive det[[A,B],[B,C]]=det(AC−B²) donne7 pour le premier cas4×4
 
 Le sondage entier `structural_probe.py` vérifie49280 cellules non nulles, jusqu’à l’ordre128 dans le préfixe512. Les valuations2-adiques croissent déjà jusqu’à63 à l’ordre128. Des témoins détaillés pour2,3,5,7,11 sont sauvegardés. Ils ne prouvent pas une loi générale de valuation. L’identité supplémentaire E(a_j)+O(a_j)=5−2·1_(a_j=1) montre une complémentarité modulo2, mais n’élimine pas les familles singulières et les termes de bord.
 
+## Préparation d’une preuve de singularité finie si un candidat apparaît
+
+`kernel_candidate.py` propose un noyau via Berlekamp–Massey moduloM61, contrôle le produit matriciel moduloM61, tente les coefficients entiers centrés puis une reconstruction rationnelle bornée, et vérifie **chaque ligne sur les entiers**. Il ne déclare un contre-exemple que si un vecteur entier non nul annule réellement toute la matrice. Un échec de reconstruction est inconclusif ; davantage de modules ou une autre normalisation peuvent être nécessaires.
+
+Contrôles :510 matrices comparées à Bareiss,56singulières ; un faux positif modulaire de déterminant entierM61 rejeté ; un vrai noyau nécessitant la normalisation rationnelle−3/2 reconstruit et vérifié. Le grand faux positif31bits à(k,n)=(94791,7671) n’a aucun noyau moduloM61 (environ6s avec démarrage Python). Aucun candidatM61 n’est apparu dans le grand run.
+
 ## Précautions d’arithmétique et de charge
 
 Le module31bits permet les produits natifs signés64bits sans dépassement. Pour2^61−1, `mul61` décompose chaque opérande en base2^31 : produits bas, croisés et hauts sont recombinés en utilisant2^61≡1. Chaque intermédiaire est strictement inférieur à3·2^61<2^63. Les10081 tests de multiplication et100 inverses sont comparés aux entiers arbitraires Python ; Lucas–Lehmer certifie le module premier. Ce backend doit être utilisé pour le grand essai afin de réduire les faux positifs modulaires.
@@ -80,3 +86,5 @@ Le module31bits permet les produits natifs signés64bits sans dépassement. Pour
 Plus précisément, pour a=a0+2^31a1 et b=b0+2^31b1, posons u=a0b0, v=a0b1+a1b0, w=a1b1. Un représentant congruent au produit est (u mod2^61)+⌊u/2^61⌋+2^31(v mod2^30)+⌊v/2^30⌋+2w. Les trois produits u,v,w sont respectivement<2^62,<2^62,<2^60. Leur recombinaison est<3·2^61. Une réduction binaire puis au plus une soustraction du module suffisent.
 
 Tous les scanners et sondages numériques sont limités à un seul processeur logique et priorité BelowNormal, avec threads numériques fixés à1. Les dépendances locales (`vendor/`, NumPy installé et Numba/llvmlite isolés) sont des outils de travail, pas des pièces à publier. Aucun tiers contacté ; aucune soumission ni prime revendiquée.
+
+La source effectivement exécutée du grand run est conservée dans `hankel_scan_before_cli_guard.py`, SHA2560783bff72ae83e8a908f9beedd5cffff42441f8f8224dc53d1f04b607173d8d1. Une gardeCLI `prime>4` a été ajoutée ensuite, sans modificationAST des fonctions arithmétiques. La version courante rejette donc les modules2/3 initialement incompatibles avec les quatre symboles ; cela n’affecte aucun des modules utilisés dans les résultats ci-dessus. L’audit indépendant par un autre agent comprend192comparaisons gaussiennesM61 avec générationMSB et shifts128bits (dossier voisin `shallit-audit/`).
