@@ -1161,8 +1161,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 29153,
-    "sha256": "e3c24e86fc737b3812459668ce51684d5a07328af95fb3beffee1fad02bb39a4"
+    "bytes": 30389,
+    "sha256": "aded0f64423adb5b3726b0ba774cc59c3f50d6132df29bb27f6206d952a82b79"
   },
   {
     "path": "round10-provenance.json",
@@ -1758,6 +1758,76 @@
     "path": "round12/submission.json",
     "bytes": 1122,
     "sha256": "47dbd8d56a0345a34a5b9cee5257624863d6a43964481f8ea76c69474d9332ed"
+  },
+  {
+    "path": "round18/directional-vc/checks.json",
+    "bytes": 522,
+    "sha256": "dfc7654cd75cb69a6aa20924853441b7cf15cc61735846bb96d17a3dd9ce8608"
+  },
+  {
+    "path": "round18/directional-vc/JOURNAL.md",
+    "bytes": 2291,
+    "sha256": "1187a1d44ebd6fdb80dd4d47768ca4d52ab4764ab07f8816c6ce86257e9deec2"
+  },
+  {
+    "path": "round18/directional-vc/PROOF.md",
+    "bytes": 7807,
+    "sha256": "ec941ec60da936b030deaeac9cf903fd2311431faa00def31f11c074a48f7b27"
+  },
+  {
+    "path": "round18/directional-vc/README.md",
+    "bytes": 2836,
+    "sha256": "1d25f1ea6dee08e6d41d12963524c8c86ad1460a69161dabffa3e8b67ccbf3dd"
+  },
+  {
+    "path": "round18/directional-vc/verify.py",
+    "bytes": 3065,
+    "sha256": "647133594b49873df9853be23cd5d36af169a693f4dd80c8005d859628f9c7e6"
+  },
+  {
+    "path": "round18/directional-vc-review/check-results.json",
+    "bytes": 1637,
+    "sha256": "04a19b381219b8f16fb8f97c8a74be3ff72eb633318b5915208dfa345908ce3d"
+  },
+  {
+    "path": "round18/directional-vc-review/check_triangular_vc.py",
+    "bytes": 2781,
+    "sha256": "d72e2676e889f152e967c0fa4e35badba5cfec68ee039d62d7a3868083657f56"
+  },
+  {
+    "path": "round18/directional-vc-review/REVIEW.md",
+    "bytes": 5948,
+    "sha256": "dd3dc332e6318911cb7e8aa7e9839262bbcbc43bbdbb8fa0d08747609debe987"
+  },
+  {
+    "path": "round18/minimizer-lift/check_lift_obstruction.py",
+    "bytes": 2264,
+    "sha256": "9725c165e90edff0267b53530bf2eccc3c2da1ff89d3baa3370095c63378a5cb"
+  },
+  {
+    "path": "round18/minimizer-lift/checks.json",
+    "bytes": 1181,
+    "sha256": "f953433543162bb3047e8ab789d502b82804028ebf5c7121044fa72845abb167"
+  },
+  {
+    "path": "round18/minimizer-lift/JOURNAL.md",
+    "bytes": 1213,
+    "sha256": "3b581ce88414578bcba7aff17a573432d03ef93f14ca88c4bb88592595f8494a"
+  },
+  {
+    "path": "round18/minimizer-lift/RESEARCH.md",
+    "bytes": 6325,
+    "sha256": "bcf92c7a941bc44cdaac9dfc9cdb9c87f1ee44cad783a4cb3764bb47525050ec"
+  },
+  {
+    "path": "round18/minimizer-lift/REVIEW-root.md",
+    "bytes": 1565,
+    "sha256": "d987682d510b97172ff4257949a2be5ddbfcd5849486f819073b8590e170fb8a"
+  },
+  {
+    "path": "round18/REVIEW-integration.md",
+    "bytes": 1157,
+    "sha256": "b3570e0e26a6e8fad3326524cd69fe3f5bd28ee2d444e9b4574f9125c3ca09c7"
   },
   {
     "path": "round5-provenance.json",

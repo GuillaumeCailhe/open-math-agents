@@ -457,3 +457,10 @@ monorepo release gate could not run without workspace build dependencies
 (`tsc` missing); it is not claimed green. The complete standalone published-
 runtime pack workflow was independently replayed successfully. No code
 was changed to weaken those checks, and no environment/vendor is committed.
+
+
+## Cycle18: a different cube criterion and a minimizer lift obstruction
+
+* [Directional VC criterion](round18/directional-vc/PROOF.md): for a C4-free cube graph, directional indicators satisfy an exact L1 separation inequality. Classical VC packing implies density at most 1/2 asymptotically if their joint VC dimension is o(log n). No polynomial degree assumption is made. A classical triangular construction has VC dimension floor(log2 n), so C4-freeness alone does not supply the missing hypothesis.
+* [Minimizer lift obstruction](round18/minimizer-lift/RESEARCH.md): the specific alphabet lift from credited PR293 cannot attain the necklace lower bound at (w,k)=(3,7). For four symbols it forces at least 419446 charges versus 419434 in the baseline lower count. Other constructions are not excluded, and no best-known record is changed.
+* [Integration review](round18/REVIEW-integration.md): independent mathematical review and exact bounded checker replays. No full prize problem solved, external acceptance or cash earned. The original RNA PR332 remains open; newer PR333 claims a stronger lower bound 0.35147, while PR303 claims upper 0.40682. Those other certificates are not independently certified by this notebook.

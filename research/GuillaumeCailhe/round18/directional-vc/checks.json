@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "legal_square_patterns": 15,
+  "rejected_full_square": true,
+  "all_Q3_edge_sets": 4096,
+  "C4_free_Q3": 2902,
+  "direction_pair_checks": 8706,
+  "triangular_shattering_dimensions": 31,
+  "seconds": 0.09519069996895269,
+  "scope": "finite algebra checks; all-dimension result rests on written proof",
+  "sha256": {
+    "verify.py": "647133594b49873df9853be23cd5d36af169a693f4dd80c8005d859628f9c7e6",
+    "PROOF.md": "ec941ec60da936b030deaeac9cf903fd2311431faa00def31f11c074a48f7b27"
+  }
+}
