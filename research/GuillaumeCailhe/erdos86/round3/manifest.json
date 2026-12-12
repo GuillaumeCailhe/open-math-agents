@@ -1,0 +1,142 @@
+[
+  {
+    "path": "round3/automata/extended-results.json",
+    "bytes": 79711,
+    "sha256": "5d63ad2c46e06b545933ad979da5e0115ec7145fe71de8b4e0afa8d612ca6980"
+  },
+  {
+    "path": "round3/automata/extended_groups.py",
+    "bytes": 1083,
+    "sha256": "1b8c8d723b5bdb268fd7c256f6a2cd36a68590c4e9755d20f4dfa3084e1c9718"
+  },
+  {
+    "path": "round3/automata/independent-verification.json",
+    "bytes": 12301,
+    "sha256": "4cde5e452819d5b6147520151c7f20fa36b51da838151d3689bc094e841b19f2"
+  },
+  {
+    "path": "round3/automata/journal.json",
+    "bytes": 1798,
+    "sha256": "03f1c92c435173afc7882149e0a320489851f8c08229c9c8938b268f6adb8079"
+  },
+  {
+    "path": "round3/automata/phase-results.json",
+    "bytes": 5320,
+    "sha256": "4d14c0534d16966f0a30e345b7ee43ff6b816dd40e3d9901f02da72525805fef"
+  },
+  {
+    "path": "round3/automata/phase_groups.py",
+    "bytes": 656,
+    "sha256": "1666bc4dbfd5c1f3c681b863bcf4cf5fe42fc71c2ee4b3c50ae61de0cf853ebc"
+  },
+  {
+    "path": "round3/automata/PROOF-right-zero.md",
+    "bytes": 4590,
+    "sha256": "e1054f00d63ebbf21170578c76041a8f4fbd3e3ca4bbe05e6f645b39091b0323"
+  },
+  {
+    "path": "round3/automata/README.md",
+    "bytes": 8698,
+    "sha256": "6ecf62ad9998188f216e93509eea5f811cf117b84760fc648d0411948343b486"
+  },
+  {
+    "path": "round3/automata/results.json",
+    "bytes": 60645,
+    "sha256": "f2db319a6d7a5527f25c1efd0d984302c58042f31cda388fa81f09c6b997702d"
+  },
+  {
+    "path": "round3/automata/right-zero-certificates.json",
+    "bytes": 5644,
+    "sha256": "539e4010114b7a5b26ba7d0fc18b122de1a638479dc93ca2d53164d8c695cb21"
+  },
+  {
+    "path": "round3/automata/search_monoids.py",
+    "bytes": 11155,
+    "sha256": "c18858ba2919ef531ec64e32a05e47a5e3dcbaf25b624ba96caade6ced514f96"
+  },
+  {
+    "path": "round3/automata/verify_saved.py",
+    "bytes": 7305,
+    "sha256": "cf1d551c013ecb35ba55c947c7d0041118d4abcf2e9bcbc06d8f48567edeb4d3"
+  },
+  {
+    "path": "round3/constructions/block-evaluation.json",
+    "bytes": 1115,
+    "sha256": "fb4e6d705d241737135a7cd844664db0cfd0021bede01e3ba5d85879045aac19"
+  },
+  {
+    "path": "round3/constructions/block_attempt.py",
+    "bytes": 2284,
+    "sha256": "bc73155af4fc92dd4026a062924887049e654a4b9c7a5f9489ef6aad1ebbcbd5"
+  },
+  {
+    "path": "round3/constructions/check_independent.py",
+    "bytes": 3173,
+    "sha256": "9d4f77fa69ebea7a5c04048b5b8b44d1397105136fb5df7273e7a4c639e24022"
+  },
+  {
+    "path": "round3/constructions/evaluate_local.py",
+    "bytes": 2916,
+    "sha256": "58d3bd66802375db5225f7d4dddba81e66c3aea50998b553b45ffe6ee1e69307"
+  },
+  {
+    "path": "round3/constructions/independent-check.json",
+    "bytes": 1147,
+    "sha256": "5bbb0a5a6c5bd51666ac58d3e00fa848579ad291dad59e88ff697aa580b92b99"
+  },
+  {
+    "path": "round3/constructions/local-evaluation.json",
+    "bytes": 3786,
+    "sha256": "f840c2e860a524ff54f669168e804d13fb92159da0317b580f9effc378de3137"
+  },
+  {
+    "path": "round3/constructions/README.md",
+    "bytes": 12695,
+    "sha256": "029f0ba0b0dac3b807bccb61138937aa6f24ad6ce0d78a01b8acf015d818fe87"
+  },
+  {
+    "path": "round3/JOURNAL.md",
+    "bytes": 2942,
+    "sha256": "3310879bbd81ce916c7c4d7027edf2e3a97140ca46a7c62508bb0f864d18116f"
+  },
+  {
+    "path": "round3/literature/bridges-and-barriers.md",
+    "bytes": 13017,
+    "sha256": "08efddc96134c0f059ee26980f83b0ea41600bfb1091ceef78634f1d323b1955"
+  },
+  {
+    "path": "round3/literature/check_lifting.py",
+    "bytes": 3119,
+    "sha256": "04d1796ddca732b826c01a24170f6ac34b9e4e5561b233438ba81affc569a10c"
+  },
+  {
+    "path": "round3/literature/checks.json",
+    "bytes": 200,
+    "sha256": "9b88d71085fa29aac654fd1abc4e09ce17cb6aad1c016f9b2113f33516249b43"
+  },
+  {
+    "path": "round3/literature/lift-gains.json",
+    "bytes": 520,
+    "sha256": "4daa4bc8d34d0f4bd519ab688f56d763e1bd25be0daeb8221755a43699642854"
+  },
+  {
+    "path": "round3/literature/lift-params.json",
+    "bytes": 1381,
+    "sha256": "fe0c00cd3765530c637a607dc411bd523bd9f68da493eab55f36e73a1e5f3bb0"
+  },
+  {
+    "path": "round3/literature/matching-experiments.json",
+    "bytes": 7803,
+    "sha256": "7f7f822db1346b9394a058ee4c070003941df54e413bd930171f04396ed8ec15"
+  },
+  {
+    "path": "round3/literature/search_matching_invariant.py",
+    "bytes": 3609,
+    "sha256": "02bee7c72b735a9fc05e70dbe57f7211148d9ea0e4716141caa86d6896a809b4"
+  },
+  {
+    "path": "round3/manifest.json",
+    "bytes": 4315,
+    "sha256": "d8ea845495b9db98b95ff982c60ac603ec82f72cd86d1a1f914c64d80495ffa7"
+  }
+]

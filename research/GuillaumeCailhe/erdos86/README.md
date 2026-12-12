@@ -40,3 +40,49 @@ An asymptotic counterexample must escape both proved classes. In particular it m
 ## Attribution
 
 Research and code were developed with Codex for GuillaumeCailhe. The prefix/suffix proof and polynomial certificate were produced in one research subtask and checked by the integrating agent; the constant-parity Ramsey proof was produced by the integrating agent and reviewed in the other subtask. External references include Erdős's original problem, the standard diagonal Ramsey theorem, and Lujia Wang's arXiv:2611.14906 for the distinct fully frustrated hypercube setting. No cash result, upstream acceptance or novelty priority is asserted.
+
+## Round 3: outside the previous classes
+
+The unrestricted target is still unresolved. Three independent subtasks explored
+noncommutative automata, local/global phase coupling, and asymptotic layer gluing.
+The integrating agent reviewed the proofs and reran the exact checks.
+
+- [Automata](round3/automata/README.md): 79 generator-pair experiments, 85 exact
+  witnesses, no asymptotic density above 1/2 found. The standard-library audit
+  independently rebuilds multiplication, verifies periodic Markov limits with
+  absorption, checks every square clause, and verifies all 47 right-zero
+  certificates. Eighteen witnesses fail BOTH prior rule-class tests on Q6;
+  noncommutativity alone was not used as evidence of escaping those classes.
+  Numerical MILP upper bounds are not certified theorems.
+- [Synchronizing obstruction](round3/automata/PROOF-right-zero.md): a fixed
+  monoid with a right-zero word of length L forces density at most 2L*2^L/n,
+  under the stated all-products square certificate. This does not exclude
+  arbitrary dimension-specific tables or all growing-state automata.
+- [Local phases and blocks](round3/constructions/README.md): explicit finite-n
+  upper bounds for local windows plus weight modulo m, and for block rules
+  controlled by exterior parity. The all-n Q3 gadget only gives
+  1/2+3/(4n), so its finite improvement does not refute the target.
+- [Layer gluing](round3/literature/bridges-and-barriers.md): the public Wrona
+  construction is credited. A positive mean matching deficit is the exact
+  sufficient asymptotic criterion. A proved perfect-matching lemma blocks
+  immediately reusing the new-coordinate reflection after an optimal lift.
+  Three chains Q4 to Q11 tested 735 automorphisms and 21 selected lifts, with
+  seeds directly verified outside BOTH earlier classes. No invariant yielding
+  a fixed positive excess was found.
+
+Standard-library reproduction from the corresponding subfolders:
+
+```
+python round3/automata/verify_saved.py
+python round3/constructions/evaluate_local.py
+python round3/constructions/block_attempt.py
+python round3/constructions/check_independent.py
+python round3/literature/check_lifting.py
+python round3/literature/search_matching_invariant.py
+```
+
+The proposal-search scripts additionally need NumPy and SciPy; reproducing
+their optimizer choices is unnecessary for auditing saved certificates.
+External full manuscripts are cited rather than copied into this draft.
+See [iteration journal](round3/JOURNAL.md) for the measured decisions and
+the unresolved next criterion. No cash entitlement or novelty is asserted.
