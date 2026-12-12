@@ -215,3 +215,37 @@ Fixed ties in sign rounding and all asymptotic quantifiers are explicit.
 Finite checks are regression evidence; the written proofs carry the infinite
 statements. No novelty priority, external peer review, complete formalization,
 unrestricted solution, or entitlement to a prize is asserted.
+
+## Round7: compatible local controls and uniform near-Moore structure
+
+Neither unrestricted prize problem is solved. These are scoped proofs and
+method obstructions, with no claim of novelty or external acceptance.
+
+* [Local-control criterion](erdos86/round7/alignment/PROOF.md): bounded
+  residual parity complexity and an interaction graph of chromatic number
+  o(n) imply asymptotic edge density at most1/2. A common accounting lemma
+  only requires the sum of actual control-evaluation pattern counts to be
+  o(n). Extracting such a partition for general cubics remains unproved.
+* The same note gives an all-odd graphical quartic-gauge family requiring
+  a linear-dimensional common control, even allowing fixed residual parity
+  complexity. Its local interaction graph is a matching. All biases can be
+  strictly positive, but most tend to zero: this does NOT refute alignment
+  restricted to a fixed nonzero bias threshold.
+* [Admissible spin energy](erdos86/round7/admissible-affine/README.md): the
+  affine101 signed adjacency splits into unsigned interfaces B and a
+  fermionic part of norm sqrt(n). The required uniform bound on admissible
+  B energy remains unproved. Endpoint constraints alone allow density
+  tending to3/4 in a graph with forbidden internal squares; uncoupled
+  two-endpoint fibre recurrences give only5/8.
+* [Uniform local graph structure](erdos552/round7/RESEARCH.md): exact
+  subset pair-counting gives uniform variance and expansion bounds for
+  arbitrary subsets and irregular C4-free graphs. Every root has bounded
+  missing blocks outside epsilon N exceptions in the linear-excess band.
+  A matching deletion in classical polarity graphs gives an infinite
+  actual-graph obstruction to a pointwise bound, at excess3d-1. Completing
+  the approximate blocks to geometry is still an unproved step.
+
+The integrating agent read every proof and replayed all four new exact
+checkers. Separate agents cross-reviewed each workshop. Review reports are
+included. This is AI cross-review, not human peer review or formal proof.
+No award, full solution, or scientific priority is asserted.

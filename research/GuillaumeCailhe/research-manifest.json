@@ -130,6 +130,41 @@
     "sha256": "2dea5f1ebb30b2c61d7fd49bb51e447da842d762dff133e7df2f81135210ecfb"
   },
   {
+    "path": "erdos552/round7/check_local.py",
+    "bytes": 3905,
+    "sha256": "ab0ad5739a6f51724cfd64eef0aed703419b047061d4b719b446eeb231641458"
+  },
+  {
+    "path": "erdos552/round7/JOURNAL.md",
+    "bytes": 1714,
+    "sha256": "0bc6869a9bb769e80cd35907e536a831d70593239f85e2849379bd4629dd820f"
+  },
+  {
+    "path": "erdos552/round7/local-checks.json",
+    "bytes": 109082,
+    "sha256": "1b9a962e4b52edae0e15ef85767abc9eebbcba14b804084263aee8e9a0e8c6a2"
+  },
+  {
+    "path": "erdos552/round7/matching-obstruction-checks.json",
+    "bytes": 2742,
+    "sha256": "2ed63bdf2705184e4a402b97314bd9277a969403e628410a6eecfd1d7f85f188"
+  },
+  {
+    "path": "erdos552/round7/matching_obstruction.py",
+    "bytes": 3109,
+    "sha256": "e6865b909a89d23e69f2b310312425063884856ab6675c6543ba799352004e75"
+  },
+  {
+    "path": "erdos552/round7/RESEARCH.md",
+    "bytes": 11101,
+    "sha256": "2b8e2c95e04421a6f7d60040bf9437ddd8e18651fe64ee621fccfd81d4edc515"
+  },
+  {
+    "path": "erdos552/round7/REVIEW-affine.md",
+    "bytes": 3170,
+    "sha256": "987a49f2ec48abcadd4b15503accee809eb56f5335a8cbebca24715064994c65"
+  },
+  {
     "path": "erdos86/check_constant_curvature.py",
     "bytes": 1900,
     "sha256": "846d59eb4568976e5ff52662a2c9a4c1643254bf2de3423af9d9be86f0c9b89a"
@@ -700,14 +735,69 @@
     "sha256": "5dfdd83dd48e9e109932c255541796c862129a0ebc8ac57b33a20b9aa12886d8"
   },
   {
+    "path": "erdos86/round7/admissible-affine/checks.json",
+    "bytes": 829,
+    "sha256": "54c07b48830e380ca0f77e329dfc4c1331d67990484b2dfb3c24abb4dcda2c61"
+  },
+  {
+    "path": "erdos86/round7/admissible-affine/JOURNAL.md",
+    "bytes": 1511,
+    "sha256": "f6164961c572d459a378d1b753af2ba5ef6301896325db3ecd3a8ad5a89404bd"
+  },
+  {
+    "path": "erdos86/round7/admissible-affine/README.md",
+    "bytes": 5883,
+    "sha256": "6bd56fcfd5bff38747665bd410c43f6e3759cee747b0fea1e5b67f3be3bbc702"
+  },
+  {
+    "path": "erdos86/round7/admissible-affine/REVIEW-alignment.md",
+    "bytes": 5146,
+    "sha256": "08217392e77000c09ae6dcf450a1d49730980db52d2778ef69eef4bf0f62b794"
+  },
+  {
+    "path": "erdos86/round7/admissible-affine/verify.py",
+    "bytes": 2860,
+    "sha256": "2e0bcc3f9b9071bffc50c09c261b23e57c5c3b5f4b895e0065d17a08164a7fed"
+  },
+  {
+    "path": "erdos86/round7/alignment/checks.json",
+    "bytes": 892,
+    "sha256": "0ae0322ec7ca069fd3706158b417789fec69f02197313cd3e58f4411af52318e"
+  },
+  {
+    "path": "erdos86/round7/alignment/JOURNAL.md",
+    "bytes": 3606,
+    "sha256": "05a466b59cfa38b34d203c622415b814547d06ddd51ea2117505d4e4c4c0a76a"
+  },
+  {
+    "path": "erdos86/round7/alignment/PROOF.md",
+    "bytes": 10377,
+    "sha256": "9dc981b1a1f9618b7d8c5b6d650977ead84af6435c78acd47a93dc4266b88f4b"
+  },
+  {
+    "path": "erdos86/round7/alignment/README.md",
+    "bytes": 3641,
+    "sha256": "02d780f06e90a046caf841e10698322d15a9b472f31cb4e9cd9c2153b7cc516d"
+  },
+  {
+    "path": "erdos86/round7/alignment/REVIEW-ramsey.md",
+    "bytes": 6995,
+    "sha256": "ab2c3d43cb20b19b115bb97bcb827d328638e75f1f9ed5288b118acf22552da9"
+  },
+  {
+    "path": "erdos86/round7/alignment/verify.py",
+    "bytes": 7004,
+    "sha256": "9ff088f24be8b897a2f4863a01ba065bd76ec1e13f17948773c9a3f54ce163bf"
+  },
+  {
     "path": "erdos86/verify_prefix_theorem.py",
     "bytes": 5968,
     "sha256": "bace1a9f77d50991e15c282b5154d92ee53162ee05d497fb808a79bb27d1e4af"
   },
   {
     "path": "README.md",
-    "bytes": 14089,
-    "sha256": "d1f5fba6db508438d2669068118c26ff9df02e68a23bbd6711f3261e314b92ae"
+    "bytes": 16205,
+    "sha256": "70757b3cd827b07fc8ebb4075c35f2adea204cc9476d7b1ff4e1c4c98cf45b60"
   },
   {
     "path": "round5-provenance.json",
@@ -718,6 +808,11 @@
     "path": "round6-provenance.json",
     "bytes": 5595,
     "sha256": "a41a5993969f3b8e049a7110a514b2f05f72336b65292e02f30a2645ea6a5b0e"
+  },
+  {
+    "path": "round7-provenance.json",
+    "bytes": 4989,
+    "sha256": "a68d31438729f6fa5ce6e7c074227de266fed1a35731532e32b2c0237b969904"
   },
   {
     "path": "shallit9/audit/gaussian-msb-results.json",

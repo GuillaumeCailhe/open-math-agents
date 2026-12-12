@@ -1,0 +1,190 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "q": 4,
+      "d": 3,
+      "N": 15,
+      "e": 8,
+      "v": 0,
+      "x": 1,
+      "z": 11,
+      "point_v": [
+        1,
+        0,
+        0
+      ],
+      "point_x": [
+        1,
+        0,
+        2
+      ],
+      "point_z": [
+        0,
+        1,
+        0
+      ],
+      "deleted_matching": [
+        [
+          2,
+          11
+        ],
+        [
+          4,
+          12
+        ]
+      ],
+      "matching_size": 2,
+      "far_size": 4,
+      "x_far_neighbors": 3,
+      "x_missed_blocks": 4,
+      "C4free": true,
+      "min_degree": 3
+    },
+    {
+      "q": 8,
+      "d": 7,
+      "N": 63,
+      "e": 20,
+      "v": 0,
+      "x": 1,
+      "z": 55,
+      "point_v": [
+        1,
+        0,
+        0
+      ],
+      "point_x": [
+        1,
+        0,
+        2
+      ],
+      "point_z": [
+        0,
+        1,
+        0
+      ],
+      "deleted_matching": [
+        [
+          4,
+          55
+        ],
+        [
+          10,
+          56
+        ],
+        [
+          46,
+          61
+        ],
+        [
+          17,
+          58
+        ],
+        [
+          53,
+          59
+        ],
+        [
+          24,
+          60
+        ]
+      ],
+      "matching_size": 6,
+      "far_size": 12,
+      "x_far_neighbors": 7,
+      "x_missed_blocks": 8,
+      "C4free": true,
+      "min_degree": 7
+    },
+    {
+      "q": 16,
+      "d": 15,
+      "N": 255,
+      "e": 44,
+      "v": 0,
+      "x": 1,
+      "z": 239,
+      "point_v": [
+        1,
+        0,
+        0
+      ],
+      "point_x": [
+        1,
+        0,
+        2
+      ],
+      "point_z": [
+        0,
+        1,
+        0
+      ],
+      "deleted_matching": [
+        [
+          67,
+          246
+        ],
+        [
+          8,
+          239
+        ],
+        [
+          203,
+          247
+        ],
+        [
+          82,
+          248
+        ],
+        [
+          22,
+          240
+        ],
+        [
+          218,
+          253
+        ],
+        [
+          158,
+          245
+        ],
+        [
+          97,
+          250
+        ],
+        [
+          37,
+          242
+        ],
+        [
+          233,
+          251
+        ],
+        [
+          173,
+          243
+        ],
+        [
+          112,
+          252
+        ],
+        [
+          52,
+          244
+        ],
+        [
+          188,
+          249
+        ]
+      ],
+      "matching_size": 14,
+      "far_size": 28,
+      "x_far_neighbors": 15,
+      "x_missed_blocks": 16,
+      "C4free": true,
+      "min_degree": 15
+    }
+  ],
+  "theorem_scope": "Classical q=2^k seeds plus matching deletion yield all q>=4; finite instances q4,8,16 checked. This refutes a pointwise bounded-missing-block shortcut, not Ramsey552."
+}
