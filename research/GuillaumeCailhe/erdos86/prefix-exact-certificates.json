@@ -1,0 +1,768 @@
+{
+  "status": "passed",
+  "identity_dimensions": [
+    2,
+    60
+  ],
+  "exact_extremizers_checked": 236,
+  "negative_control_rejected": true,
+  "extremal_counts": [
+    {
+      "n": 2,
+      "edges": 3,
+      "upper": 3
+    },
+    {
+      "n": 3,
+      "edges": 8,
+      "upper": 8
+    },
+    {
+      "n": 4,
+      "edges": 20,
+      "upper": 20
+    },
+    {
+      "n": 5,
+      "edges": 48,
+      "upper": 48
+    },
+    {
+      "n": 6,
+      "edges": 112,
+      "upper": 112
+    },
+    {
+      "n": 7,
+      "edges": 256,
+      "upper": 256
+    },
+    {
+      "n": 8,
+      "edges": 576,
+      "upper": 576
+    },
+    {
+      "n": 9,
+      "edges": 1280,
+      "upper": 1280
+    },
+    {
+      "n": 10,
+      "edges": 2816,
+      "upper": 2816
+    },
+    {
+      "n": 11,
+      "edges": 6144,
+      "upper": 6144
+    },
+    {
+      "n": 12,
+      "edges": 13312,
+      "upper": 13312
+    },
+    {
+      "n": 13,
+      "edges": 28672,
+      "upper": 28672
+    },
+    {
+      "n": 14,
+      "edges": 61440,
+      "upper": 61440
+    },
+    {
+      "n": 15,
+      "edges": 131072,
+      "upper": 131072
+    },
+    {
+      "n": 16,
+      "edges": 278528,
+      "upper": 278528
+    },
+    {
+      "n": 17,
+      "edges": 589824,
+      "upper": 589824
+    },
+    {
+      "n": 18,
+      "edges": 1245184,
+      "upper": 1245184
+    },
+    {
+      "n": 19,
+      "edges": 2621440,
+      "upper": 2621440
+    },
+    {
+      "n": 20,
+      "edges": 5505024,
+      "upper": 5505024
+    },
+    {
+      "n": 21,
+      "edges": 11534336,
+      "upper": 11534336
+    },
+    {
+      "n": 22,
+      "edges": 24117248,
+      "upper": 24117248
+    },
+    {
+      "n": 23,
+      "edges": 50331648,
+      "upper": 50331648
+    },
+    {
+      "n": 24,
+      "edges": 104857600,
+      "upper": 104857600
+    },
+    {
+      "n": 25,
+      "edges": 218103808,
+      "upper": 218103808
+    },
+    {
+      "n": 26,
+      "edges": 452984832,
+      "upper": 452984832
+    },
+    {
+      "n": 27,
+      "edges": 939524096,
+      "upper": 939524096
+    },
+    {
+      "n": 28,
+      "edges": 1946157056,
+      "upper": 1946157056
+    },
+    {
+      "n": 29,
+      "edges": 4026531840,
+      "upper": 4026531840
+    },
+    {
+      "n": 30,
+      "edges": 8321499136,
+      "upper": 8321499136
+    },
+    {
+      "n": 31,
+      "edges": 17179869184,
+      "upper": 17179869184
+    },
+    {
+      "n": 32,
+      "edges": 35433480192,
+      "upper": 35433480192
+    },
+    {
+      "n": 33,
+      "edges": 73014444032,
+      "upper": 73014444032
+    },
+    {
+      "n": 34,
+      "edges": 150323855360,
+      "upper": 150323855360
+    },
+    {
+      "n": 35,
+      "edges": 309237645312,
+      "upper": 309237645312
+    },
+    {
+      "n": 36,
+      "edges": 635655159808,
+      "upper": 635655159808
+    },
+    {
+      "n": 37,
+      "edges": 1305670057984,
+      "upper": 1305670057984
+    },
+    {
+      "n": 38,
+      "edges": 2680059592704,
+      "upper": 2680059592704
+    },
+    {
+      "n": 39,
+      "edges": 5497558138880,
+      "upper": 5497558138880
+    },
+    {
+      "n": 40,
+      "edges": 11269994184704,
+      "upper": 11269994184704
+    },
+    {
+      "n": 41,
+      "edges": 23089744183296,
+      "upper": 23089744183296
+    },
+    {
+      "n": 42,
+      "edges": 47278999994368,
+      "upper": 47278999994368
+    },
+    {
+      "n": 43,
+      "edges": 96757023244288,
+      "upper": 96757023244288
+    },
+    {
+      "n": 44,
+      "edges": 197912092999680,
+      "upper": 197912092999680
+    },
+    {
+      "n": 45,
+      "edges": 404620279021568,
+      "upper": 404620279021568
+    },
+    {
+      "n": 46,
+      "edges": 826832744087552,
+      "upper": 826832744087552
+    },
+    {
+      "n": 47,
+      "edges": 1688849860263936,
+      "upper": 1688849860263936
+    },
+    {
+      "n": 48,
+      "edges": 3448068464705536,
+      "upper": 3448068464705536
+    },
+    {
+      "n": 49,
+      "edges": 7036874417766400,
+      "upper": 7036874417766400
+    },
+    {
+      "n": 50,
+      "edges": 14355223812243456,
+      "upper": 14355223812243456
+    },
+    {
+      "n": 51,
+      "edges": 29273397577908224,
+      "upper": 29273397577908224
+    },
+    {
+      "n": 52,
+      "edges": 59672695062659072,
+      "upper": 59672695062659072
+    },
+    {
+      "n": 53,
+      "edges": 121597189939003392,
+      "upper": 121597189939003392
+    },
+    {
+      "n": 54,
+      "edges": 247697979505377280,
+      "upper": 247697979505377280
+    },
+    {
+      "n": 55,
+      "edges": 504403158265495552,
+      "upper": 504403158265495552
+    },
+    {
+      "n": 56,
+      "edges": 1026820715040473088,
+      "upper": 1026820715040473088
+    },
+    {
+      "n": 57,
+      "edges": 2089670227099910144,
+      "upper": 2089670227099910144
+    },
+    {
+      "n": 58,
+      "edges": 4251398048237748224,
+      "upper": 4251398048237748224
+    },
+    {
+      "n": 59,
+      "edges": 8646911284551352320,
+      "upper": 8646911284551352320
+    },
+    {
+      "n": 60,
+      "edges": 17582052945254416384,
+      "upper": 17582052945254416384
+    }
+  ],
+  "finite_witness_certificates": [
+    {
+      "n": 2,
+      "edges": 3,
+      "exact_class_upper": 3,
+      "gap": 0,
+      "cuts": [
+        1
+      ],
+      "paths": [
+        {
+          "birth": 0,
+          "selected_weight": 2,
+          "path_upper": 2
+        },
+        {
+          "birth": 1,
+          "selected_weight": 1,
+          "path_upper": 1
+        }
+      ],
+      "integer_certificate": "passed",
+      "direct_cube": {
+        "edges": 3,
+        "squares_checked": 1,
+        "constant_curvature": true
+      }
+    },
+    {
+      "n": 3,
+      "edges": 8,
+      "exact_class_upper": 8,
+      "gap": 0,
+      "cuts": [
+        0,
+        0
+      ],
+      "paths": [
+        {
+          "birth": 0,
+          "selected_weight": 4,
+          "path_upper": 4
+        },
+        {
+          "birth": 1,
+          "selected_weight": 3,
+          "path_upper": 3
+        },
+        {
+          "birth": 2,
+          "selected_weight": 1,
+          "path_upper": 1
+        }
+      ],
+      "integer_certificate": "passed",
+      "direct_cube": {
+        "edges": 8,
+        "squares_checked": 6,
+        "constant_curvature": true
+      }
+    },
+    {
+      "n": 4,
+      "edges": 20,
+      "exact_class_upper": 20,
+      "gap": 0,
+      "cuts": [
+        0,
+        0,
+        2
+      ],
+      "paths": [
+        {
+          "birth": 0,
+          "selected_weight": 8,
+          "path_upper": 8
+        },
+        {
+          "birth": 1,
+          "selected_weight": 7,
+          "path_upper": 7
+        },
+        {
+          "birth": 2,
+          "selected_weight": 4,
+          "path_upper": 4
+        },
+        {
+          "birth": 3,
+          "selected_weight": 1,
+          "path_upper": 1
+        }
+      ],
+      "integer_certificate": "passed",
+      "direct_cube": {
+        "edges": 20,
+        "squares_checked": 24,
+        "constant_curvature": false
+      }
+    },
+    {
+      "n": 5,
+      "edges": 48,
+      "exact_class_upper": 48,
+      "gap": 0,
+      "cuts": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "paths": [
+        {
+          "birth": 0,
+          "selected_weight": 16,
+          "path_upper": 16
+        },
+        {
+          "birth": 1,
+          "selected_weight": 15,
+          "path_upper": 15
+        },
+        {
+          "birth": 2,
+          "selected_weight": 11,
+          "path_upper": 11
+        },
+        {
+          "birth": 3,
+          "selected_weight": 5,
+          "path_upper": 5
+        },
+        {
+          "birth": 4,
+          "selected_weight": 1,
+          "path_upper": 1
+        }
+      ],
+      "integer_certificate": "passed",
+      "direct_cube": {
+        "edges": 48,
+        "squares_checked": 80,
+        "constant_curvature": false
+      }
+    },
+    {
+      "n": 6,
+      "edges": 112,
+      "exact_class_upper": 112,
+      "gap": 0,
+      "cuts": [
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "paths": [
+        {
+          "birth": 0,
+          "selected_weight": 32,
+          "path_upper": 32
+        },
+        {
+          "birth": 1,
+          "selected_weight": 31,
+          "path_upper": 31
+        },
+        {
+          "birth": 2,
+          "selected_weight": 26,
+          "path_upper": 26
+        },
+        {
+          "birth": 3,
+          "selected_weight": 16,
+          "path_upper": 16
+        },
+        {
+          "birth": 4,
+          "selected_weight": 6,
+          "path_upper": 6
+        },
+        {
+          "birth": 5,
+          "selected_weight": 1,
+          "path_upper": 1
+        }
+      ],
+      "integer_certificate": "passed",
+      "direct_cube": {
+        "edges": 112,
+        "squares_checked": 240,
+        "constant_curvature": false
+      }
+    },
+    {
+      "n": 7,
+      "edges": 256,
+      "exact_class_upper": 256,
+      "gap": 0,
+      "cuts": [
+        0,
+        2,
+        2,
+        2,
+        1,
+        6
+      ],
+      "paths": [
+        {
+          "birth": 0,
+          "selected_weight": 64,
+          "path_upper": 64
+        },
+        {
+          "birth": 1,
+          "selected_weight": 63,
+          "path_upper": 63
+        },
+        {
+          "birth": 2,
+          "selected_weight": 57,
+          "path_upper": 57
+        },
+        {
+          "birth": 3,
+          "selected_weight": 42,
+          "path_upper": 42
+        },
+        {
+          "birth": 4,
+          "selected_weight": 22,
+          "path_upper": 22
+        },
+        {
+          "birth": 5,
+          "selected_weight": 7,
+          "path_upper": 7
+        },
+        {
+          "birth": 6,
+          "selected_weight": 1,
+          "path_upper": 1
+        }
+      ],
+      "integer_certificate": "passed",
+      "direct_cube": {
+        "edges": 256,
+        "squares_checked": 672,
+        "constant_curvature": false
+      }
+    },
+    {
+      "n": 8,
+      "edges": 576,
+      "exact_class_upper": 576,
+      "gap": 0,
+      "cuts": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        7
+      ],
+      "paths": [
+        {
+          "birth": 0,
+          "selected_weight": 128,
+          "path_upper": 128
+        },
+        {
+          "birth": 1,
+          "selected_weight": 127,
+          "path_upper": 127
+        },
+        {
+          "birth": 2,
+          "selected_weight": 120,
+          "path_upper": 120
+        },
+        {
+          "birth": 3,
+          "selected_weight": 99,
+          "path_upper": 99
+        },
+        {
+          "birth": 4,
+          "selected_weight": 64,
+          "path_upper": 64
+        },
+        {
+          "birth": 5,
+          "selected_weight": 29,
+          "path_upper": 29
+        },
+        {
+          "birth": 6,
+          "selected_weight": 8,
+          "path_upper": 8
+        },
+        {
+          "birth": 7,
+          "selected_weight": 1,
+          "path_upper": 1
+        }
+      ],
+      "integer_certificate": "passed",
+      "direct_cube": {
+        "edges": 576,
+        "squares_checked": 1792,
+        "constant_curvature": false
+      }
+    },
+    {
+      "n": 9,
+      "edges": 1280,
+      "exact_class_upper": 1280,
+      "gap": 0,
+      "cuts": [
+        0,
+        2,
+        3,
+        3,
+        2,
+        6,
+        3,
+        0
+      ],
+      "paths": [
+        {
+          "birth": 0,
+          "selected_weight": 256,
+          "path_upper": 256
+        },
+        {
+          "birth": 1,
+          "selected_weight": 255,
+          "path_upper": 255
+        },
+        {
+          "birth": 2,
+          "selected_weight": 247,
+          "path_upper": 247
+        },
+        {
+          "birth": 3,
+          "selected_weight": 219,
+          "path_upper": 219
+        },
+        {
+          "birth": 4,
+          "selected_weight": 163,
+          "path_upper": 163
+        },
+        {
+          "birth": 5,
+          "selected_weight": 93,
+          "path_upper": 93
+        },
+        {
+          "birth": 6,
+          "selected_weight": 37,
+          "path_upper": 37
+        },
+        {
+          "birth": 7,
+          "selected_weight": 9,
+          "path_upper": 9
+        },
+        {
+          "birth": 8,
+          "selected_weight": 1,
+          "path_upper": 1
+        }
+      ],
+      "integer_certificate": "passed",
+      "direct_cube": {
+        "edges": 1280,
+        "squares_checked": 4608,
+        "constant_curvature": false
+      }
+    },
+    {
+      "n": 10,
+      "edges": 2816,
+      "exact_class_upper": 2816,
+      "gap": 0,
+      "cuts": [
+        1,
+        1,
+        0,
+        3,
+        1,
+        5,
+        7,
+        6,
+        6
+      ],
+      "paths": [
+        {
+          "birth": 0,
+          "selected_weight": 512,
+          "path_upper": 512
+        },
+        {
+          "birth": 1,
+          "selected_weight": 511,
+          "path_upper": 511
+        },
+        {
+          "birth": 2,
+          "selected_weight": 502,
+          "path_upper": 502
+        },
+        {
+          "birth": 3,
+          "selected_weight": 466,
+          "path_upper": 466
+        },
+        {
+          "birth": 4,
+          "selected_weight": 382,
+          "path_upper": 382
+        },
+        {
+          "birth": 5,
+          "selected_weight": 256,
+          "path_upper": 256
+        },
+        {
+          "birth": 6,
+          "selected_weight": 130,
+          "path_upper": 130
+        },
+        {
+          "birth": 7,
+          "selected_weight": 46,
+          "path_upper": 46
+        },
+        {
+          "birth": 8,
+          "selected_weight": 10,
+          "path_upper": 10
+        },
+        {
+          "birth": 9,
+          "selected_weight": 1,
+          "path_upper": 1
+        }
+      ],
+      "integer_certificate": "passed",
+      "direct_cube": {
+        "edges": 2816,
+        "squares_checked": 11520,
+        "constant_curvature": false
+      }
+    }
+  ],
+  "scope": "Polynomial exact finite certificates and all-n proof identities; not unrestricted Erdos86"
+}

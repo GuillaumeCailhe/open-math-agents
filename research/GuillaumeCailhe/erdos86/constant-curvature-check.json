@@ -1,0 +1,9 @@
+{
+  "all_edge_patterns": 4096,
+  "c4_free": 2902,
+  "constant_pair_parity_c4_free": 730,
+  "odd_matrix_identities": 128,
+  "even_face_counts": 978,
+  "largest_retained_edge_count_in_q3_class": 9,
+  "status": "passed"
+}
