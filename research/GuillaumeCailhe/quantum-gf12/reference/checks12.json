@@ -1,0 +1,58 @@
+{
+  "modulus": 4179,
+  "tower_coefficients": [
+    1,
+    0,
+    0,
+    1
+  ],
+  "theta": 1582,
+  "basis_columns": [
+    1,
+    1582,
+    2735,
+    829,
+    1592,
+    1227,
+    3720,
+    2065,
+    2989,
+    1101,
+    868,
+    1664
+  ],
+  "evaluation_points": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "register_qubits": 36,
+  "scratch_qubits": 0,
+  "gates": {
+    "CX": 1236,
+    "CCX": 42
+  },
+  "generic_library_karatsuba_ccx": 63,
+  "paper_reported_gf12_multiplier_ccx": 51,
+  "checks": {
+    "independent_bilinear_basis_pairs": 144,
+    "packed_operand_pairs": 16777216,
+    "packed_circuit_trajectories": 33554432,
+    "accumulator_initials": [
+      0,
+      4095
+    ],
+    "failures": 0,
+    "input_restoration": true,
+    "arbitrary_accumulator": "exact termwise conjugation proof",
+    "quantum_phases": "X/CX/CCX only, exact phase-free permutation"
+  },
+  "seconds": 3.2816894000279717,
+  "official_verifier_run": false,
+  "competition_eligibility": "unverified",
+  "full_benchmark_improvement": "not measured"
+}
