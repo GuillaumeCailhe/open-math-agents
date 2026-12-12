@@ -153,3 +153,26 @@ treated as low-rank. A separate agent reviewed every step, and the integrating
 agent reran the exact small checks. Arbitrary vertex gauges and general
 higher-degree edge functions remain outside the theorem. No novelty priority
 or unrestricted solution is asserted.
+
+### Bounded parity perturbations and the cubic barrier
+
+The [extension](erdos86/round5/beyond-quadratic/PROOF.md) allows each sign
+to be a quadratic phase multiplied by an arbitrary function of at most s
+linear parities, for any fixed s. A biased product has Walsh-support span
+dimension at most2s+2log2(1/absolute_bias), so the preceding sunflower proof
+still applies only on dense directions. The result includes gauges given
+by a cubic polynomial phase times a bounded-parity function, provided the
+resulting graph is C4-free. It does not include arbitrary Boolean gauges.
+Two explicit counterexamples show why bounded cubic product rank or direct
+sums of polynomial coefficient spaces cannot substitute for parity spans.
+General cubic phases remain outside the proved result. An independent review
+and exact small checks passed; no unrestricted solution or priority is claimed.
+
+The [affine-curvature workshop](erdos86/round5/affine-curvature/README.md)
+proves a quadratic normal form up to arbitrary vertex gauges. It states a
+conditional Ramsey reduction for three homogeneous nonzero curvature patterns,
+but the required uniform sublinear operator norm bound is unproved. The zero
+pattern is explicitly excluded from that spectral hypothesis: its all-positive
+matrix has norm n and must instead use C4-freeness. Finite fourth-power and
+eigenvalue observations are not promoted to asymptotic statements. The affine
+class therefore remains outside the solved classes.

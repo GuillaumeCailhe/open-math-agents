@@ -132,6 +132,51 @@
       "published_utf8_lf_sha256": "b51661521ee63313117d821aae925a6f3f1f41cc1e5896c5a7d7fbe21e25bd71"
     },
     {
+      "path": "erdos86/round5/beyond-quadratic/checks.json",
+      "original_raw_sha256": "905fd95df1fb568f3764f6a30f74bc8cafb58f85f93083c9a4a08d5a04fdda82",
+      "published_utf8_lf_sha256": "905fd95df1fb568f3764f6a30f74bc8cafb58f85f93083c9a4a08d5a04fdda82"
+    },
+    {
+      "path": "erdos86/round5/beyond-quadratic/JOURNAL.md",
+      "original_raw_sha256": "548d75d5425c50f3e1c8c63481d07bfffa26d4aba435107fe2bdcd15c2960ce5",
+      "published_utf8_lf_sha256": "548d75d5425c50f3e1c8c63481d07bfffa26d4aba435107fe2bdcd15c2960ce5"
+    },
+    {
+      "path": "erdos86/round5/beyond-quadratic/PROOF.md",
+      "original_raw_sha256": "8ccc8cd36a5b87b859edd4a0533bb9ea7e98fd6da1ef79225f708ba741abf3c8",
+      "published_utf8_lf_sha256": "8ccc8cd36a5b87b859edd4a0533bb9ea7e98fd6da1ef79225f708ba741abf3c8"
+    },
+    {
+      "path": "erdos86/round5/beyond-quadratic/README.md",
+      "original_raw_sha256": "d4f1b4428c1c739d2186735042eef0cfd5b007ddd43ee6b2ebfeca493759f7fa",
+      "published_utf8_lf_sha256": "d4f1b4428c1c739d2186735042eef0cfd5b007ddd43ee6b2ebfeca493759f7fa"
+    },
+    {
+      "path": "erdos86/round5/beyond-quadratic/verify.py",
+      "original_raw_sha256": "a5abaecb59c0201a035530039b8315f0bacfd77a27435b63f2eda8eeb44a3a3a",
+      "published_utf8_lf_sha256": "a5abaecb59c0201a035530039b8315f0bacfd77a27435b63f2eda8eeb44a3a3a"
+    },
+    {
+      "path": "erdos86/round5/affine-curvature/README.md",
+      "original_raw_sha256": "480176ad2454ea3d836fdb81a288b498b407f5142ba922d4bc5d1f8ea6f24f8e",
+      "published_utf8_lf_sha256": "480176ad2454ea3d836fdb81a288b498b407f5142ba922d4bc5d1f8ea6f24f8e"
+    },
+    {
+      "path": "erdos86/round5/affine-curvature/JOURNAL.md",
+      "original_raw_sha256": "3857768363a4b0e219aeea800c832614e060ecd397b158957ece3ce604fc1cae",
+      "published_utf8_lf_sha256": "3857768363a4b0e219aeea800c832614e060ecd397b158957ece3ce604fc1cae"
+    },
+    {
+      "path": "erdos86/round5/affine-curvature/verify.py",
+      "original_raw_sha256": "10f293955e74b723bb2d754bc3b4beee0a3a45095e60fe0150f701ee80dea11c",
+      "published_utf8_lf_sha256": "10f293955e74b723bb2d754bc3b4beee0a3a45095e60fe0150f701ee80dea11c"
+    },
+    {
+      "path": "erdos86/round5/affine-curvature/checks.json",
+      "original_raw_sha256": "3483b9013a1091fe76cb825b2f6de567ec23327d1da6e44cd648316146af7d75",
+      "published_utf8_lf_sha256": "2bdd8be353bb8b995629e1c9e0eb4d33e52957e7e9d16c9253dd5411fea9c317"
+    },
+    {
       "path": "erdos552/round5/proof-attempt/attempt.md",
       "original_raw_sha256": "e5d2be79017b014d09ea222a28b2f08bac23a47df0c4d4b4c3bd5951d4f33d5b",
       "published_utf8_lf_sha256": "e5d2be79017b014d09ea222a28b2f08bac23a47df0c4d4b4c3bd5951d4f33d5b"
@@ -150,6 +195,11 @@
       "path": "erdos552/round5/proof-attempt/moment-model-checks.json",
       "original_raw_sha256": "33b6cefd0045783dfc37c5370c2b9072a71cd3b2ff85bd4cc08b88fee14bb18f",
       "published_utf8_lf_sha256": "d523832a63b9e88301e977f78cd814a2423335a0c79c9c13fe8b06ed38074b71"
+    },
+    {
+      "path": "erdos552/round5/proof-attempt/REVIEW-beyond.md",
+      "original_raw_sha256": "030a45f7830acac8a8befc41732008dfc79d5c6bdcbae97c0b3bcdbb8b16ef02",
+      "published_utf8_lf_sha256": "030a45f7830acac8a8befc41732008dfc79d5c6bdcbae97c0b3bcdbb8b16ef02"
     },
     {
       "path": "erdos552/round5/proof-attempt/REVIEW-curvature.md",
