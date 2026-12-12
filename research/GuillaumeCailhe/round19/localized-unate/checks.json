@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "legal_local_patterns": 15,
+  "full_square_rejected": true,
+  "C4_free_Q3": 2902,
+  "localized_subset_checks": 20314,
+  "fibre_unate_subset_checks": 19148,
+  "robust_graph_checks": 2902,
+  "approximation_derivative_checks": 1344,
+  "Fourier_tail_checks": 144,
+  "tournament_pair_checks": 73,
+  "tournament_shattering_examples": 3,
+  "seconds": 2.1406723000109196,
+  "sha256": {
+    "verify.py": "6b829fa9056928e1a7586395f358a80ae06b4bd526113ca2eb525dd87bb3b91a",
+    "PROOF.md": "3eaaf68814a8882083f1f4ccc3e305323ef83a90d9f7ad4606d90f5fa37c9046"
+  }
+}

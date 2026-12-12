@@ -1,0 +1,10 @@
+# Bounded theoretical journal —12 December2026 UTC
+
+1. Read cycle18 proof and independent review. The global direction-function VC dimension can be maximal even in a C4-free graph; simply inferring low VC remains unjustified. Restricting the high-direction family cannot be assumed to solve that obstacle.
+2. Revisited the square patterns and derived the pairwise sensitivity inequality. Summation yields a bound on every selected block S, with no hypotheses on remaining directions.
+3. Checked old notes: round5 already derives a half-density condition from low curvature influence, and low edge influence implies it by union bound. Thus the new low-edge-influence qualitative corollary overlaps existing work and is explicitly credited. Round8's near-unate annex uses bounded F2 degree to obtain juntas; no identical collective quantitative bound was found there.
+4. Applied the classical Fourier singleton identity for unate functions fibre by fibre, then Jensen twice. Result: selected mean bias<=1/sqrt(m), hence a dimension-free count of fixed-bias unate directions. No orientation alignment or bounded F2 degree needed.
+5. Derived robust approximation with coefficient1 on mean error, and an explicit Fourier-tail reading of the influence bound. Read primary Nisan--Szegedy Section2.1 and the Linial--Mansour--Nisan concentration statement; no new circuit theorem claimed.
+6. Integrating agent supplied the monotone tournament example with VC logarithmic in dimension. Included its all-dimension proof and small shattered sets, carefully restricted to refuting a global-VC inference rather than a high-bias inference.
+7. Implemented bounded exact tests. All listed fixtures passed. Independent scout review passed the proof and constants; added n>=2 explicitly to the spectral subsection. No large scan, old-file modification or external message/publication.
+8. Best/latest: localized sensitivity inequality and exact/robust unate finite bounds. Missing general step: C4-freeness does not presently give us sublinear sensitivity on arbitrary high directions. No solution, prize entitlement, optimality or novelty priority asserted.

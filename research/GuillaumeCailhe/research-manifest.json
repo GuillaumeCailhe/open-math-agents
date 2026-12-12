@@ -1161,8 +1161,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 30389,
-    "sha256": "aded0f64423adb5b3726b0ba774cc59c3f50d6132df29bb27f6206d952a82b79"
+    "bytes": 31877,
+    "sha256": "04dfe592482e19b8e2b0176f8c995ceb9cc2978d7060d66a0d9c89c227f3a58b"
   },
   {
     "path": "round10-provenance.json",
@@ -1828,6 +1828,126 @@
     "path": "round18/REVIEW-integration.md",
     "bytes": 1157,
     "sha256": "b3570e0e26a6e8fad3326524cd69fe3f5bd28ee2d444e9b4574f9125c3ca09c7"
+  },
+  {
+    "path": "round19/localized-unate/checks.json",
+    "bytes": 588,
+    "sha256": "9b3cad5f7434ef47a09bd64a00a56db12ae2b01c9fd29842fbf893af0e65c20d"
+  },
+  {
+    "path": "round19/localized-unate/JOURNAL.md",
+    "bytes": 2141,
+    "sha256": "95d5b5cb2d41ff7fa0327fa691992370e0bf57c88b5f82c2ae61d9ff73793946"
+  },
+  {
+    "path": "round19/localized-unate/PROOF.md",
+    "bytes": 9165,
+    "sha256": "3eaaf68814a8882083f1f4ccc3e305323ef83a90d9f7ad4606d90f5fa37c9046"
+  },
+  {
+    "path": "round19/localized-unate/README.md",
+    "bytes": 2920,
+    "sha256": "8c92041fac4e41623cdc0fc433ece5e311d5f7e73094c8a0f097c60ccf5d668f"
+  },
+  {
+    "path": "round19/localized-unate/verify.py",
+    "bytes": 6265,
+    "sha256": "6b829fa9056928e1a7586395f358a80ae06b4bd526113ca2eb525dd87bb3b91a"
+  },
+  {
+    "path": "round19/localized-unate-review/REVIEW.md",
+    "bytes": 4051,
+    "sha256": "4b7cb08a591f6088407a14fb9c38aba57e973eb439ba71973ed5329c6d69f191"
+  },
+  {
+    "path": "round19/minimum-mask/baseline-table.bin",
+    "bytes": 32768,
+    "sha256": "d4e149535e5d17f54bb10becfeeec54ffcea78735260c2e3c045b760a812db63"
+  },
+  {
+    "path": "round19/minimum-mask/candidate-table.bin",
+    "bytes": 32768,
+    "sha256": "be0ff4e8d4c5f415761d8a0b28e473b6aff8cdc0907aad84638648e0ad5fe91a"
+  },
+  {
+    "path": "round19/minimum-mask/claim.json",
+    "bytes": 268,
+    "sha256": "3da733028b598842b51a0ff39ab35019974d1795c305fd090a0649b0c7534bcd"
+  },
+  {
+    "path": "round19/minimum-mask/frontier-summary.json",
+    "bytes": 4813,
+    "sha256": "0a7929098478ee035c8304c225b318865f076db34fbab5538ac4bc7823f5c77e"
+  },
+  {
+    "path": "round19/minimum-mask/JOURNAL.md",
+    "bytes": 3180,
+    "sha256": "417618aaaa76aeb9d3ef60b159f89e3e72b43e259e406c7f6f4d7e21ae1b7899"
+  },
+  {
+    "path": "round19/minimum-mask/pair-results.json",
+    "bytes": 290,
+    "sha256": "6ba637cb814defbe23a481c0112bcb8feea0458d1a35f49fa8583476d2c8095a"
+  },
+  {
+    "path": "round19/minimum-mask/README.md",
+    "bytes": 9220,
+    "sha256": "910d9f39e71b1e74c98e11bfc0898d9177c126a02facde733fa9832e70953a5c"
+  },
+  {
+    "path": "round19/minimum-mask/REVIEW-root.md",
+    "bytes": 2450,
+    "sha256": "b1eab9da35ea5e9a0954b3204b8a65effebcbdb25f2d7b73bc906a99ce68d64c"
+  },
+  {
+    "path": "round19/minimum-mask/search-results.json",
+    "bytes": 1231,
+    "sha256": "8ee6dc74a0f8fe45ad9ad78de7da69819a6dea8ebf3259ef74062abdb85788a6"
+  },
+  {
+    "path": "round19/minimum-mask/verification.json",
+    "bytes": 1938,
+    "sha256": "c1d2ba0b1a5db2f1a8c97dc503e2c7f9bd8469712803c5e54230820cb06d2ad0"
+  },
+  {
+    "path": "round19/minimum-mask/verify_mask.py",
+    "bytes": 3040,
+    "sha256": "646b0059896cb06272e0bc369ec36930c5e0df0e10e6122d08493387eac204df"
+  },
+  {
+    "path": "round19/minimum-mask/verify_necklace_bound_root.py",
+    "bytes": 1539,
+    "sha256": "22260b41359de6f0bd6acf9129848c28980058911d054be78df9f39e38cb421b"
+  },
+  {
+    "path": "round19/minimum-mask/windows_priority.py",
+    "bytes": 996,
+    "sha256": "685a99ef2e003829e4f69ff419a1948900bdb347f49ffaea62c7ef609b853cd5"
+  },
+  {
+    "path": "round19/nk-ring/check-results.json",
+    "bytes": 328,
+    "sha256": "57e30b5eedda03591c9ddf857543b8ca2af3da80bd4c9147bca4cbbee3bca64f"
+  },
+  {
+    "path": "round19/nk-ring/JOURNAL.md",
+    "bytes": 971,
+    "sha256": "0c5ddcd195809e64894512d24c05e4ff1b3439caaad824e97a932aba98258fbb"
+  },
+  {
+    "path": "round19/nk-ring/PROOF.md",
+    "bytes": 5070,
+    "sha256": "d7b2bde2568dc2e0a2c94c6075cfefa5ccf0fd28e4ed4f327f60353a3d8a87b0"
+  },
+  {
+    "path": "round19/nk-ring/REVIEW-root.md",
+    "bytes": 1686,
+    "sha256": "6d6febc810678bd71f01ef1fe213a2001c02cf541d3ae9b46c57536d349044a6"
+  },
+  {
+    "path": "round19/nk-ring/verify_ring_bound.py",
+    "bytes": 2023,
+    "sha256": "1e8e77081ad978c5aa2d88a24b878a48590f25c922e824b12cc2345ecea83e5a"
   },
   {
     "path": "round5-provenance.json",

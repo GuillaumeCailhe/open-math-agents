@@ -1,0 +1,134 @@
+[
+  {
+    "pr": 293,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/293",
+    "head_sha": "0b3d8483e92d08c48053bdbc0b9ce4dabeb0e160",
+    "state": "open",
+    "author": "bigdegenenergy",
+    "notes_read": [
+      "pr293-evidence__minimizer-density-lower-bound-dna__bigdegenenergy-1__README.md"
+    ],
+    "heading": "# Exact optimal DNA forward scheme for (w,k) = (3,4)"
+  },
+  {
+    "pr": 107,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/107",
+    "head_sha": "fac38cbf993341b1e68e5f9fa728fc9657dcc651",
+    "state": "open",
+    "author": "sobrien032",
+    "notes_read": [
+      "pr107-evidence__minimizer-density-lower-bound-dna__sobrien032-8__README.md"
+    ],
+    "heading": "# An optimal DNA forward scheme for (7,8)"
+  },
+  {
+    "pr": 96,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/96",
+    "head_sha": "dfa271cfdc42bf5621a4b9fb5d313324b4e859f6",
+    "state": "open",
+    "author": "rich2600",
+    "notes_read": [
+      "pr96-evidence__minimizer-density-lower-bound-dna__rich2600-1__README.md"
+    ],
+    "heading": "# Optimal-density DNA forward sampling scheme for (w, k) = (4, 5), sigma = 4"
+  },
+  {
+    "pr": 84,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/84",
+    "head_sha": "b6781ef5b0499e7765901565eda11003a31f293e",
+    "state": "open",
+    "author": "sobrien032",
+    "notes_read": [
+      "pr84-evidence__minimizer-density-lower-bound-dna__sobrien032-7__README.md"
+    ],
+    "heading": "# An optimal four-letter forward scheme for (4,9)"
+  },
+  {
+    "pr": 83,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/83",
+    "head_sha": "22f9bde41491c01c56b8007098ff8c4aeacbef8f",
+    "state": "open",
+    "author": "sobrien032",
+    "notes_read": [
+      "pr83-evidence__minimizer-density-lower-bound-dna__sobrien032-6__README.md"
+    ],
+    "heading": "# An optimal four-letter forward scheme for (3,10)"
+  },
+  {
+    "pr": 46,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/46",
+    "head_sha": "18d4793ae9b8d9fd7d36c489084af9246ddb9273",
+    "state": "open",
+    "author": "sobrien032",
+    "notes_read": [
+      "pr46-evidence__minimizer-density-lower-bound-dna__sobrien032-5__README.md"
+    ],
+    "heading": "# An optimal DNA forward scheme for (6,7)"
+  },
+  {
+    "pr": 45,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/45",
+    "head_sha": "e9f2e4ec1c924525c27fbdbcf912f95ebe398a2a",
+    "state": "open",
+    "author": "sobrien032",
+    "notes_read": [
+      "pr45-evidence__minimizer-density-lower-bound-dna__sobrien032-4__README.md"
+    ],
+    "heading": "# An optimal DNA forward scheme for (5,6)"
+  },
+  {
+    "pr": 44,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/44",
+    "head_sha": "a600ea2492f598c704373cbb6f18e8b554e79c63",
+    "state": "open",
+    "author": "sobrien032",
+    "notes_read": [
+      "pr44-evidence__minimizer-density-lower-bound-dna__sobrien032-3__README.md"
+    ],
+    "heading": "# An optimal DNA forward scheme for (3,7)"
+  },
+  {
+    "pr": 41,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/41",
+    "head_sha": "fb482e3d4df2597416f6de51705f8b8ffa4cdb6f",
+    "state": "open",
+    "author": "sobrien032",
+    "notes_read": [
+      "pr41-evidence__minimizer-density-lower-bound-dna__sobrien032-2__README.md"
+    ],
+    "heading": "# An optimal DNA forward scheme for (4,5)"
+  },
+  {
+    "pr": 26,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/26",
+    "head_sha": "902be5be8d6eec3db6ca017742565a94ee6f22f8",
+    "state": "open",
+    "author": "rterzini",
+    "notes_read": [
+      "pr26-evidence__minimizer-density-lower-bound-dna__rterzini-1__README.md"
+    ],
+    "heading": "# Optimal (w=3, k=4) DNA Forward Sampling Scheme Attaining g_4(3, 4) = 439/1024"
+  },
+  {
+    "pr": 175,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/175",
+    "head_sha": "2c11d14f5a52e1828c04291f9a1dbf2c9dd97c9f",
+    "state": "closed",
+    "author": "ewre324",
+    "notes_read": [
+      "pr175-evidence__minimizer-density-lower-bound-dna__README.md"
+    ],
+    "heading": "# minimizer-density-lower-bound-dna: certified enclosure"
+  },
+  {
+    "pr": 3,
+    "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/3",
+    "head_sha": "44ef7bd9e34c654b5b22d551fd5999382e6161aa",
+    "state": "closed",
+    "author": "keddy24",
+    "notes_read": [
+      "pr3-evidence__minimizer-density-lower-bound-dna__keddy24-1__README.md"
+    ],
+    "heading": "# Optimal-density DNA forward sampling scheme: (w,k,sigma)=(3,4,4)"
+  }
+]

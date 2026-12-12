@@ -1,0 +1,76 @@
+{
+  "scheduling": {
+    "platform": "nt",
+    "below_normal_set": true,
+    "affinity_mask_set": 1
+  },
+  "method": "rotation-orbit aggregation; no search code imported",
+  "direct_crosschecks": [
+    {
+      "n": 4,
+      "alphabet": 2,
+      "compressed": 10,
+      "direct": 10
+    },
+    {
+      "n": 4,
+      "alphabet": 3,
+      "compressed": 45,
+      "direct": 45
+    },
+    {
+      "n": 7,
+      "alphabet": 2,
+      "compressed": 74,
+      "direct": 74
+    },
+    {
+      "n": 7,
+      "alphabet": 3,
+      "compressed": 1083,
+      "direct": 1083
+    },
+    {
+      "n": 10,
+      "alphabet": 2,
+      "compressed": 586,
+      "direct": 586
+    },
+    {
+      "n": 10,
+      "alphabet": 3,
+      "compressed": 28341,
+      "direct": 28341
+    }
+  ],
+  "tables": {
+    "baseline": {
+      "charges": 1688307856,
+      "density": "105519241/268435456",
+      "mask_class_lower_count": 1610885670,
+      "mask_class_lower_density": "805442835/2147483648",
+      "represented_contexts": 4294967296,
+      "nonempty_mask_orbits": 4115,
+      "sha256": "d4e149535e5d17f54bb10becfeeec54ffcea78735260c2e3c045b760a812db63"
+    },
+    "candidate": {
+      "charges": 1622832670,
+      "density": "811416335/2147483648",
+      "mask_class_lower_count": 1610885670,
+      "mask_class_lower_density": "805442835/2147483648",
+      "represented_contexts": 4294967296,
+      "nonempty_mask_orbits": 4115,
+      "sha256": "be0ff4e8d4c5f415761d8a0b28e473b6aff8cdc0907aad84638648e0ad5fe91a"
+    }
+  },
+  "simple_mod_reference": {
+    "charges": 1867226536,
+    "density": "233403317/536870912",
+    "mask_class_lower_count": 1610885670,
+    "mask_class_lower_density": "805442835/2147483648",
+    "represented_contexts": 4294967296,
+    "nonempty_mask_orbits": 4115
+  },
+  "universal_necklace_bound_count": 1610612770,
+  "improvement_over_derived_baseline": 65475186
+}

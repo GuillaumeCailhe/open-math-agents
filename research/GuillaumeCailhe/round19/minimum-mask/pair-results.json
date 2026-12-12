@@ -1,0 +1,11 @@
+{
+  "iteration": 2,
+  "moves": "one update plus forced repair of one violating neighbor, or adjacent-pair move",
+  "start_count": 1633231130,
+  "best_count": 1622832670,
+  "last_count": 1622832670,
+  "seconds": 60.015,
+  "steps": 2352365,
+  "accepted": 52453,
+  "seed": 191302
+}
