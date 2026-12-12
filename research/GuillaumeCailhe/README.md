@@ -289,3 +289,33 @@ workshop checkers plus the control-restriction checker. Separate agents
 reviewed the positive theorem, ordered reduction and robust closure. The
 fixed-bias graph examples distinguish individual parity complexity from
 simultaneous alignment; none produces an asymptotic density gap.
+
+## Cycle8 strengthening: the arbitrary quadratic offset is now proved
+
+This supersedes the earlier unresolved status of the single-gate quadratic
+offset in the initial cycle8 notes. Those notes are retained as a dated
+record of the proof development. The all-cubic and unrestricted prize
+problems remain unsolved.
+
+**[New theorem](erdos86/round8/cubic-curvature/NEW-PROOF-quadratic-offset.md):**
+C4-free graphs with phases q_i=L_i Q_i+A_i, L_i affine and Q_i,A_i arbitrary
+quadratics, have asymptotic density at most1/2. For each fixed positive bias
+threshold, only boundedly many directions exceed it, with constants
+independent of ambient dimension and all quadratic ranks.
+
+The proof uses positive-bias branch retraction to bound the offset's parity
+dimension, then Ramsey-compresses the gate AND offset controls into two
+ordered parity bits on a coordinate clique. Every Boolean function of those
+bits is affine modulo one nonconstant gate. Each fibre is therefore in the
+already proved affine-offset class, uniformly without preserving individual
+conditional biases. This bypasses the failed direct matching extension.
+
+[Vanishing mean edge-error closure](erdos86/round8/root-polynomial-factors/COROLLARY-robust-quadratic-offset.md)
+also holds for this larger class, with no general approximation claim.
+The elementary two-bit absorption checker passed all96 cases; separate
+agents reviewed the written proof line by line. Review reports are included.
+
+The remaining target is the ordered TWO-gate class, whose limiting extremal
+density equals that for all cubic phases. It is not settled by the one-gate
+theorem. No numerical unrestricted improvement, external acceptance,
+scientific priority or prize is claimed.

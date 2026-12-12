@@ -1,0 +1,35 @@
+{
+  "scope": "UTF8/LF publication of new follow-up files; previous canonical files preserved.",
+  "files": [
+    {
+      "path": "erdos86/round8/cubic-curvature/NEW-PROOF-quadratic-offset.md",
+      "original_raw_sha256": "728324c90bddfc1095bb41803326327cb26f6e682261a2159cb007ed0a5e30be",
+      "published_utf8_lf_sha256": "728324c90bddfc1095bb41803326327cb26f6e682261a2159cb007ed0a5e30be"
+    },
+    {
+      "path": "erdos86/round8/cubic-curvature/verify_quadratic_offset.py",
+      "original_raw_sha256": "42a9125085bd42a8379baffbcf0671a68d2f25bb9808fcc08fcac1c19415336c",
+      "published_utf8_lf_sha256": "42a9125085bd42a8379baffbcf0671a68d2f25bb9808fcc08fcac1c19415336c"
+    },
+    {
+      "path": "erdos86/round8/cubic-curvature/quadratic-offset-checks.json",
+      "original_raw_sha256": "391b28a2be7195a6f6fc3f1319f0a3cb09501aa4e095605cd7ca867498965580",
+      "published_utf8_lf_sha256": "f1bb0fa7f698984b759940d9a5dd59af28c0990d79e1221816697a55b022bb3c"
+    },
+    {
+      "path": "erdos86/round8/fixed-bias-structure/NEW-REVIEW-offset.md",
+      "original_raw_sha256": "2d1635c4d9c1187b20f90c94972aae7b98672e879e9938b6100437bc833314e7",
+      "published_utf8_lf_sha256": "2d1635c4d9c1187b20f90c94972aae7b98672e879e9938b6100437bc833314e7"
+    },
+    {
+      "path": "erdos86/round8/root-polynomial-factors/COROLLARY-robust-quadratic-offset.md",
+      "original_raw_sha256": "1e9671434fc3a3ee9785e924a7d4037556a5e0e0dfd296cfb1252903ecd03902",
+      "published_utf8_lf_sha256": "1e9671434fc3a3ee9785e924a7d4037556a5e0e0dfd296cfb1252903ecd03902"
+    },
+    {
+      "path": "erdos86/round8/root-polynomial-factors/NEW-REVIEW-offset.md",
+      "original_raw_sha256": "34f1dc8f197f390861b94d430156bb1db0ca764f96274b9f2b1c0e04f7a41385",
+      "published_utf8_lf_sha256": "34f1dc8f197f390861b94d430156bb1db0ca764f96274b9f2b1c0e04f7a41385"
+    }
+  ]
+}

@@ -840,6 +840,16 @@
     "sha256": "82066434000323b32abb5c9d46f81a9b3924b2e87cfe62bebfbc0785b9d836a2"
   },
   {
+    "path": "erdos86/round8/cubic-curvature/NEW-PROOF-quadratic-offset.md",
+    "bytes": 7977,
+    "sha256": "728324c90bddfc1095bb41803326327cb26f6e682261a2159cb007ed0a5e30be"
+  },
+  {
+    "path": "erdos86/round8/cubic-curvature/quadratic-offset-checks.json",
+    "bytes": 27655,
+    "sha256": "f1bb0fa7f698984b759940d9a5dd59af28c0990d79e1221816697a55b022bb3c"
+  },
+  {
     "path": "erdos86/round8/cubic-curvature/README.md",
     "bytes": 7995,
     "sha256": "4b3c7a3390a77b0fa72df23dd4d226e6aca547413a0ce7f0fbd49fc1c71cf0a4"
@@ -860,6 +870,11 @@
     "sha256": "56751b1c89828b51bfef0afe83398cd94e62ea7c8fbc20c1cb6b9504237fb74c"
   },
   {
+    "path": "erdos86/round8/cubic-curvature/verify_quadratic_offset.py",
+    "bytes": 1592,
+    "sha256": "42a9125085bd42a8379baffbcf0671a68d2f25bb9808fcc08fcac1c19415336c"
+  },
+  {
     "path": "erdos86/round8/fixed-bias-structure/checks.json",
     "bytes": 1006,
     "sha256": "0085cd48c35dad635284d3ae4ae982298783a0b95345b7420536e8e158763fca"
@@ -868,6 +883,11 @@
     "path": "erdos86/round8/fixed-bias-structure/JOURNAL.md",
     "bytes": 3651,
     "sha256": "91a5a2b23585afee16564c93741f3a12ca2d01d5eba8e4376d09468af302a1d7"
+  },
+  {
+    "path": "erdos86/round8/fixed-bias-structure/NEW-REVIEW-offset.md",
+    "bytes": 6707,
+    "sha256": "2d1635c4d9c1187b20f90c94972aae7b98672e879e9938b6100437bc833314e7"
   },
   {
     "path": "erdos86/round8/fixed-bias-structure/PROOF.md",
@@ -895,9 +915,19 @@
     "sha256": "363cfe6983624f85c5f85f8df1ebe01f9e5e964a46e375c0441b7bd2f16ef5bf"
   },
   {
+    "path": "erdos86/round8/root-polynomial-factors/COROLLARY-robust-quadratic-offset.md",
+    "bytes": 1091,
+    "sha256": "1e9671434fc3a3ee9785e924a7d4037556a5e0e0dfd296cfb1252903ecd03902"
+  },
+  {
     "path": "erdos86/round8/root-polynomial-factors/JOURNAL.md",
     "bytes": 1277,
     "sha256": "679d1c602b190bedc36be6acdb85091055938b59c1f6bdc83443be73afb9c81b"
+  },
+  {
+    "path": "erdos86/round8/root-polynomial-factors/NEW-REVIEW-offset.md",
+    "bytes": 1668,
+    "sha256": "34f1dc8f197f390861b94d430156bb1db0ca764f96274b9f2b1c0e04f7a41385"
   },
   {
     "path": "erdos86/round8/root-polynomial-factors/PROOF-robust-closure.md",
@@ -926,8 +956,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 18810,
-    "sha256": "ee0e1464a33248e57a42d83b43f3d16c828fe432632a885ec5ed9d2580dbf92c"
+    "bytes": 20531,
+    "sha256": "6d7719ed7efeec68ad8dfaa06897b1dbf593784541cc6970fc93a0569b256ac3"
   },
   {
     "path": "round5-provenance.json",
@@ -948,6 +978,11 @@
     "path": "round8-provenance.json",
     "bytes": 7475,
     "sha256": "7be60f2d34d7032494f9cb6eb29fbebcb413a2fc8751dca38b4d22605ff3cc6c"
+  },
+  {
+    "path": "round8b-provenance.json",
+    "bytes": 1889,
+    "sha256": "5c8b260136703facf2cd7dca5cb95651ef0af5d419de3e3955277938ae00ff81"
   },
   {
     "path": "shallit9/audit/gaussian-msb-results.json",
