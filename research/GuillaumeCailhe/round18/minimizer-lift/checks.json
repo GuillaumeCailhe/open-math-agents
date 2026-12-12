@@ -1,0 +1,41 @@
+{
+  "claim": "obstruction to one specified lift; not a nonexistence proof for all schemes",
+  "cases": [
+    {
+      "alphabet": 3,
+      "contexts": 60,
+      "orbits": 6,
+      "legal_offset_pairs": 7,
+      "minimum_charges_per_orbit": 5,
+      "necklace_minimum_per_orbit": 4,
+      "necklace_bound_count": 23622,
+      "lift_minimum_count": 23628,
+      "lift_minimum_density": "7876/19683",
+      "excess_over_bound": "2/19683"
+    },
+    {
+      "alphabet": 4,
+      "contexts": 120,
+      "orbits": 12,
+      "legal_offset_pairs": 7,
+      "minimum_charges_per_orbit": 5,
+      "necklace_minimum_per_orbit": 4,
+      "necklace_bound_count": 419434,
+      "lift_minimum_count": 419446,
+      "lift_minimum_density": "209723/524288",
+      "excess_over_bound": "3/262144"
+    },
+    {
+      "alphabet": 5,
+      "contexts": 180,
+      "orbits": 18,
+      "legal_offset_pairs": 7,
+      "minimum_charges_per_orbit": 5,
+      "necklace_minimum_per_orbit": 4,
+      "necklace_bound_count": 3906255,
+      "lift_minimum_count": 3906273,
+      "lift_minimum_density": "3906273/9765625",
+      "excess_over_bound": "18/9765625"
+    }
+  ]
+}

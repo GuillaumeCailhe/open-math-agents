@@ -1,0 +1,17 @@
+# HP folding: verified baselines, no record
+
+Public abstract square-lattice HP model. Own contact counts: **S85=52, S100a=47, S100b=46**, below published references53,48,50. No prize, new record or clinical result is claimed.
+
+The sequences in targets.json were independently expanded from Table1 of [Lesh--Mitzenmacher--Whitesides2003](https://www.eecs.harvard.edu/~michaelm/NEWWORK/postscripts/protein_folding.pdf) and match the current upstream target-source.json exactly.
+
+**S85 frontier correction:** [PR14](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/14), by andreasfp96-stack, and [PR199](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/199), by bigdegenenergy, already give contact upper53 despite stale catalogue text. For59 H sites, occupied rows R and columns C satisfy RC>=59, hence R+C>=16. Grid H-adjacencies are at most118-R-C; subtract49 covalent H--H bonds to get53. PR14 also claims a53-contact fold, not independently reverified here. Our own52 is only a baseline. Searching for54 is therefore stopped. S100a/b remain unresolved here; elementary parity bounds55/56 and grid bounds56/58 do not match their references.
+
+Own certificates: S85-longer-seed11001-best.json, S100a-baseline-seed11002-best.json, S100b-baseline-seed11003-best.json. Run `python verify_fold.py CERTIFICATE.json`. This standard-library verifier checks integral2D coordinates, unit bonds, self-avoidance, sequence length and every nonbonded H--H contact. It prints moves/contact pairs and writes nothing. With no argument it checks the public S64=42 fixture from the [REMC-HPPFP README](https://www.cs.ubc.ca/labs/algorithms/Projects/REMC-HPPFP/README.txt).
+
+score-checks.json: PASS on1479 fixed-first-bond9-residue walks and16 HP assignments,23664 native-versus-pairwise score comparisons, three malformed inputs, external fixture and all saved folds. An independent agent also reviewed the checker with89 valid and10 invalid fixtures; sibling biology-theory/REVIEW-HP.md records PASS.
+
+The own optimizer mixes pull geometry(credit LMW2003), pivots and reptation with Metropolis-style acceptance and temperature exchanges. This is an optimization heuristic, not an asserted unbiased thermodynamic sampler. Five seeded fixed-proposal runs used151million proposals and77.228seconds of search on one pinned CPU, BelowNormal priority; JIT/startup overhead is separate. Final100million-proposal warm S85 run stayed at52. results.json and individual result files preserve all attempts and source hashes.
+
+Measured environment: Python3.12.0, NumPy2.5.5, Numba0.68.1. With dependencies installed: `python search_hp.py S85 --steps 30000000 --seed 11001 --tag longer`. Existing dependencies were reused read-only through --numba-path; no install, training or large download. Certificate scores are deterministic integer arithmetic; identical stochastic trajectories are only claimed in the recorded software/platform.
+
+RNA PR332 was read-only: open/unmerged, mergeable, head d0efa8da23c7751ae66d6655adc36c3b68db1f14, no returned timeline comments. Its text already discloses PR303's stronger upper claim. Nothing was changed. No cash bio opportunity fully verified eligible for the participant under the applicable rules was found. No account, spending, contact, experiment, upstream submission or site/PR modification occurred. REVIEW-PHYLOGENY.md is the separate independent PASS review of the sibling 1-Dollo audit.

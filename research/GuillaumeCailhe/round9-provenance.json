@@ -1,0 +1,100 @@
+{
+  "scope": "UTF8/LF publication of frozen proof and final reviews/checks. Raw execution hashes remain distinguished.",
+  "files": [
+    {
+      "path": "erdos86/round9/bias-bootstrap/PROOF.md",
+      "original_raw_sha256": "b916af73ba14336babc36885ad43cc35ebed650f726846b927c429de3a09eafb",
+      "published_utf8_lf_sha256": "b916af73ba14336babc36885ad43cc35ebed650f726846b927c429de3a09eafb"
+    },
+    {
+      "path": "erdos86/round9/bias-bootstrap/QUADRATIC-FACTS.md",
+      "original_raw_sha256": "e58ddce22a3d8598ad5a0febab55a773ed79a31f5fee5046e5bc71ce85188aa0",
+      "published_utf8_lf_sha256": "e58ddce22a3d8598ad5a0febab55a773ed79a31f5fee5046e5bc71ce85188aa0"
+    },
+    {
+      "path": "erdos86/round9/bias-bootstrap/COROLLARY-robust-cubic.md",
+      "original_raw_sha256": "7edbffa413779e580cb7b546459dd35d2bd5238ec6d68648c343c5418fa897f8",
+      "published_utf8_lf_sha256": "7edbffa413779e580cb7b546459dd35d2bd5238ec6d68648c343c5418fa897f8"
+    },
+    {
+      "path": "erdos86/round9/bias-bootstrap/verify.py",
+      "original_raw_sha256": "75627eea3e8d220cd03f2e24f346380d94b9476df7e44c6243f807d6790b0da6",
+      "published_utf8_lf_sha256": "75627eea3e8d220cd03f2e24f346380d94b9476df7e44c6243f807d6790b0da6"
+    },
+    {
+      "path": "erdos86/round9/bias-bootstrap/checks.json",
+      "original_raw_sha256": "67356e6b0befb9e5cdeb3855934792b6b3be2f3fd4ab6cbeab64f761bc025429",
+      "published_utf8_lf_sha256": "e72bf980f203dc405bed46cc8b2d76c6ef29ac615ee69976a33e8ce845c85473"
+    },
+    {
+      "path": "erdos86/round9/bias-bootstrap/JOURNAL.md",
+      "original_raw_sha256": "c208ec640a7ef3b152174c614cffbfb6f33147e7d1f442ade95df0f063239fc0",
+      "published_utf8_lf_sha256": "c208ec640a7ef3b152174c614cffbfb6f33147e7d1f442ade95df0f063239fc0"
+    },
+    {
+      "path": "erdos86/round9/two-gate-structure/REVIEW-bootstrap.md",
+      "original_raw_sha256": "02971dbf23dadb7bd328b57d380e96b3c1192a594b89628dad01c245f01867b2",
+      "published_utf8_lf_sha256": "02971dbf23dadb7bd328b57d380e96b3c1192a594b89628dad01c245f01867b2"
+    },
+    {
+      "path": "erdos86/round9/two-gate-structure/verify_grid.py",
+      "original_raw_sha256": "4b6ba2047b616d802bb053c3ae7738fa100a13829564c6a28430d40385d4747f",
+      "published_utf8_lf_sha256": "4b6ba2047b616d802bb053c3ae7738fa100a13829564c6a28430d40385d4747f"
+    },
+    {
+      "path": "erdos86/round9/two-gate-structure/grid-checks.json",
+      "original_raw_sha256": "22d0bf986213bf4239793693670c3855de00f7cdb2543d88664a45d68ab35c7f",
+      "published_utf8_lf_sha256": "d8dd43d55e5a148a0882f214fd416716bc4e58d97b659e7bc11cb3b405bc0117"
+    },
+    {
+      "path": "erdos86/round9/two-gate-structure/JOURNAL.md",
+      "original_raw_sha256": "66831d36b06a6047310bd11f808a43718c8ecb264055b634fc4c9bfe0d845c74",
+      "published_utf8_lf_sha256": "66831d36b06a6047310bd11f808a43718c8ecb264055b634fc4c9bfe0d845c74"
+    },
+    {
+      "path": "erdos86/round9/mandatory-edges/REVIEW-bootstrap.md",
+      "original_raw_sha256": "a8720f061fa93bf6162a59daf3c00d8bcd3e18de6137a7957cfbc51186d581ae",
+      "published_utf8_lf_sha256": "a8720f061fa93bf6162a59daf3c00d8bcd3e18de6137a7957cfbc51186d581ae"
+    },
+    {
+      "path": "erdos86/round9/mandatory-edges/PRIMARY-BOUND.md",
+      "original_raw_sha256": "4c3a5b04997c3dabf5dc4b75ca219d5963e83b60354b1dca2268aae7a5e32ffd",
+      "published_utf8_lf_sha256": "4c3a5b04997c3dabf5dc4b75ca219d5963e83b60354b1dca2268aae7a5e32ffd"
+    },
+    {
+      "path": "erdos86/round9/mandatory-edges/JOURNAL.md",
+      "original_raw_sha256": "eb3b78e538e14ae3b7c906ce74b62426ca6e2a3ef53423fbe2f574189f34105e",
+      "published_utf8_lf_sha256": "eb3b78e538e14ae3b7c906ce74b62426ca6e2a3ef53423fbe2f574189f34105e"
+    },
+    {
+      "path": "erdos86/round9/mandatory-edges/check_induction_steps.py",
+      "original_raw_sha256": "fc069cc367d1277eea9c803271e9ed4163cd9f942e1141acbeac10d58616eef4",
+      "published_utf8_lf_sha256": "fc069cc367d1277eea9c803271e9ed4163cd9f942e1141acbeac10d58616eef4"
+    },
+    {
+      "path": "erdos86/round9/mandatory-edges/induction-step-checks.json",
+      "original_raw_sha256": "7a93d9d139a7e69ced2dac7f6d30110cc24f3fdff74e7c6ba069e6964c6a0b1a",
+      "published_utf8_lf_sha256": "5d2b369059782f641bb12fee460465e50664125847f40842c38736d8dd899d01"
+    },
+    {
+      "path": "erdos86/round9/global-certificates/REVIEW-bootstrap.md",
+      "original_raw_sha256": "8a87543797818e94a96e90c40c10fce531c5f906a40324f662ecba7a455d9af4",
+      "published_utf8_lf_sha256": "8a87543797818e94a96e90c40c10fce531c5f906a40324f662ecba7a455d9af4"
+    },
+    {
+      "path": "erdos86/round9/global-certificates/check_bootstrap_algebra.py",
+      "original_raw_sha256": "9045bac862c90e5d43c888cf7c8c1fc6824f5753044fb4bfa9667e4569298f61",
+      "published_utf8_lf_sha256": "9045bac862c90e5d43c888cf7c8c1fc6824f5753044fb4bfa9667e4569298f61"
+    },
+    {
+      "path": "erdos86/round9/global-certificates/bootstrap-algebra-checks.json",
+      "original_raw_sha256": "31a844ddd0712b412a75021dc4ec2da7ccfacb6d87184366c1801d8897064fd4",
+      "published_utf8_lf_sha256": "31a844ddd0712b412a75021dc4ec2da7ccfacb6d87184366c1801d8897064fd4"
+    },
+    {
+      "path": "erdos86/round9/integration-checks.json",
+      "original_raw_sha256": "70267eab8cdf6878f2eeacd17c1fcd54f59dcc40ca9c1528428b2932d883af77",
+      "published_utf8_lf_sha256": "39fca64cd0259c234cbdf9c7d98b912d62a9ee80074769313b86510cfb4226c5"
+    }
+  ]
+}

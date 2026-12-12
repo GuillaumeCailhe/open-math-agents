@@ -1,0 +1,1 @@
+{"status":"PASS","order":128,"modulus":2305843009213693951,"all_row_baseline_comparisons":802944,"checkpoint":{"path":"test-resume-row64.npz","bytes":79077,"sha256":"f5a4d2e531ba1addc48686f3c20b6cb6cbc9ffa374f60dee3e1b9f4812451c06"},"all_state_arrays_equal_to_fresh_scan":true,"memory":{"rss_bytes":110338048,"peak_rss_bytes":110338048}}

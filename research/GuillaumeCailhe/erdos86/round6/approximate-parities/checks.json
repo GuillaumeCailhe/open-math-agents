@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "q3_c4free_catalogue": 2902,
+  "selected_graphs": 64,
+  "entropy_projection_checks": 1668,
+  "robust_sunflower_checks": 8832,
+  "pair_error_bounds": 16896,
+  "high_entropy_admissible_gauges": [
+    {
+      "n": 3,
+      "edge_fourier_entropy": 2,
+      "retained_edges": 7,
+      "all_square_curvatures": -1
+    },
+    {
+      "n": 4,
+      "edge_fourier_entropy": 2,
+      "retained_edges": 16,
+      "all_square_curvatures": -1
+    },
+    {
+      "n": 5,
+      "edge_fourier_entropy": 4,
+      "retained_edges": 38,
+      "all_square_curvatures": -1
+    },
+    {
+      "n": 6,
+      "edge_fourier_entropy": 4,
+      "retained_edges": 92,
+      "all_square_curvatures": -1
+    },
+    {
+      "n": 7,
+      "edge_fourier_entropy": 6,
+      "retained_edges": 220,
+      "all_square_curvatures": -1
+    }
+  ],
+  "seconds": 0.7660000000032596,
+  "source_raw_sha256": "3cbe4821475576911ab2dac48d16928b388da171214c5e1592ea8f37d9476d17",
+  "scope": "Small exact regression; no unrestricted entropy hypothesis or proof of Erd\u0151s86."
+}

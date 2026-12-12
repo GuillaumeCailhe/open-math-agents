@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "factor_eliminations": 256,
+  "pointwise_factor_identities": 16384,
+  "rank_loss_and_Gauss_fibres": 998,
+  "balanced_low_combinations": 136,
+  "constant_low_combinations": 4,
+  "source_sha256": "75627eea3e8d220cd03f2e24f346380d94b9476df7e44c6243f807d6790b0da6",
+  "scope": "Bounded algebraic regressions; written proof and imported theorems carry infinite conclusion."
+}

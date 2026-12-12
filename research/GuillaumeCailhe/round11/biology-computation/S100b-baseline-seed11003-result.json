@@ -1,0 +1,65 @@
+{
+  "target": "S100b",
+  "initial_contacts": 0,
+  "best_contacts": 46,
+  "steps": 10000000,
+  "seed": 11003,
+  "replicas": 10,
+  "min_temp": 0.15,
+  "max_temp": 1.5,
+  "search_seconds": 6.861392399994656,
+  "startup_compile_seconds": 1.1212978000403382,
+  "history": [
+    {
+      "step": 0,
+      "contacts": 0
+    },
+    {
+      "step": 100000,
+      "contacts": 41
+    },
+    {
+      "step": 200000,
+      "contacts": 42
+    },
+    {
+      "step": 300000,
+      "contacts": 44
+    },
+    {
+      "step": 900000,
+      "contacts": 45
+    },
+    {
+      "step": 2700000,
+      "contacts": 46
+    }
+  ],
+  "stats_rows_pull_pivot_reptation_exchange": [
+    [
+      8000605,
+      2517652,
+      1346602
+    ],
+    [
+      1498604,
+      386381,
+      186321
+    ],
+    [
+      500791,
+      233166,
+      21063
+    ],
+    [
+      20000,
+      0,
+      8150
+    ]
+  ],
+  "published_contacts": 50,
+  "target_contacts": 51,
+  "target_beaten": false,
+  "numpy": "2.5.5",
+  "source_sha256": "85f4111fe15dfc630d1cbf478a15a436edf2d8e7bf1289a482656be3ff23934d"
+}

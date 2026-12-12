@@ -1,0 +1,105 @@
+{
+  "scope": "Published text is UTF8/LF; historical execution hashes refer to original bytes. Arithmetic sources are unchanged. Documentation paths may be adapted.",
+  "files": [
+    {
+      "path": "erdos86/round6/approximate-parities/checks.json",
+      "original_raw_sha256": "19f91de4dad218433b552b362e2d47a614a58ec4b3cc0257189d980d282a370e",
+      "published_utf8_lf_sha256": "e30d9ef8da08f3e669b13e676ed90dcb97ec7c619422cf5208517f666ed6cd98"
+    },
+    {
+      "path": "erdos86/round6/approximate-parities/JOURNAL.md",
+      "original_raw_sha256": "5a2737e9072e6ac451e3c225fe4eadf4792584f65088211cf0d2b781421846e6",
+      "published_utf8_lf_sha256": "5a2737e9072e6ac451e3c225fe4eadf4792584f65088211cf0d2b781421846e6"
+    },
+    {
+      "path": "erdos86/round6/approximate-parities/PROOF.md",
+      "original_raw_sha256": "aa640ccbef8122c78516d31032180e9d732cb3abeb9667b73828ed7a69329e39",
+      "published_utf8_lf_sha256": "aa640ccbef8122c78516d31032180e9d732cb3abeb9667b73828ed7a69329e39"
+    },
+    {
+      "path": "erdos86/round6/approximate-parities/README.md",
+      "original_raw_sha256": "b7397d248c18cdf547787219fb0fa818a069f381826edeee79c0025abd88cee1",
+      "published_utf8_lf_sha256": "b7397d248c18cdf547787219fb0fa818a069f381826edeee79c0025abd88cee1"
+    },
+    {
+      "path": "erdos86/round6/approximate-parities/verify.py",
+      "original_raw_sha256": "3cbe4821475576911ab2dac48d16928b388da171214c5e1592ea8f37d9476d17",
+      "published_utf8_lf_sha256": "3cbe4821475576911ab2dac48d16928b388da171214c5e1592ea8f37d9476d17"
+    },
+    {
+      "path": "erdos86/round6/cubic-structure/checks.json",
+      "original_raw_sha256": "0ff1a906ad0d1f739fcbdf1d92039e509287f5f691487f4e143ba9b89a160f9c",
+      "published_utf8_lf_sha256": "0ff1a906ad0d1f739fcbdf1d92039e509287f5f691487f4e143ba9b89a160f9c"
+    },
+    {
+      "path": "erdos86/round6/cubic-structure/JOURNAL.md",
+      "original_raw_sha256": "7d34b8794abe417c46708bbd088004ce6f8ac3068473d67923926524283cffa3",
+      "published_utf8_lf_sha256": "7d34b8794abe417c46708bbd088004ce6f8ac3068473d67923926524283cffa3"
+    },
+    {
+      "path": "erdos86/round6/cubic-structure/PROOF.md",
+      "original_raw_sha256": "a7a97bd24eeb8561afc5a299bb1d072b67c9a9c377a751092c2a868d74e30b52",
+      "published_utf8_lf_sha256": "a7a97bd24eeb8561afc5a299bb1d072b67c9a9c377a751092c2a868d74e30b52"
+    },
+    {
+      "path": "erdos86/round6/cubic-structure/README.md",
+      "original_raw_sha256": "591692364e50e03d3b14335044fe6b0870e967e0f6ef7809a5dc1fc21a70f8d0",
+      "published_utf8_lf_sha256": "591692364e50e03d3b14335044fe6b0870e967e0f6ef7809a5dc1fc21a70f8d0"
+    },
+    {
+      "path": "erdos86/round6/cubic-structure/REVIEW-approx.md",
+      "original_raw_sha256": "67f8159e480e74279682c8aea4b9aec80591fd9b845e310a8e0d2c4de5ac0baa",
+      "published_utf8_lf_sha256": "67f8159e480e74279682c8aea4b9aec80591fd9b845e310a8e0d2c4de5ac0baa"
+    },
+    {
+      "path": "erdos86/round6/cubic-structure/verify.py",
+      "original_raw_sha256": "5dfdd83dd48e9e109932c255541796c862129a0ebc8ac57b33a20b9aa12886d8",
+      "published_utf8_lf_sha256": "5dfdd83dd48e9e109932c255541796c862129a0ebc8ac57b33a20b9aa12886d8"
+    },
+    {
+      "path": "erdos86/round6/affine-spectral/checks.json",
+      "original_raw_sha256": "26a14257b80929e425797dec90fc0c4566479e1e21bc3779d2ba79a3db4ef0af",
+      "published_utf8_lf_sha256": "04d8769812e00c7d66427d631251e767fc493539c500735dbd5ec1729caa5c26"
+    },
+    {
+      "path": "erdos86/round6/affine-spectral/JOURNAL.md",
+      "original_raw_sha256": "f2b60663e5f811ff92c650385d29f11d3a7a40519f80a0fa4c681684780a3851",
+      "published_utf8_lf_sha256": "f2b60663e5f811ff92c650385d29f11d3a7a40519f80a0fa4c681684780a3851"
+    },
+    {
+      "path": "erdos86/round6/affine-spectral/README.md",
+      "original_raw_sha256": "e37676fbad10c06d5998b2b6ee55ed9ba8bc212515382034ac72c1af1ff9c4c5",
+      "published_utf8_lf_sha256": "00d18d65a0e16a710cb6927bcf72ca976a283077216ec2926d4e7d04823dd454"
+    },
+    {
+      "path": "erdos86/round6/affine-spectral/REVIEW-common-controls.md",
+      "original_raw_sha256": "ef2ef4c9a7cec90a6d7749cf20a54ad3f73919f45cfca473919d7ba8632bcde9",
+      "published_utf8_lf_sha256": "ef2ef4c9a7cec90a6d7749cf20a54ad3f73919f45cfca473919d7ba8632bcde9"
+    },
+    {
+      "path": "erdos86/round6/affine-spectral/verify.py",
+      "original_raw_sha256": "3fb62f71ca1900809d98d2b2f441b362279a0b86c3a53df07801ba0e5d8124e2",
+      "published_utf8_lf_sha256": "3fb62f71ca1900809d98d2b2f441b362279a0b86c3a53df07801ba0e5d8124e2"
+    },
+    {
+      "path": "erdos552/round6/check_formal_spectrum.py",
+      "original_raw_sha256": "3d707de96b10d9447c1f17329b7915f3ab7f7bf79b904e374a76bd769b82be20",
+      "published_utf8_lf_sha256": "3d707de96b10d9447c1f17329b7915f3ab7f7bf79b904e374a76bd769b82be20"
+    },
+    {
+      "path": "erdos552/round6/formal-spectrum-checks.json",
+      "original_raw_sha256": "59488a11b7b3d8e935148c88640c47e37c3d1a37a916ae2eb624711b15207b16",
+      "published_utf8_lf_sha256": "fffb96c5277672c8a105ad8f8aa9d3dcd5ada0690ca1f69c8f912913bae3708e"
+    },
+    {
+      "path": "erdos552/round6/JOURNAL.md",
+      "original_raw_sha256": "2adcc448cd23d4ce6f570d900d51958f8acefe80225ad3355a1e5a608fc8f24b",
+      "published_utf8_lf_sha256": "2adcc448cd23d4ce6f570d900d51958f8acefe80225ad3355a1e5a608fc8f24b"
+    },
+    {
+      "path": "erdos552/round6/RESEARCH.md",
+      "original_raw_sha256": "2dea5f1ebb30b2c61d7fd49bb51e447da842d762dff133e7df2f81135210ecfb",
+      "published_utf8_lf_sha256": "2dea5f1ebb30b2c61d7fd49bb51e447da842d762dff133e7df2f81135210ecfb"
+    }
+  ]
+}

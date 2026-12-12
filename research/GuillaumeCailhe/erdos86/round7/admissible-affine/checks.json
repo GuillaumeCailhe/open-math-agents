@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "interface_edges_checked": 1792,
+  "fermionic_basis_identities": 508,
+  "endpoint_faces_checked": 127,
+  "endpoint_gauge_counts": [
+    {
+      "n": 2,
+      "retained_edges": 2,
+      "total_edges": 4
+    },
+    {
+      "n": 3,
+      "retained_edges": 7,
+      "total_edges": 12
+    },
+    {
+      "n": 4,
+      "retained_edges": 20,
+      "total_edges": 32
+    },
+    {
+      "n": 5,
+      "retained_edges": 52,
+      "total_edges": 80
+    },
+    {
+      "n": 6,
+      "retained_edges": 128,
+      "total_edges": 192
+    },
+    {
+      "n": 7,
+      "retained_edges": 304,
+      "total_edges": 448
+    },
+    {
+      "n": 8,
+      "retained_edges": 704,
+      "total_edges": 1024
+    }
+  ],
+  "full_admissible_energy_bound_proved": false,
+  "all_gauge_enumerations": 0,
+  "eigenvalue_computations": 0
+}

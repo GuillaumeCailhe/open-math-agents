@@ -1,0 +1,9 @@
+# Annexe de limite : la proximité unate ne suit pas du biais fixé
+
+Cette annexe n'intervient pas dans PROOF.md et n'est pas le résultat central.
+
+Si un booléen f de degré F2≤D est à distance uniforme epsilon d'un booléen unate g, chaque variable pertinente de f a influence≥lambda=2^(1−D) : sa dérivée F2 non nulle de degré≤D−1 a poids relatif≥2^(−D+1), par l'induction élémentaire de poids minimum des polynômes multilinéaires. Les influences de f et g diffèrent d'au plus2epsilon, par union bound aux deux extrémités. Pour g unate, Inf_j(g)=|hat((−1)^g)({j})| ; Parseval donne sum_j Inf_j(g)²≤1. Donc, si epsilon<2^(−D), f a au plus `(lambda−2epsilon)^(−2)` variables pertinentes. Les ingrédients d'influence sont classiques ; voir notamment les définitions et la formule Fourier dans [Samorodnitsky–Trevisan](https://lucatrevisan.github.io/pubs/gowers.pdf). La conventionF2 est expressément distincte du degré réel de Nisan–Szegedy.
+
+Une conséquence combinatoire élémentaire : si des directions S d'un graphe C4-libre dépendent chacune d'au plus K COORDONNÉES, leur graphe d'interaction a dégénérescence≤2K. Une coloration à2K+1 couleurs rend toutes ces fonctions constantes sur chaque fibre de couleur. Au plus une direction peut y être retenue, sinon une face entière serait présente. Donc sum_(i∈S)p_i≤2K+1. Cela fournit un théorème restreint robuste si les hautes directions cubiques sont toutes suffisamment proches de fonctions unates, mais ne prouve pas cette hypothèse.
+
+Le graphe réel de RESEARCH.md réfute précisément une telle hypothèse automatique : son premier booléen a degré3 et2r+1 variables pertinentes. La borne précédente impose sa distance à TOUTE fonction unate≥`1/8−1/(2sqrt(2r+1))`, malgré densité directionnelle≥3/4 et C4-freeness des deux couleurs. Cette distance reste bornée loin de0 à grande dimension. Cela ne contredit aucun théorème de PROOF.md ; la bonne réduction collective par gates remplace justement ce raccourci individuel.

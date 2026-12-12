@@ -1,0 +1,5667 @@
+{
+  "status": "PASS",
+  "counts": {
+    "graphs": 10,
+    "subsets": 1020,
+    "roots": 1113,
+    "block_vertices": 216192
+  },
+  "graphs": [
+    {
+      "label": "external SD16 x C3 witness; all roots; not clique-defect",
+      "N": 48,
+      "d": 7,
+      "Delta": 7,
+      "e": 5,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 1,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 2,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 3,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 4,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 5,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 6,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 7,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 8,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 9,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 10,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 11,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 12,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 13,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 14,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 15,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 16,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 17,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 18,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 19,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 20,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 21,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 22,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 23,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 24,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 25,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 26,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 27,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 28,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 29,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 30,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 31,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 32,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 33,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 34,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 35,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 36,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 37,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 38,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 39,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 40,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 41,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 42,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 43,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 44,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 45,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 46,
+          "far": 4,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 47,
+          "far": 4,
+          "max_missed_blocks": 3
+        }
+      ]
+    },
+    {
+      "label": "prime polarity q=3, irregular",
+      "N": 13,
+      "d": 3,
+      "Delta": 4,
+      "e": 6,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 1,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 2,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 3,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 4,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 5,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 6,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 7,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 8,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 9,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 10,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 11,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 12,
+          "far": 0,
+          "max_missed_blocks": 2
+        }
+      ]
+    },
+    {
+      "label": "prime polarity q=5, irregular",
+      "N": 31,
+      "d": 5,
+      "Delta": 6,
+      "e": 10,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 1,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 2,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 3,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 4,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 5,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 6,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 7,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 8,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 9,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 10,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 11,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 12,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 13,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 14,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 15,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 16,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 17,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 18,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 19,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 20,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 21,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 22,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 23,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 24,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 25,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 26,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 27,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 28,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 29,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 30,
+          "far": 0,
+          "max_missed_blocks": 2
+        }
+      ]
+    },
+    {
+      "label": "polarity q=5 minus one vertex",
+      "N": 30,
+      "d": 4,
+      "Delta": 6,
+      "e": 17,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 1,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 2,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 3,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 4,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 5,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 6,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 7,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 8,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 9,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 10,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 11,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 12,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 13,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 14,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 15,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 16,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 17,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 18,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 19,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 20,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 21,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 22,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 23,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 24,
+          "far": 4,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 25,
+          "far": 4,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 26,
+          "far": 5,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 27,
+          "far": 5,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 28,
+          "far": 4,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 29,
+          "far": 4,
+          "max_missed_blocks": 1
+        }
+      ]
+    },
+    {
+      "label": "prime polarity q=7, irregular",
+      "N": 57,
+      "d": 7,
+      "Delta": 8,
+      "e": 14,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 1,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 2,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 3,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 4,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 5,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 6,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 7,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 8,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 9,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 10,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 11,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 12,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 13,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 14,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 15,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 16,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 17,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 18,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 19,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 20,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 21,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 22,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 23,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 24,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 25,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 26,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 27,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 28,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 29,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 30,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 31,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 32,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 33,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 34,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 35,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 36,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 37,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 38,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 39,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 40,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 41,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 42,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 43,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 44,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 45,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 46,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 47,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 48,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 49,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 50,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 51,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 52,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 53,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 54,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 55,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 56,
+          "far": 0,
+          "max_missed_blocks": 2
+        }
+      ]
+    },
+    {
+      "label": "polarity q=7 minus one vertex",
+      "N": 56,
+      "d": 7,
+      "Delta": 8,
+      "e": 13,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 1,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 2,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 3,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 4,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 5,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 6,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 7,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 8,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 9,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 10,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 11,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 12,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 13,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 14,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 15,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 16,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 17,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 18,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 19,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 20,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 21,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 22,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 23,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 24,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 25,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 26,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 27,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 28,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 29,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 30,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 31,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 32,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 33,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 34,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 35,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 36,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 37,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 38,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 39,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 40,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 41,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 42,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 43,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 44,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 45,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 46,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 47,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 48,
+          "far": 6,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 49,
+          "far": 6,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 50,
+          "far": 6,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 51,
+          "far": 6,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 52,
+          "far": 6,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 53,
+          "far": 6,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 54,
+          "far": 6,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 55,
+          "far": 6,
+          "max_missed_blocks": 2
+        }
+      ]
+    },
+    {
+      "label": "prime polarity q=11, irregular",
+      "N": 133,
+      "d": 11,
+      "Delta": 12,
+      "e": 22,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 1,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 2,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 3,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 4,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 5,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 6,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 7,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 8,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 9,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 10,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 11,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 12,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 13,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 14,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 15,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 16,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 17,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 18,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 19,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 20,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 21,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 22,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 23,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 24,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 25,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 26,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 27,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 28,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 29,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 30,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 31,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 32,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 33,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 34,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 35,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 36,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 37,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 38,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 39,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 40,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 41,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 42,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 43,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 44,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 45,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 46,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 47,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 48,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 49,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 50,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 51,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 52,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 53,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 54,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 55,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 56,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 57,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 58,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 59,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 60,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 61,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 62,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 63,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 64,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 65,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 66,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 67,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 68,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 69,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 70,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 71,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 72,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 73,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 74,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 75,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 76,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 77,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 78,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 79,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 80,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 81,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 82,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 83,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 84,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 85,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 86,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 87,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 88,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 89,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 90,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 91,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 92,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 93,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 94,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 95,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 96,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 97,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 98,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 99,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 100,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 101,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 102,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 103,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 104,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 105,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 106,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 107,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 108,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 109,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 110,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 111,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 112,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 113,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 114,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 115,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 116,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 117,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 118,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 119,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 120,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 121,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 122,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 123,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 124,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 125,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 126,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 127,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 128,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 129,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 130,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 131,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 132,
+          "far": 0,
+          "max_missed_blocks": 2
+        }
+      ]
+    },
+    {
+      "label": "polarity q=11 minus one vertex",
+      "N": 132,
+      "d": 11,
+      "Delta": 12,
+      "e": 21,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 1,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 2,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 3,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 4,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 5,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 6,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 7,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 8,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 9,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 10,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 11,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 12,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 13,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 14,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 15,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 16,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 17,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 18,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 19,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 20,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 21,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 22,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 23,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 24,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 25,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 26,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 27,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 28,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 29,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 30,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 31,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 32,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 33,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 34,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 35,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 36,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 37,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 38,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 39,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 40,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 41,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 42,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 43,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 44,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 45,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 46,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 47,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 48,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 49,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 50,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 51,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 52,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 53,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 54,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 55,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 56,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 57,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 58,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 59,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 60,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 61,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 62,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 63,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 64,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 65,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 66,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 67,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 68,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 69,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 70,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 71,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 72,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 73,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 74,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 75,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 76,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 77,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 78,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 79,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 80,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 81,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 82,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 83,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 84,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 85,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 86,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 87,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 88,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 89,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 90,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 91,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 92,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 93,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 94,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 95,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 96,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 97,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 98,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 99,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 100,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 101,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 102,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 103,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 104,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 105,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 106,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 107,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 108,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 109,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 110,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 111,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 112,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 113,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 114,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 115,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 116,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 117,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 118,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 119,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 120,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 121,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 122,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 123,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 124,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 125,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 126,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 127,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 128,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 129,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 130,
+          "far": 10,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 131,
+          "far": 10,
+          "max_missed_blocks": 2
+        }
+      ]
+    },
+    {
+      "label": "prime polarity q=17, irregular",
+      "N": 307,
+      "d": 17,
+      "Delta": 18,
+      "e": 34,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 1,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 2,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 3,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 4,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 5,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 6,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 7,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 8,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 9,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 10,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 11,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 12,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 13,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 14,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 15,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 16,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 17,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 18,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 19,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 20,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 21,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 22,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 23,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 24,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 25,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 26,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 27,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 28,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 29,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 30,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 31,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 32,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 33,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 34,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 35,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 36,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 37,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 38,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 39,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 40,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 41,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 42,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 43,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 44,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 45,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 46,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 47,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 48,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 49,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 50,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 51,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 52,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 53,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 54,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 55,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 56,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 57,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 58,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 59,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 60,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 61,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 62,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 63,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 64,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 65,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 66,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 67,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 68,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 69,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 70,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 71,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 72,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 73,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 74,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 75,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 76,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 77,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 78,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 79,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 80,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 81,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 82,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 83,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 84,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 85,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 86,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 87,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 88,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 89,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 90,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 91,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 92,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 93,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 94,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 95,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 96,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 97,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 98,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 99,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 100,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 101,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 102,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 103,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 104,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 105,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 106,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 107,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 108,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 109,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 110,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 111,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 112,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 113,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 114,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 115,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 116,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 117,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 118,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 119,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 120,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 121,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 122,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 123,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 124,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 125,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 126,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 127,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 128,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 129,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 130,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 131,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 132,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 133,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 134,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 135,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 136,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 137,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 138,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 139,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 140,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 141,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 142,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 143,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 144,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 145,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 146,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 147,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 148,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 149,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 150,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 151,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 152,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 153,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 154,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 155,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 156,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 157,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 158,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 159,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 160,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 161,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 162,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 163,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 164,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 165,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 166,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 167,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 168,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 169,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 170,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 171,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 172,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 173,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 174,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 175,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 176,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 177,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 178,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 179,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 180,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 181,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 182,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 183,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 184,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 185,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 186,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 187,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 188,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 189,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 190,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 191,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 192,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 193,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 194,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 195,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 196,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 197,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 198,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 199,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 200,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 201,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 202,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 203,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 204,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 205,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 206,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 207,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 208,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 209,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 210,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 211,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 212,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 213,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 214,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 215,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 216,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 217,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 218,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 219,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 220,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 221,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 222,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 223,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 224,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 225,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 226,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 227,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 228,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 229,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 230,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 231,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 232,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 233,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 234,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 235,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 236,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 237,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 238,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 239,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 240,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 241,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 242,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 243,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 244,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 245,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 246,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 247,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 248,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 249,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 250,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 251,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 252,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 253,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 254,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 255,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 256,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 257,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 258,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 259,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 260,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 261,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 262,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 263,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 264,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 265,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 266,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 267,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 268,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 269,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 270,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 271,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 272,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 273,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 274,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 275,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 276,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 277,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 278,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 279,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 280,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 281,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 282,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 283,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 284,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 285,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 286,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 287,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 288,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 289,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 290,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 291,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 292,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 293,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 294,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 295,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 296,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 297,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 298,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 299,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 300,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 301,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 302,
+          "far": 0,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 303,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 304,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 305,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 306,
+          "far": 0,
+          "max_missed_blocks": 2
+        }
+      ]
+    },
+    {
+      "label": "polarity q=17 minus one vertex",
+      "N": 306,
+      "d": 16,
+      "Delta": 18,
+      "e": 65,
+      "root_summary": [
+        {
+          "root": 0,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 1,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 2,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 3,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 4,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 5,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 6,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 7,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 8,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 9,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 10,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 11,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 12,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 13,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 14,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 15,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 16,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 17,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 18,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 19,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 20,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 21,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 22,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 23,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 24,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 25,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 26,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 27,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 28,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 29,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 30,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 31,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 32,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 33,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 34,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 35,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 36,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 37,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 38,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 39,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 40,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 41,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 42,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 43,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 44,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 45,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 46,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 47,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 48,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 49,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 50,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 51,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 52,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 53,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 54,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 55,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 56,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 57,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 58,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 59,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 60,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 61,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 62,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 63,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 64,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 65,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 66,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 67,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 68,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 69,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 70,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 71,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 72,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 73,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 74,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 75,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 76,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 77,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 78,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 79,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 80,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 81,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 82,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 83,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 84,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 85,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 86,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 87,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 88,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 89,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 90,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 91,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 92,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 93,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 94,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 95,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 96,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 97,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 98,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 99,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 100,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 101,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 102,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 103,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 104,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 105,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 106,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 107,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 108,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 109,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 110,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 111,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 112,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 113,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 114,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 115,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 116,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 117,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 118,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 119,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 120,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 121,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 122,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 123,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 124,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 125,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 126,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 127,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 128,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 129,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 130,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 131,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 132,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 133,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 134,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 135,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 136,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 137,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 138,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 139,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 140,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 141,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 142,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 143,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 144,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 145,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 146,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 147,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 148,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 149,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 150,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 151,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 152,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 153,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 154,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 155,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 156,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 157,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 158,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 159,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 160,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 161,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 162,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 163,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 164,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 165,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 166,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 167,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 168,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 169,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 170,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 171,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 172,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 173,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 174,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 175,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 176,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 177,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 178,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 179,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 180,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 181,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 182,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 183,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 184,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 185,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 186,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 187,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 188,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 189,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 190,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 191,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 192,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 193,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 194,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 195,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 196,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 197,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 198,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 199,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 200,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 201,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 202,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 203,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 204,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 205,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 206,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 207,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 208,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 209,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 210,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 211,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 212,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 213,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 214,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 215,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 216,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 217,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 218,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 219,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 220,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 221,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 222,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 223,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 224,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 225,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 226,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 227,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 228,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 229,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 230,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 231,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 232,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 233,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 234,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 235,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 236,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 237,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 238,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 239,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 240,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 241,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 242,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 243,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 244,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 245,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 246,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 247,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 248,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 249,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 250,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 251,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 252,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 253,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 254,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 255,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 256,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 257,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 258,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 259,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 260,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 261,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 262,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 263,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 264,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 265,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 266,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 267,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 268,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 269,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 270,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 271,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 272,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 273,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 274,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 275,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 276,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 277,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 278,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 279,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 280,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 281,
+          "far": 0,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 282,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 283,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 284,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 285,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 286,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 287,
+          "far": 0,
+          "max_missed_blocks": 3
+        },
+        {
+          "root": 288,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 289,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 290,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 291,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 292,
+          "far": 17,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 293,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 294,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 295,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 296,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 297,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 298,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 299,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 300,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 301,
+          "far": 17,
+          "max_missed_blocks": 1
+        },
+        {
+          "root": 302,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 303,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 304,
+          "far": 16,
+          "max_missed_blocks": 2
+        },
+        {
+          "root": 305,
+          "far": 16,
+          "max_missed_blocks": 2
+        }
+      ]
+    }
+  ],
+  "scope": "Finite exact checks of universal local lemmas, not asymptotic proof or new witness."
+}

@@ -1,0 +1,43 @@
+{
+  "read_date": "2026-12-12",
+  "catalogue": "https://lefttosolve.com/biology",
+  "repository": "https://github.com/lefttosolve-bio/left-to-solve-biology",
+  "problem": {
+    "id": "persistent-phylogeny-1-dollo-complexity",
+    "url": "https://lefttosolve.com/biology/p/persistent-phylogeny-1-dollo-complexity",
+    "json_url": "https://raw.githubusercontent.com/lefttosolve-bio/left-to-solve-biology/main/problems/persistent-phylogeny-1-dollo-complexity.json",
+    "listed_git_blob_sha": "2169a0e51b9e31625cf1898e319351c491c4c5ba",
+    "contract": "lean"
+  },
+  "audited_claim": {
+    "pr": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/340",
+    "author": "zxcipo753",
+    "state_at_read": "open",
+    "head_commit": "966b12a4f9931dd1f8e7c35215e4d4f15c2aeb1b",
+    "path": "notes/persistent-phylogeny-1-dollo-complexity/zxcipo753-1.md",
+    "scope_audited": "laminar forcing, closure-extension, greedy recognition, event-tree interpretation and coarse polynomial cost",
+    "not_audited": "criticisms of older algorithms and the claimed exponential trial-order family"
+  },
+  "primary_literature": [
+    {
+      "title": "Computing the Dollo-1 phylogeny in polynomial time",
+      "authors": "Bonizzoni, Della Vedova, Soto Gomez, Trucco",
+      "url": "https://arxiv.org/pdf/1611.01017",
+      "version": "v2, 16 June 2025",
+      "status": "arXiv manuscript claiming a general polynomial algorithm; not treated as a settled refereed result"
+    },
+    {
+      "title": "Dolphyin: a combinatorial algorithm for identifying 1-Dollo phylogenies in cancer",
+      "authors": "Feng and El-Kebir",
+      "url": "https://link.springer.com/article/10.1186/s13015-026-00303-2",
+      "published": "2026-06-08",
+      "status": "refereed article; general complexity described as open, linear phylogeny solved via consecutive ones"
+    }
+  ],
+  "financial_source": "https://lefttosolve.com/prizes",
+  "biology_offer_amount": null,
+  "biology_offer_verified": false,
+  "participant_eligibility_verified": false,
+  "historical_rna_pr_332_modified": false,
+  "external_mutations_performed": false
+}

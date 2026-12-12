@@ -1,0 +1,1 @@
+{"coefficient_check":8192,"Y":"sum1[a_n=2]z^n","mahler":"Y(z)-(1-z)Y(z²)-z(1-z²)Y(z⁴)+z(1-z⁴)Y(z⁸)=(z+z³+z⁷)/(1-z⁸)","A":"(1+4z+3z²+4z³)/(1-z⁴)-2Y(z)+(1-z)Y(z²)+2(1-z²)Y(z⁴)","scope":"Integer identities proved by indicator elimination; finite coefficient check only a regression."}

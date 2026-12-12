@@ -1,0 +1,241 @@
+{
+  "scope": "UTF8/LF publication; personal eligibility dossier omitted",
+  "files": [
+    {
+      "path": "round11/biology-theory/README.md",
+      "original_raw_sha256": "cbb32beded2f35bbbdd16f7d0c79fc849d46bb55149500131403e48c2385a2e0",
+      "published_utf8_lf_sha256": "cbb32beded2f35bbbdd16f7d0c79fc849d46bb55149500131403e48c2385a2e0"
+    },
+    {
+      "path": "round11/biology-theory/RESEARCH.md",
+      "original_raw_sha256": "21f7ca27990fb41e31134ed8530ea7ed433542bae6d7d9078a2c2a6a58733b19",
+      "published_utf8_lf_sha256": "21f7ca27990fb41e31134ed8530ea7ed433542bae6d7d9078a2c2a6a58733b19"
+    },
+    {
+      "path": "round11/biology-theory/JOURNAL.md",
+      "original_raw_sha256": "eb1104036331aaf139b46304a29ba855927d9c7bd610604e50aa7ac83a0bbce9",
+      "published_utf8_lf_sha256": "eb1104036331aaf139b46304a29ba855927d9c7bd610604e50aa7ac83a0bbce9"
+    },
+    {
+      "path": "round11/biology-theory/checker.py",
+      "original_raw_sha256": "830d7181cf0c53228b937ada44fe29c9d3a337df9cc34bb923fc6293e4dc4720",
+      "published_utf8_lf_sha256": "830d7181cf0c53228b937ada44fe29c9d3a337df9cc34bb923fc6293e4dc4720"
+    },
+    {
+      "path": "round11/biology-theory/checks.json",
+      "original_raw_sha256": "fea6e10c97054521c3e55510d3d245f99e8e0a3bd00d586b9eb91d77c090ddbb",
+      "published_utf8_lf_sha256": "c539ab1ff6562ec5dbf2be859e194a7132b2b1a04f21810348ae70e23cb064ff"
+    },
+    {
+      "path": "round11/biology-theory/sources.json",
+      "original_raw_sha256": "0caae89dc4c1abaafdde3886e00614b5230200071cc373ba1e36d0489f464c9c",
+      "published_utf8_lf_sha256": "0caae89dc4c1abaafdde3886e00614b5230200071cc373ba1e36d0489f464c9c"
+    },
+    {
+      "path": "round11/biology-theory/catalog-index.json",
+      "original_raw_sha256": "4965f53b666a13c90222ad13174e198fcb988ee920dcfbe065221dcfede137fe",
+      "published_utf8_lf_sha256": "4965f53b666a13c90222ad13174e198fcb988ee920dcfbe065221dcfede137fe"
+    },
+    {
+      "path": "round11/biology-theory/REVIEW-HP.md",
+      "original_raw_sha256": "79e4149f843c2c9930b6224bbad76e182e98b0a22662d982e1dc7f7382b39469",
+      "published_utf8_lf_sha256": "79e4149f843c2c9930b6224bbad76e182e98b0a22662d982e1dc7f7382b39469"
+    },
+    {
+      "path": "round11/biology-theory/review_hp.py",
+      "original_raw_sha256": "901c532fb7f8f25dc20ff1482427c0b13b5fa71eb60a2a02822c8935d63f8694",
+      "published_utf8_lf_sha256": "901c532fb7f8f25dc20ff1482427c0b13b5fa71eb60a2a02822c8935d63f8694"
+    },
+    {
+      "path": "round11/biology-theory/HP-review-checks.json",
+      "original_raw_sha256": "4084672954a7172d4feccc07f9ecfd19da94b27121b6ffcb6df1f9ca638d8b92",
+      "published_utf8_lf_sha256": "e8acb15689f118b935874903f9719541cb760c26af5f63c8fec61449d35c6a2c"
+    },
+    {
+      "path": "round11/biology-computation/frontier-prs.json",
+      "original_raw_sha256": "94d719a065246c9f9305e85dcddd739ce66e043b3cd3babb4adaf437b38c3b87",
+      "published_utf8_lf_sha256": "94d719a065246c9f9305e85dcddd739ce66e043b3cd3babb4adaf437b38c3b87"
+    },
+    {
+      "path": "round11/biology-computation/JOURNAL.md",
+      "original_raw_sha256": "1c80bbb4ef574835a8d6f5c7143c93b45151075c9a84f7905a90a3a392e6fac7",
+      "published_utf8_lf_sha256": "1c80bbb4ef574835a8d6f5c7143c93b45151075c9a84f7905a90a3a392e6fac7"
+    },
+    {
+      "path": "round11/biology-computation/prepare_targets.py",
+      "original_raw_sha256": "b7ca9ddad1db5f27ef4de97ce7ba8d628d9ba84ebcd0fcccc88b849722a2c65c",
+      "published_utf8_lf_sha256": "b7ca9ddad1db5f27ef4de97ce7ba8d628d9ba84ebcd0fcccc88b849722a2c65c"
+    },
+    {
+      "path": "round11/biology-computation/README.md",
+      "original_raw_sha256": "ef76ede26ba7b5e849d9dd237a5226522999dcae15b07e2829a102cd2c37772c",
+      "published_utf8_lf_sha256": "b2e81bd3bf42ba23faedf32cb106a995f2c646d717796121367b9c800bd92c8c",
+      "redaction": "Private nationality/residence context omitted from public copy."
+    },
+    {
+      "path": "round11/biology-computation/results.json",
+      "original_raw_sha256": "4cd7bd2546b0da262865b033f844fe465c0f187e552eb42a30c98460d5b213df",
+      "published_utf8_lf_sha256": "4ea3a0e039e94e0a4c75d3ef5b0e8499a2fc4a29543f706ccfa15a52697f97bc"
+    },
+    {
+      "path": "round11/biology-computation/REVIEW-PHYLOGENY.md",
+      "original_raw_sha256": "0aa96670b96cefe9e5170a92ac0e405d1f28e5513285d584af1e9c32932b04cb",
+      "published_utf8_lf_sha256": "0aa96670b96cefe9e5170a92ac0e405d1f28e5513285d584af1e9c32932b04cb"
+    },
+    {
+      "path": "round11/biology-computation/S100a-baseline-seed11002-best.json",
+      "original_raw_sha256": "49e4d55b6c27e229571e0b8bd36e5a98b9e69fa123ad02a532595bcac4745912",
+      "published_utf8_lf_sha256": "25af1173e562a21e28243537718952f977c6d2a9e7fcdca3acb095d7fcba0811"
+    },
+    {
+      "path": "round11/biology-computation/S100a-baseline-seed11002-result.json",
+      "original_raw_sha256": "42dbc770f76241a2799575b1e91b430836d43a14408a2738d991a86b27145eac",
+      "published_utf8_lf_sha256": "43f217d4e995dfb4f2c06886a1857f66ee4071c9accaad68e2300682fdfd1285"
+    },
+    {
+      "path": "round11/biology-computation/S100b-baseline-seed11003-best.json",
+      "original_raw_sha256": "c2e592043692eac7f7d147d1eddd23591aafacd1187980e151bc0d97483589ae",
+      "published_utf8_lf_sha256": "c5a04948e1c5dc61bfc18ca441471499f350d7871aaba7f8eb4c45dcd460410f"
+    },
+    {
+      "path": "round11/biology-computation/S100b-baseline-seed11003-result.json",
+      "original_raw_sha256": "b0549209e53d5f87624b9f7d64f937312823dc449e3a6163e6c292a50c0f6cb1",
+      "published_utf8_lf_sha256": "6d4c5a9c8d7e4d29fca3b09d744fdde90db914d98a65582d345851b5f78e8986"
+    },
+    {
+      "path": "round11/biology-computation/S85-baseline-seed11001-best.json",
+      "original_raw_sha256": "3b8a4fa556514897719fc1649381fd4e2af07175f49ab7921513aaa643e5b04a",
+      "published_utf8_lf_sha256": "af23c7c4977bb58318fbc081ec7818abfeee74b807448c1583576f059a150f31"
+    },
+    {
+      "path": "round11/biology-computation/S85-baseline-seed11001-result.json",
+      "original_raw_sha256": "b8f80243f2367c34531496eb815bfab2f9b43de9a21bddede8d2a79d172cc7a4",
+      "published_utf8_lf_sha256": "ab0670b1309e1c76ab82b6328ac8c384085da9f5784732c97d2f752c60c6ee6c"
+    },
+    {
+      "path": "round11/biology-computation/S85-longer-seed11001-best.json",
+      "original_raw_sha256": "3594915edc02abcb56b012e15fd495a42e4b4defeaca7171a21913253aa05b97",
+      "published_utf8_lf_sha256": "28beec94760708d25b25be2da7d0de8895584af5a9e8c0b249f8b194224e9be2"
+    },
+    {
+      "path": "round11/biology-computation/S85-longer-seed11001-result.json",
+      "original_raw_sha256": "80c60c800f876e01b5ff26581c147dbd4cef54dac8ba45cce204a14aec771d44",
+      "published_utf8_lf_sha256": "1e1ed341cd1e6d8286116de483d9556bd2929b9e85d670f15e06dff3817731b7"
+    },
+    {
+      "path": "round11/biology-computation/S85-warm-low-seed11011-result.json",
+      "original_raw_sha256": "e57e2a847599eea99a3f7ea346d1a7632a89590ef2850c295fa3b696b7edfab6",
+      "published_utf8_lf_sha256": "a3d78cf92c3f57335298fdfed37185c61c251877bb26dd5dab609a005053a661"
+    },
+    {
+      "path": "round11/biology-computation/score-checks.json",
+      "original_raw_sha256": "7ee74904dfddc365d620df410cf2b2e96cae23c0195ed761b979c417b449fdbb",
+      "published_utf8_lf_sha256": "a78eb6f73da57e98473cbc69bdabf964abff2062d5a064f13f354e394aadc28f"
+    },
+    {
+      "path": "round11/biology-computation/search_hp.py",
+      "original_raw_sha256": "85f4111fe15dfc630d1cbf478a15a436edf2d8e7bf1289a482656be3ff23934d",
+      "published_utf8_lf_sha256": "85f4111fe15dfc630d1cbf478a15a436edf2d8e7bf1289a482656be3ff23934d"
+    },
+    {
+      "path": "round11/biology-computation/target-source.json",
+      "original_raw_sha256": "9d1b0c8aa6efaa860b71e88e1bf98bfa323ec78be66954cdd08e7eaf208c9b7d",
+      "published_utf8_lf_sha256": "9d1b0c8aa6efaa860b71e88e1bf98bfa323ec78be66954cdd08e7eaf208c9b7d"
+    },
+    {
+      "path": "round11/biology-computation/targets.json",
+      "original_raw_sha256": "689af4955bc571fea43c01fca42783ce89525d6e03fc7e3f6535bb7351109808",
+      "published_utf8_lf_sha256": "3a9d7ff11ff4338d6598aa4c84ae8f8bbe0b5b2d19ebd397ec4eff4b759f89cf"
+    },
+    {
+      "path": "round11/biology-computation/test_score.py",
+      "original_raw_sha256": "f4ec862b48a763fbf49e23fcf30f835d557e8558538dc9b6e401c7781463ab46",
+      "published_utf8_lf_sha256": "f4ec862b48a763fbf49e23fcf30f835d557e8558538dc9b6e401c7781463ab46"
+    },
+    {
+      "path": "round11/biology-computation/verify_fold.py",
+      "original_raw_sha256": "0787c5bd56012ce163549b1387a4c81ed1a0f3d96aa01bd11f742d6d41f43640",
+      "published_utf8_lf_sha256": "0787c5bd56012ce163549b1387a4c81ed1a0f3d96aa01bd11f742d6d41f43640"
+    },
+    {
+      "path": "round11/quantum-circuits/README.md",
+      "original_raw_sha256": "b107bdfec8ec324385d2be690ef6bb764a9846fc0fc75c781f53052e705aaa5a",
+      "published_utf8_lf_sha256": "b107bdfec8ec324385d2be690ef6bb764a9846fc0fc75c781f53052e705aaa5a"
+    },
+    {
+      "path": "round11/quantum-circuits/JOURNAL.md",
+      "original_raw_sha256": "86a93e7815c44f6612dcfbcc5d816ebca491325a2ec084cbeb968cc6cfb5593a",
+      "published_utf8_lf_sha256": "86a93e7815c44f6612dcfbcc5d816ebca491325a2ec084cbeb968cc6cfb5593a"
+    },
+    {
+      "path": "round11/quantum-circuits/REVIEW.md",
+      "original_raw_sha256": "17a6f71e2f730f394db6595ae80a62f38870a775b54f3f66a60c89d0e5080d71",
+      "published_utf8_lf_sha256": "17a6f71e2f730f394db6595ae80a62f38870a775b54f3f66a60c89d0e5080d71"
+    },
+    {
+      "path": "round11/quantum-circuits/gf512_tensor.py",
+      "original_raw_sha256": "c5e9314cece5637a1cb217a6707e1cd9751c4988be5a220a0fd44c6eb56cc525",
+      "published_utf8_lf_sha256": "c5e9314cece5637a1cb217a6707e1cd9751c4988be5a220a0fd44c6eb56cc525"
+    },
+    {
+      "path": "round11/quantum-circuits/gf4096_tensor.py",
+      "original_raw_sha256": "dd4b8381ad2230d8a6c740f3775c2137dfb5c902ee61abf30d08a5fadeba7c47",
+      "published_utf8_lf_sha256": "dd4b8381ad2230d8a6c740f3775c2137dfb5c902ee61abf30d08a5fadeba7c47"
+    },
+    {
+      "path": "round11/quantum-circuits/tensor.json",
+      "original_raw_sha256": "8da7a39fcecc8fedf42df09723b45bebad6d91d3484d3bec798c2c00d279d8ef",
+      "published_utf8_lf_sha256": "4f868dea284ace5686b19e5e84701a6fc08ddb2fc179fbfdcc81556d0a35ca07"
+    },
+    {
+      "path": "round11/quantum-circuits/tensor12.json",
+      "original_raw_sha256": "3481260cca07236c6b7487241482dfd24956498a95d56ab8c962ea4f7f54e03f",
+      "published_utf8_lf_sha256": "ef1c8c82111e6f8383bd69a03522d36a66a57dfff832f08398a3ac4668c56a8f"
+    },
+    {
+      "path": "round11/quantum-circuits/circuit.json",
+      "original_raw_sha256": "0b7498ffb24389cd915b55de81c4fe8d3d979c39d0aa8d33484108436ae0d254",
+      "published_utf8_lf_sha256": "2c44f5a4e9ea13207b9a3a6148ad941e57a661d6e5cab6962dba4219cb3d3ebf"
+    },
+    {
+      "path": "round11/quantum-circuits/circuit12.json",
+      "original_raw_sha256": "92deab4705030636cab8507d08ce5ce3be987c12090fc1b68676b8df72f88301",
+      "published_utf8_lf_sha256": "b901a623e30bb962013dd5d7ba225b8ff54bb995a6d15ea280aa84d5743858fa"
+    },
+    {
+      "path": "round11/quantum-circuits/circuit12.kmx",
+      "original_raw_sha256": "72bb0b96fc860221784eb70fe89c42de35ad276ff460f1fbfd15ad3dc7d38a1d",
+      "published_utf8_lf_sha256": "72bb0b96fc860221784eb70fe89c42de35ad276ff460f1fbfd15ad3dc7d38a1d"
+    },
+    {
+      "path": "round11/quantum-circuits/checks.json",
+      "original_raw_sha256": "d382981a3b49bf15727818e33238a70c5f37d058e93e2cfaec5c6c6d0f85674a",
+      "published_utf8_lf_sha256": "12bea241786a28d927acdbe50ea83f3ee7e46b5a5ac876277ce8e4a5a81ece9c"
+    },
+    {
+      "path": "round11/quantum-circuits/checks12.json",
+      "original_raw_sha256": "24c9723546755514341a70bfa6f19f50feb39122afc9cab3e5eea5f7f66f7b8c",
+      "published_utf8_lf_sha256": "ee025e2fcceca7094e1b2f079b667da1c47d3aa3834281c2a12e55dad0c5040b"
+    },
+    {
+      "path": "round11/quantum-circuits/export_kmx.py",
+      "original_raw_sha256": "af050c30e54c8fa016d69f15850ffbc2292422bbd2ded2c0e6efffe7437334f3",
+      "published_utf8_lf_sha256": "af050c30e54c8fa016d69f15850ffbc2292422bbd2ded2c0e6efffe7437334f3"
+    },
+    {
+      "path": "round11/PRIZE-STATUS.md",
+      "original_raw_sha256": "95aa2314052496d1d9dd3aef45f09702d55d9634ba21c9cae450618732bfc3ef",
+      "published_utf8_lf_sha256": "95aa2314052496d1d9dd3aef45f09702d55d9634ba21c9cae450618732bfc3ef"
+    },
+    {
+      "path": "round11/integration-checks.json",
+      "original_raw_sha256": "84e21434aa09f6f4180a1437d2d7d732d6e1a9080cd2050bf20c643d05872023",
+      "published_utf8_lf_sha256": "cee8ed3d4811c830523ef686d1e8d0ee0279bf044ce158283a18eae90f2317fc"
+    },
+    {
+      "path": "round11/check_integration.py",
+      "original_raw_sha256": "60a06f788e960bd666336105d0476edb431ff69b5ff9459f408a6c675d528623",
+      "published_utf8_lf_sha256": "60a06f788e960bd666336105d0476edb431ff69b5ff9459f408a6c675d528623"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "dimensions": [
+    {
+      "n": 4,
+      "cube_edges": 32,
+      "G_edges": 16,
+      "middle_hexagons": 4,
+      "maximum_edge_load": 2,
+      "load_bound": 2,
+      "deletion_lower_bound": 2,
+      "gauges_tested": 32768,
+      "all_gauges": true,
+      "minimum_missing_observed": 2
+    },
+    {
+      "n": 5,
+      "cube_edges": 80,
+      "G_edges": 40,
+      "middle_hexagons": 20,
+      "maximum_edge_load": 4,
+      "load_bound": 4,
+      "deletion_lower_bound": 5,
+      "gauges_tested": 32,
+      "all_gauges": false,
+      "minimum_missing_observed": 13
+    },
+    {
+      "n": 6,
+      "cube_edges": 192,
+      "G_edges": 96,
+      "middle_hexagons": 80,
+      "maximum_edge_load": 6,
+      "load_bound": 6,
+      "deletion_lower_bound": 14,
+      "gauges_tested": 32,
+      "all_gauges": false,
+      "minimum_missing_observed": 37
+    },
+    {
+      "n": 7,
+      "cube_edges": 448,
+      "G_edges": 224,
+      "middle_hexagons": 280,
+      "maximum_edge_load": 8,
+      "load_bound": 9,
+      "deletion_lower_bound": 32,
+      "gauges_tested": 32,
+      "all_gauges": false,
+      "minimum_missing_observed": 96
+    },
+    {
+      "n": 8,
+      "cube_edges": 1024,
+      "G_edges": 512,
+      "middle_hexagons": 896,
+      "maximum_edge_load": 12,
+      "load_bound": 12,
+      "deletion_lower_bound": 75,
+      "gauges_tested": 32,
+      "all_gauges": false,
+      "minimum_missing_observed": 231
+    },
+    {
+      "n": 9,
+      "cube_edges": 2304,
+      "G_edges": 1152,
+      "middle_hexagons": 2688,
+      "maximum_edge_load": 16,
+      "load_bound": 16,
+      "deletion_lower_bound": 168,
+      "gauges_tested": 32,
+      "all_gauges": false,
+      "minimum_missing_observed": 550
+    }
+  ],
+  "scope": "Finite verification of a separately proved all-dimensional barrier; no unrestricted bound."
+}

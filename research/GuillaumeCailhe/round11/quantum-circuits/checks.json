@@ -1,0 +1,43 @@
+{
+  "tower_c0": 1,
+  "tower_c1": 2,
+  "theta": 38,
+  "modulus": 529,
+  "evaluation_points": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "basis_columns": [
+    1,
+    38,
+    386,
+    146,
+    276,
+    435,
+    484,
+    140,
+    246
+  ],
+  "register_qubits": 27,
+  "scratch_qubits": 0,
+  "gates": {
+    "CX": 674,
+    "CCX": 30
+  },
+  "baseline_karatsuba_ccx": 43,
+  "checks": {
+    "tensor_pairs": 262144,
+    "packed_circuit_trajectories": 524288,
+    "failures": 0,
+    "arbitrary_accumulator": "termwise exact conjugation proof; exhaustive c=0,511",
+    "input_restoration": true,
+    "nonzero_phase_gates": 0
+  },
+  "seconds": 2.243814699992072,
+  "official_verifier_run": false,
+  "competition_eligibility": "unverified",
+  "full_benchmark_improvement": "not measured"
+}

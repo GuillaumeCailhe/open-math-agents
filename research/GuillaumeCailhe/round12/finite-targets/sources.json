@@ -1,0 +1,15 @@
+{
+  "checked_date": "2026-12-12",
+  "cash_prize_won": false,
+  "original_erdos_offer_publication_verified_for_selected_small_targets": false,
+  "sources": [
+    {"url": "https://www.combinatoricsfoundation.org/erd%C5%91s-problems", "access": "direct web open", "role": "current payer policy; discretion, original-publication and journal requirements; AI allocation"},
+    {"url": "https://lefttosolve.com/p/Erdos32.erdos_32", "access": "direct web open", "role": "current o(log^2 N) target and displayed $50"},
+    {"url": "https://www.erdosproblems.com/32", "access": "indexed primary-registry text; direct robots blocked", "role": "Guy attribution of $50 specifically to O(log N)"},
+    {"url": "https://lefttosolve.com/p/Erdos470.erdos_470.parts.ii", "access": "direct web open", "role": "current primitive-weird infinitude target and displayed $10"},
+    {"url": "https://www.erdosproblems.com/470", "access": "indexed primary-registry text; direct robots blocked", "role": "Guy attribution of $10 to odd-weird existence"},
+    {"url": "https://www.erdosproblems.com/1052", "access": "indexed primary-registry text; direct robots blocked", "role": "$10 finiteness question; ten cents per new example; five known examples"},
+    {"url": "https://arxiv.org/html/2207.12906", "access": "direct primary-paper open", "role": "Fang Theorem 1.1 n<10^21 and Theorem 1.2 n<10^28 with abundance<10^14"},
+    {"url": "https://doi.org/10.4153/CMB-1975-021-9", "access": "direct primary-paper PDF open", "role": "Wall 1975 pp.115-116, fifth example and existing stronger small-valuation classifications"}
+  ]
+}

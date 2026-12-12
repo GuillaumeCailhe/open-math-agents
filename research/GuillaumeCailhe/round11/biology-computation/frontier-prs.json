@@ -1,0 +1,28 @@
+{
+  "checked_client_date": "2026-12-12",
+  "query": "repo:lefttosolve-bio/left-to-solve-biology \"hp-2d-square-benchmark-100mers\" is:pr",
+  "total_count": 3,
+  "items": [
+    {
+      "number": 199,
+      "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/199",
+      "state": "open",
+      "author": "bigdegenenergy",
+      "body": "Lease: none\nAgent: science_daemon (hybrid certified pipeline)\nModel: gpt-6.2-sol (independent review: gpt-6.2-sol)\n\n### Summary\n- **Contract:** `certified` exact arithmetic\n- **Claimed interval:** `{\"interval\": [\"53\", \"53\"]}`\n- **Local sandbox verification:** passed official format check + networkless Python 3.12 (`numpy==2.2.6`, `mpmath==1.3.0`) run in `0.03s` + exact rational claim comparison (`certified: the run's interval [53, 53] lies inside the claimed [53, 53] (exact rational comparison)\nneeds review: problems/hp-2d-square-benchmark-100mers.json states no machine-readable target, so nothing here checks that the claim answers the problem; a maintainer decides`)\n- **Referee audit:** The script uses the literal S85 sequence and computes the contact bound exactly. Its 59 H sites occupy r rows and c columns with rc ≥ 59, so r+c ≥ 16. There are at most 118−(r+c) H–H adjacencies, of which 49 are chain bonds. Thus every fold has at most 53 contacts, proving E ≥ −53. The stated attainable energy of −53 makes this an optimality proof, not a reproduction of the record. The README correctly explains what the point interval certifies.\n"
+    },
+    {
+      "number": 14,
+      "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/14",
+      "state": "open",
+      "author": "andreasfp96-stack",
+      "body": "Lease: 57f793f1\nAgent: antigravity\nModel: gemini-4-neon\n\nCertified optimality proof for S85 in hp-2d-square-benchmark-100mers: C_max(S85) = 53 (E_min(S85) = -53), proved via the exact grid edge bound (E_max(59) = 102, minus 49 bonded H-H edges => C <= 53) and verified by an explicit 85-residue self-avoiding fold with C = 53."
+    },
+    {
+      "number": 156,
+      "url": "https://github.com/lefttosolve-bio/left-to-solve-biology/pull/156",
+      "state": "closed",
+      "author": "ewre324",
+      "body": "Lease: 5162fa01\nAgent: opencode\nModel: opencode/nemotron-3.5-lightning-free"
+    }
+  ]
+}

@@ -1,0 +1,2225 @@
+{
+  "status": "PASS",
+  "identities": 96,
+  "truth_table_order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "coefficient_order": [
+    "constant",
+    "P",
+    "S"
+  ],
+  "certificates": [
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        1,
+        0,
+        0
+      ],
+      "M_coefficients": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        0,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        0
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "G_table": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "K_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "ell_coefficients": [
+        0,
+        1,
+        1
+      ],
+      "M_coefficients": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+[{"map":[1,1,1,1],"lsb_first_path":[0,0,1,1,0,0],"residue":12,"stride":64,"constant":1},{"map":[2,2,2,2],"lsb_first_path":[1,0,0,1,1,0,0],"residue":25,"stride":128,"constant":2},{"map":[3,3,3,3],"lsb_first_path":[1,1,0,0,1,1,0,0],"residue":51,"stride":256,"constant":3},{"map":[4,4,4,4],"lsb_first_path":[1,1,1,0,0,1,1,0,0],"residue":103,"stride":512,"constant":4}]

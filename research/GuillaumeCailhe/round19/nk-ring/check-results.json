@@ -1,0 +1,1 @@
+{"g_coefficients": ["13/24", "3/2", "5/4", "-4/3", "1/4"], "ok": true, "rayleigh_lower": "8696591/15212670", "relative_error_base_upper": "1/7", "scope": "uniform K=1 cyclic NK; relative error < 7^(-N) for N>=2; written spectral proof required", "theta_squared_upper": "1511081155019/75630695021281", "trace_T_squared": "1/3"}

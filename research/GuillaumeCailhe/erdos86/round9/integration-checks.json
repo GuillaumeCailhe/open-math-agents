@@ -1,0 +1,26 @@
+[
+  {
+    "script": "bias-bootstrap/verify.py",
+    "returncode": 0,
+    "stdout": "{\"status\": \"PASS\", \"factor_eliminations\": 256, \"pointwise_factor_identities\": 16384, \"rank_loss_and_Gauss_fibres\": 998, \"balanced_low_combinations\": 136, \"constant_low_combinations\": 4, \"source_sha256\": \"75627eea3e8d220cd03f2e24f346380d94b9476df7e44c6243f807d6790b0da6\", \"scope\": \"Bounded algebraic regressions; written proof and imported theorems carry infinite conclusion.\"}\n",
+    "stderr": ""
+  },
+  {
+    "script": "two-gate-structure/verify_grid.py",
+    "returncode": 0,
+    "stdout": "{\n  \"status\": \"PASS\",\n  \"cases\": 1024,\n  \"global_combination_rank_lower_bound\": 26,\n  \"conditioning_codimension\": 2,\n  \"proved_error_bound\": \"1/2048\",\n  \"maximum_actual_grid_error\": \"5/32768\",\n  \"positive_cases_above_1_over_64\": 269,\n  \"ambient_assignments_enumerated\": 0,\n  \"all_gauge_searches\": 0\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "global-certificates/check_bootstrap_algebra.py",
+    "returncode": 0,
+    "stdout": "{\"bias_engine_bruteforce_cases\": 630, \"factor_reduction\": {\"exact_phase_equalities\": 10240, \"reductions\": 40}, \"regular_grid\": {\"all_combination_min_rank\": 20, \"branch_restrictions\": 192, \"full_cube_enumerated\": false, \"genuine_quarter_grid_examples\": 3, \"grid_cases\": 2259, \"positive_cases_amplified\": 288, \"quadratic_families\": 9, \"tau\": \"1/128\", \"variables\": 24}, \"scope\": \"independent bounded algebra tests, not a finite proof of the asymptotic theorem\", \"seconds\": 0.4374540999997407, \"source_sha256\": \"9045bac862c90e5d43c888cf7c8c1fc6824f5753044fb4bfa9667e4569298f61\", \"status\": \"PASS\"}\n",
+    "stderr": ""
+  },
+  {
+    "script": "mandatory-edges/check_induction_steps.py",
+    "returncode": 0,
+    "stdout": "{\n  \"status\": \"PASS\",\n  \"counts\": {\n    \"Gauss_bruteforce_comparisons\": 400,\n    \"rank_drop_checks\": 800,\n    \"quarter_grid_cases\": 128,\n    \"factor_eliminations\": 48\n  },\n  \"regular_rank_threshold\": 16,\n  \"current_dimension\": 25,\n  \"tau\": \"1/64\",\n  \"scope\": \"Exact checks of algebraic steps only. Not a formal verification of Ramsey/induction or an unrestricted graph theorem.\"\n}\n",
+    "stderr": ""
+  }
+]

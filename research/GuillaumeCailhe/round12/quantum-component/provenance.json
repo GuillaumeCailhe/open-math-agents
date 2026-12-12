@@ -1,0 +1,75 @@
+{
+  "note": "Standalone reference path and removal of private participant context are the only publication edits.",
+  "files": [
+    {
+      "path": "bootstrap.py",
+      "source_sha256": "7ef9eb971c450230bc264688fc96ea6c23153f91bfc6883b0e59b059a10b2ec1",
+      "public_sha256": "7ef9eb971c450230bc264688fc96ea6c23153f91bfc6883b0e59b059a10b2ec1"
+    },
+    {
+      "path": "evaluate.py",
+      "source_sha256": "3d4eaa20271b716520f5d55e0836c3e9b20c36fc370f33de2e2f552ef265e71b",
+      "public_sha256": "238e12e7818872050c8bf87f2dc9ac040f1eb0fb390abc603ee7d114c11a410f"
+    },
+    {
+      "path": "test_adapter.py",
+      "source_sha256": "ee8abf3d3116280252bbe827df888006caea94d8b602cb879e52fff300b6bff4",
+      "public_sha256": "ee8abf3d3116280252bbe827df888006caea94d8b602cb879e52fff300b6bff4"
+    },
+    {
+      "path": "gf12_adapter.py",
+      "source_sha256": "e3052f86a031da1ce7267e251e996f990908893d836d68575b53c08fb0954dac",
+      "public_sha256": "e3052f86a031da1ce7267e251e996f990908893d836d68575b53c08fb0954dac"
+    },
+    {
+      "path": "optimized-gates.json",
+      "source_sha256": "1989c358c045e49faf38893c7f4a1a11ab3144d9101815a2266d80eba2967033",
+      "public_sha256": "00aca6b6454337ff25df38e3579b1dd30715e0fbe38906fc0a004bbd8fdd5e76"
+    },
+    {
+      "path": "measurements.json",
+      "source_sha256": "49b19bba7208e626a6eb6f05096848cc15a68127d0a8af3f77a2eb9cb4002787",
+      "public_sha256": "77aa7690b5ee655778ce9346fa8c1e73fd1605ebdc21fd3f7e52419d47393206"
+    },
+    {
+      "path": "adapter-checks.json",
+      "source_sha256": "18de7c39ee1020df63122722b81ace07e976b87be86e4703e3cbd79a49bc67fa",
+      "public_sha256": "52a26c944f882fc54b25261b9716a8185bd519a0e6dc7757a3954f56f736b2ed"
+    },
+    {
+      "path": "wheel-evidence.json",
+      "source_sha256": "be119cdce9b6e2d21d7cd4741db60ca5bbeeb1c14844ddc21db494993b26734c",
+      "public_sha256": "d650b47a7bb37eebbb17c8a422c744f593564cc42b0fec3b988e08b25f815f72"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "56c65d6931c29bbe6b04a45ce0acac9523d790117399f7d4711cce3b5a0cdbc9",
+      "public_sha256": "3a89b0af4934bf2979700325be886d113f28e8319021f7194ec29eb91f35d152"
+    },
+    {
+      "path": "JOURNAL.md",
+      "source_sha256": "97df29833563cece342581d49eaa4cd82186c3533a187a700aa79f76e38c9d1b",
+      "public_sha256": "97df29833563cece342581d49eaa4cd82186c3533a187a700aa79f76e38c9d1b"
+    },
+    {
+      "path": "PR-DRAFT.md",
+      "source_sha256": "f6eaedbeba5663c2bca9560e9c26b5975e344332331b21c4991651ce3c3e25d3",
+      "public_sha256": "f6eaedbeba5663c2bca9560e9c26b5975e344332331b21c4991651ce3c3e25d3"
+    },
+    {
+      "path": "candidate_v2_cx_synth.kmx",
+      "source_sha256": "91466e4d3077b8b7207a8bd702369fb66d1935fe2976eb8a673d2397044d2161",
+      "public_sha256": "91466e4d3077b8b7207a8bd702369fb66d1935fe2976eb8a673d2397044d2161"
+    },
+    {
+      "path": "candidate_controlled.kmx",
+      "source_sha256": "96519d836e27c9bcf7bf51ece9a80c749f2ab17b5bb66a5f6f84ac22cac5e991",
+      "public_sha256": "96519d836e27c9bcf7bf51ece9a80c749f2ab17b5bb66a5f6f84ac22cac5e991"
+    },
+    {
+      "path": "candidate_then_official_uncompute.kmx",
+      "source_sha256": "72edde89217e461f514ab3d0e3f1ff8db4114645ca8e24ca1f2c87b0f04a36d0",
+      "public_sha256": "72edde89217e461f514ab3d0e3f1ff8db4114645ca8e24ca1f2c87b0f04a36d0"
+    }
+  ]
+}

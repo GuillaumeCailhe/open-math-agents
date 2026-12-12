@@ -1,0 +1,55 @@
+- number: "86"
+  prize: "$100"
+  informal_status:
+    state: "open"
+    last_update: "2025-08-31"
+  formal_status:
+    state: "unformalized"
+  status:
+    state: "open"
+    last_update: "2025-08-31"
+  oeis: ["A245762"]
+  formalized:
+    state: "yes"
+    last_update: "2026-09-07"
+  forum:
+    posts: 3
+  tags: ["graph theory"]
+
+- number: "97"
+  prize: "$100"
+  informal_status:
+    state: "disproved"
+    last_update: "2026-10-16"
+  formal_status:
+    state: "unformalized"
+  status:
+    state: "disproved"
+    last_update: "2026-10-16"
+  oeis: ["N/A"]
+  formalized:
+    state: "yes"
+    last_update: "2025-11-11"
+  forum:
+    posts: 12
+    proof_claims: 2
+    proof_claim_posts: 3
+  tags: ["geometry", "distances", "convex"]
+
+- number: "552"
+  prize: "$100"
+  informal_status:
+    state: "open"
+    last_update: "2025-08-31"
+  formal_status:
+    state: "unformalized"
+  status:
+    state: "open"
+    last_update: "2025-08-31"
+  oeis: ["A006672"]
+  formalized:
+    state: "yes"
+    last_update: "2026-09-09"
+  forum:
+    posts: 1
+  tags: ["graph theory", "ramsey theory"]

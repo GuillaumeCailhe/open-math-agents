@@ -1,0 +1,19 @@
+{
+  "targeted_tests": 9,
+  "targeted_failures": 0,
+  "root_full_pack_workflow": "PASS",
+  "receipts": 5,
+  "corruption_rejected": true,
+  "wrong_pin_rejected": true,
+  "symbolic_circuit_inputs": 36,
+  "enumerated_2_to_36": false,
+  "full_knolo_release_gate": "blocked: uninstalled monorepo build dependencies (tsc missing)",
+  "organizer_submission": "https://github.com/HiveForensics-AI/knolo-core/pull/578",
+  "prize_earned": 0,
+  "pack_iteration": 3,
+  "git_fixture_line_endings": "LF, protected by .gitattributes",
+  "image_sha256": "c188c9050008e30d016c41d53671068fc87e726fdd570d063b338cbe7a3e2b1d",
+  "certificate_sha256": "7f2f515b8129519b173db01369e64d1e70b4a089ec0761d60da98625b1d0b139",
+  "organizer_pr_state": "open",
+  "organizer_ci": "maintainer approval required"
+}

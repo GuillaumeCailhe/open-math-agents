@@ -1,0 +1,6 @@
+{
+  "scope": "Published source text uses canonical LF endings; execution/audit byte hashes describe the original local source. The arithmetic-function AST checks are independent of line endings.",
+  "canonical_patched_scanner_sha256": "672cef9e380f104ef4a7096796af75685d5e13fe968cb6545c1f9327e21aa718",
+  "canonical_executed_snapshot_sha256": "0783bff72ae83e8a908f9beedd5cffff42441f8f8224dc53d1f04b607173d8d1",
+  "local_execution_provenance": "executed-source-before-cli-patch.json"
+}

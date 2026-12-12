@@ -1,0 +1,97 @@
+{
+  "true": {
+    "cases": 512,
+    "failures": 0,
+    "exact_phase_zero": true,
+    "statistics": {
+      "qubits": 36,
+      "bits": 0,
+      "instructions": 1047,
+      "toffoli_like": 42,
+      "non_clifford": 42,
+      "counts": {
+        "CX": 1005,
+        "CCX": 42
+      }
+    }
+  },
+  "false": {
+    "cases": 512,
+    "failures": 0,
+    "exact_phase_zero": true,
+    "statistics": {
+      "qubits": 36,
+      "bits": 0,
+      "instructions": 0,
+      "toffoli_like": 0,
+      "non_clifford": 0,
+      "counts": {}
+    }
+  },
+  "classical": {
+    "cases": 512,
+    "failures": 0,
+    "exact_phase_zero": true,
+    "statistics": {
+      "qubits": 36,
+      "bits": 1,
+      "instructions": 1049,
+      "toffoli_like": 42,
+      "non_clifford": 42,
+      "counts": {
+        "CX": 1005,
+        "CCX": 42,
+        "POP_CONDITION": 1,
+        "PUSH_CONDITION": 1
+      }
+    }
+  },
+  "quantum": {
+    "cases": 512,
+    "failures": 0,
+    "exact_phase_zero": true,
+    "statistics": {
+      "qubits": 49,
+      "bits": 13,
+      "instructions": 1347,
+      "toffoli_like": 54,
+      "non_clifford": 54,
+      "counts": {
+        "BIT_INVERT": 104,
+        "BIT_STORE0": 10,
+        "R": 12,
+        "HMR": 12,
+        "CX": 1005,
+        "CZ": 144,
+        "CCX": 54,
+        "INFO_TAG": 6
+      }
+    }
+  },
+  "uncompute": {
+    "cases": 512,
+    "failures": 0,
+    "exact_phase_zero": true,
+    "statistics": {
+      "qubits": 36,
+      "bits": 13,
+      "instructions": 1321,
+      "toffoli_like": 42,
+      "non_clifford": 42,
+      "counts": {
+        "BIT_INVERT": 104,
+        "BIT_STORE0": 10,
+        "HMR": 12,
+        "CX": 1005,
+        "CZ": 144,
+        "CCX": 42,
+        "INFO_TAG": 4
+      }
+    }
+  },
+  "other_field_fallback": {
+    "degree": 9,
+    "toffoli_like": 43,
+    "official_generator": true
+  }
+}
