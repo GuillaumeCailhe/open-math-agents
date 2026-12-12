@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "iteration": 2,
+  "iteration": 3,
   "license": "Apache-2.0",
   "modelCalled": false,
   "networkDuringReplay": false,
   "node": "v20.10.0",
   "pin": {
-    "sha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
-    "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0"
+    "sha256": "c188c9050008e30d016c41d53671068fc87e726fdd570d063b338cbe7a3e2b1d",
+    "stateRoot": "sha256-5cb8de704b5af2b090fd776a91fd5684ef87dfbe1432cbe9f16f407b86404433"
   },
-  "certificateSha256": "23a23517fc14dfb71799429b625d3c82849d1c42abcdb0531809ca96ebe2be5b",
+  "certificateSha256": "7f2f515b8129519b173db01369e64d1e70b4a089ec0761d60da98625b1d0b139",
   "baseline": {
     "ok": true,
     "cases": 144,

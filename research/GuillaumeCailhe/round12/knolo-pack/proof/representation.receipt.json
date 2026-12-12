@@ -2,8 +2,8 @@
   "version": "knolo-receipt-bundle-v1",
   "type": "openclaw-knolo-query-v1",
   "pack": {
-    "byteSha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
-    "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0"
+    "byteSha256": "c188c9050008e30d016c41d53671068fc87e726fdd570d063b338cbe7a3e2b1d",
+    "stateRoot": "sha256-5cb8de704b5af2b090fd776a91fd5684ef87dfbe1432cbe9f16f407b86404433"
   },
   "principal": "box:reader",
   "policy": {
@@ -29,18 +29,18 @@
   },
   "receipt": {
     "version": "openclaw-knolo-query-v1",
-    "receiptId": "qr_2332cefa404e425a8b2f785d",
-    "createdAt": "2026-12-12T15:45:45.687Z",
+    "receiptId": "qr_149aec61a87d48cf850016f0",
+    "createdAt": "2026-12-12T15:56:21.055Z",
     "imageId": "audit",
-    "byteSha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f",
-    "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0",
+    "byteSha256": "c188c9050008e30d016c41d53671068fc87e726fdd570d063b338cbe7a3e2b1d",
+    "stateRoot": "sha256-5cb8de704b5af2b090fd776a91fd5684ef87dfbe1432cbe9f16f407b86404433",
     "query": "representation",
     "match": "all",
     "hitCount": 2,
-    "durationMs": 15,
+    "durationMs": 23,
     "queryResult": {
       "version": 1,
-      "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0",
+      "stateRoot": "sha256-5cb8de704b5af2b090fd776a91fd5684ef87dfbe1432cbe9f16f407b86404433",
       "plan": {
         "version": 1,
         "source": "knowledge-image-v5",
@@ -70,11 +70,11 @@
           "kind": "chunk"
         }
       ],
-      "resultRoot": "sha256-a8de56ff39046f7c8a761f5f64f39437cc7efe04dbcdeca1ffcc4287972334be"
+      "resultRoot": "sha256-5ec017b383646da6607e22b99ec35d85dc2d924278dfbe4d1af1b5ff64146d84"
     },
     "authorization": {
       "version": 1,
-      "stateRoot": "sha256-38b7d8389a516d8bf0660acb2cecfdf61299513f772d4bee4e5589c29e2b10e0",
+      "stateRoot": "sha256-5cb8de704b5af2b090fd776a91fd5684ef87dfbe1432cbe9f16f407b86404433",
       "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
       "planRoot": "sha256-a3d31715d6299e74dfb29228b2d4b1278619c328c66b971308e6b116bb2e813c",
       "principal": "box:reader",
@@ -91,7 +91,7 @@
         }
       ],
       "deniedHits": [],
-      "authorizationRoot": "sha256-57e4d5d4a0cab63cb40ac93743662d97459fce0019ce1bbe18d4208d44898c91"
+      "authorizationRoot": "sha256-dea978b2ee700c94ec4a681c4b2731779bbc6dbdf465c39b91e190815fefa9fc"
     },
     "returned": [
       {

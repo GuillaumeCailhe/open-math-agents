@@ -10,3 +10,13 @@
 6. Best=current iteration 2. No upload, account, hosted model, spending, private scopes, publication, or submission made by this runner. Whole-repository release:check is an integration responsibility and is not represented as run here.
 
 The output report is diagnostic and the proof scope is the attached component. Neither a verified receipt nor an exact component identity demonstrates a benchmark improvement or earns a prize.
+
+## Iteration 3: Git-stable byte pins
+
+A staging check found the original certificate JSON used CRLF. Normalizing it to LF changes its byte digest while preserving the exact parsed object and every gate. All example text now uses LF; .gitattributes enforces '\* text eol=lf' with only proof/files.v5 marked -text. The accumulator note was rebound to the new certificate digest, and the entire real box/MCP/CLI workflow was rebuilt. All five retrievals, verifications, citations and host abstention fixtures still pass. The current best and last complete evaluation is iteration-3-final.
+
+Current certificate SHA-256: 7f2f515b8129519b173db01369e64d1e70b4a089ec0761d60da98625b1d0b139
+Current image SHA-256: c188c9050008e30d016c41d53671068fc87e726fdd570d063b338cbe7a3e2b1d
+Current image stateRoot: sha256-5cb8de704b5af2b090fd776a91fd5684ef87dfbe1432cbe9f16f407b86404433
+
+Earlier baseline/iteration2 metrics describe historical images. Current receipts are only those in proof/\*.receipt.json. Final validation includes nine focused tests, five archived receipt replays/citations, text LF checks, and equality of staged Git blob bytes to the worktree for all example files.

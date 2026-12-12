@@ -1441,8 +1441,13 @@
   },
   {
     "path": "round12/integration-checks.json",
-    "bytes": 407,
-    "sha256": "18f65680b602586721a5846c777b1523ebdc4d9c74343446bcb2bac91d1e48eb"
+    "bytes": 677,
+    "sha256": "0418bd705bb21c68b1d12046ca482544aafef9e06d0ec8dc340d3f5fcbfe9a9c"
+  },
+  {
+    "path": "round12/knolo-pack/.gitattributes",
+    "bytes": 35,
+    "sha256": "e82c2dc2143f5c63073cd5b7e6064f35bcb35bac06c13f318d8f75919e450f13"
   },
   {
     "path": "round12/knolo-pack/check-circuit.mjs",
@@ -1451,8 +1456,8 @@
   },
   {
     "path": "round12/knolo-pack/circuit.json",
-    "bytes": 13352,
-    "sha256": "23a23517fc14dfb71799429b625d3c82849d1c42abcdb0531809ca96ebe2be5b"
+    "bytes": 13351,
+    "sha256": "7f2f515b8129519b173db01369e64d1e70b4a089ec0761d60da98625b1d0b139"
   },
   {
     "path": "round12/knolo-pack/host.mjs",
@@ -1466,8 +1471,8 @@
   },
   {
     "path": "round12/knolo-pack/JOURNAL.md",
-    "bytes": 2369,
-    "sha256": "d56843ef8f3c567e06b58c7abf3994ca1fd527837a48385b6bfb7f2b222c4919"
+    "bytes": 3539,
+    "sha256": "dbc5f898d7907b5db5000502f871b16b0978d9e452df9dbc2a62280c5d6f796f"
   },
   {
     "path": "round12/knolo-pack/LICENSE",
@@ -1482,7 +1487,7 @@
   {
     "path": "round12/knolo-pack/notes/02-accumulator.md",
     "bytes": 807,
-    "sha256": "b68edeef6a36ec5cc4174ba63f6c52d8ba332702ec9f76303b8c3b100037caeb"
+    "sha256": "377324426c9949d3cc9aa427bbee45442ad30686dde152c87f12bc3c1bccaa7e"
   },
   {
     "path": "round12/knolo-pack/notes/03-phase.md",
@@ -1502,12 +1507,12 @@
   {
     "path": "round12/knolo-pack/proof/accumulator.receipt.json",
     "bytes": 2912,
-    "sha256": "26257df3d0179c4409296645746f15657744b018910f47e258184024924426cd"
+    "sha256": "65d4351f658651a144333214f85f53a640fb3fb5990f3592a69070bd120ccb8f"
   },
   {
     "path": "round12/knolo-pack/proof/baseline-results.json",
-    "bytes": 2050,
-    "sha256": "d3d92f8f7ccb810acf6b2989ab959e2a521e0939f0e846254520c57f68c016db"
+    "bytes": 1976,
+    "sha256": "86d659e9c865d017d37373d0520a4a24dcfe8fc6dbef013870c38460081c70a3"
   },
   {
     "path": "round12/knolo-pack/proof/corruption-rejection.json",
@@ -1517,27 +1522,27 @@
   {
     "path": "round12/knolo-pack/proof/counts.receipt.json",
     "bytes": 2902,
-    "sha256": "6b519dc7202d563ca457b27121f2f55a82939656cf67725f5aba6745e697e8fd"
+    "sha256": "5da523e349b5040ae16901c240d0ba7412737397b78a44953596eaba4b5de2b3"
   },
   {
     "path": "round12/knolo-pack/proof/evidence.receipt.json",
     "bytes": 2906,
-    "sha256": "068d092e473229f334b7877229146ef22f40aaf8a6f6d2b42cb6e5b641f2ff0e"
+    "sha256": "e5e485e79fc022d7ef18b48ecf2f7845f2aed63279812136a0314d4608b3cdb6"
   },
   {
     "path": "round12/knolo-pack/proof/export-report.json",
-    "bytes": 419,
-    "sha256": "fca6bbaea08fb9b88234bde06c31306c1c2d4a8b6103a66965c036255c9d5adb"
+    "bytes": 402,
+    "sha256": "d0647c00f76299bb9455460081668c98fecc68088b89e6d7f2e8754d43cacd19"
   },
   {
     "path": "round12/knolo-pack/proof/export.json",
     "bytes": 243,
-    "sha256": "6df7129d21365a7484a0a5048ddac78a7a31cbbba6deb1519b02d9bfc9d9cced"
+    "sha256": "55acbabdc4589f899aff13f10d65b8d4798d1744ba777ffdcd5e4adb16df31ea"
   },
   {
     "path": "round12/knolo-pack/proof/files.v5",
     "bytes": 8884,
-    "sha256": "d122d1e92b7eb27818d92f43f920b908d99896af6e6d597e030c07cbe283742f"
+    "sha256": "c188c9050008e30d016c41d53671068fc87e726fdd570d063b338cbe7a3e2b1d"
   },
   {
     "path": "round12/knolo-pack/proof/host-decisions.json",
@@ -1547,27 +1552,27 @@
   {
     "path": "round12/knolo-pack/proof/phase.receipt.json",
     "bytes": 2900,
-    "sha256": "72ab5b269ef1f0526a844f1cee8442983716fc251ff8534c0284ee7f7c814206"
+    "sha256": "18ce05c5861db119ab2bbae0f7cdd950e4d9118665a6f203d09d7ff44d2838c0"
   },
   {
     "path": "round12/knolo-pack/proof/receipt-output.json",
     "bytes": 4467,
-    "sha256": "af41e2a7a0bc946779c500622308741bab3d1fbcf1496a35e4a9b9d4e9b413ea"
+    "sha256": "c7e332ad48a4cedc5b8b6639ddac03fae619fa40fe1fe01e90b20562efdde744"
   },
   {
     "path": "round12/knolo-pack/proof/representation.receipt.json",
     "bytes": 3357,
-    "sha256": "101d6d03907881ee5cd5b24045f999450ad589fdddef749f1d5989895dace597"
+    "sha256": "0ad6101bba29b38a3e167dffbced2fa521d159a04f7d921cddf23dca6bfa1415"
   },
   {
     "path": "round12/knolo-pack/proof/results.json",
     "bytes": 2066,
-    "sha256": "ff8667c22947de119284d2518742e373462e4a41217c79009a82f6e2868e76c8"
+    "sha256": "bd972522baeb12c7fed27fd42ccf72278c2f9b29c47cfe3e6cc1fd417596f017"
   },
   {
     "path": "round12/knolo-pack/proof/runtime-versions.json",
-    "bytes": 104,
-    "sha256": "159339671f6a622c76ee7f74358fae84dad5b6f70d1d0f156a7a90f0a7ea3770"
+    "bytes": 97,
+    "sha256": "2eafb13a33201892ce6bd4583dd9a41a202819c70974c3b023b474ead1a91823"
   },
   {
     "path": "round12/knolo-pack/proof/wrong-pin-rejection.json",
@@ -1576,8 +1581,8 @@
   },
   {
     "path": "round12/knolo-pack/README.md",
-    "bytes": 7201,
-    "sha256": "e1cb34eec9e55dccaedbb7be7b7eea49813d0d1d62d25f663d55e0ae03cb1b02"
+    "bytes": 7475,
+    "sha256": "67988da525a2c5692191666ecf7350decd4af00d88b6513baa87eeeffaa29f82"
   },
   {
     "path": "round12/knolo-pack/replay.mjs",
@@ -1587,7 +1592,7 @@
   {
     "path": "round12/knolo-pack/run.mjs",
     "bytes": 10645,
-    "sha256": "ba884c663e9eeb1452d3991996f8e07fc9bbe8437493ae267a55d87c5dfb4ae4"
+    "sha256": "4880abb445e42421b47bbf7b28fe1bd980831f59db9b46afe4436373df082471"
   },
   {
     "path": "round12/knolo-pack/test.mjs",
@@ -1596,13 +1601,13 @@
   },
   {
     "path": "round12/knolo-review/review-checks.json",
-    "bytes": 14253,
-    "sha256": "f9aa6f2b0bd3436245acda503c58256288f27d08886c210507e3457e2927dd85"
+    "bytes": 25724,
+    "sha256": "ad6e4c1e564249445271705e82b67cc86013c0fb68e203f419ae0f69e402c796"
   },
   {
     "path": "round12/knolo-review/REVIEW.md",
-    "bytes": 7263,
-    "sha256": "7a16cbe6f81aa5259a3f657847207d75b5317acbbb9f2659d240d61ffaaf28bc"
+    "bytes": 9615,
+    "sha256": "1b29d43c15948313579153bf85c4dcb5102665d0e9a7465a49db2d4d58ce6ae7"
   },
   {
     "path": "round12/quantum-component/.gitignore",

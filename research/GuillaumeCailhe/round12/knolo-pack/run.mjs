@@ -320,7 +320,7 @@ try {
   save('wrong-pin-rejection.json', wrongPin);
   const result = {
     ok: true,
-    iteration: 2,
+    iteration: 3,
     license: 'Apache-2.0',
     modelCalled: false,
     networkDuringReplay: false,
