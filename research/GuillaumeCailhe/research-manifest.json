@@ -1161,8 +1161,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 28780,
-    "sha256": "81e9522112913098b6d289fcb2be411b785d0d085fea4771e793e58933d17037"
+    "bytes": 29153,
+    "sha256": "e3c24e86fc737b3812459668ce51684d5a07328af95fb3beffee1fad02bb39a4"
   },
   {
     "path": "round10-provenance.json",
@@ -1441,8 +1441,8 @@
   },
   {
     "path": "round12/integration-checks.json",
-    "bytes": 677,
-    "sha256": "0418bd705bb21c68b1d12046ca482544aafef9e06d0ec8dc340d3f5fcbfe9a9c"
+    "bytes": 799,
+    "sha256": "b60f1c170dbfb3b68c4bd67ca2e6d636feab3e5877cbc511fd3a8a47abf2705e"
   },
   {
     "path": "round12/knolo-pack/.gitattributes",
@@ -1581,8 +1581,8 @@
   },
   {
     "path": "round12/knolo-pack/README.md",
-    "bytes": 7475,
-    "sha256": "67988da525a2c5692191666ecf7350decd4af00d88b6513baa87eeeffaa29f82"
+    "bytes": 7518,
+    "sha256": "a428fca196634bbd7740749ae66262e7ec86475f83f72a01d1726309fb852b36"
   },
   {
     "path": "round12/knolo-pack/replay.mjs",
@@ -1753,6 +1753,11 @@
     "path": "round12/small-prizes/RESEARCH.md",
     "bytes": 3165,
     "sha256": "edacaecfb8fd2cf600d63f93d2886082fdb586193a8d14722b9f9a662fc2e3fe"
+  },
+  {
+    "path": "round12/submission.json",
+    "bytes": 1122,
+    "sha256": "47dbd8d56a0345a34a5b9cee5257624863d6a43964481f8ea76c69474d9332ed"
   },
   {
     "path": "round5-provenance.json",

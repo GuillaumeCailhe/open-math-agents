@@ -1,0 +1,44 @@
+{
+  "url": "https://github.com/HiveForensics-AI/knolo-core/pull/578",
+  "number": 578,
+  "state": "open",
+  "draft": false,
+  "head": "d002a7c3df7a18619acb3c21957d9c0f0a5a8eef",
+  "head_repository": "GuillaumeCailhe/knolo-core",
+  "organizer_repository": "HiveForensics-AI/knolo-core",
+  "challenge": 294,
+  "lane": 3,
+  "created_at": "2026-12-12T16:16:34Z",
+  "files_verified": 31,
+  "local_tests_passed": 9,
+  "receipts_verified": 5,
+  "workflow_runs": [
+    {
+      "id": 48996511494,
+      "name": "icp-ci",
+      "status": "completed",
+      "conclusion": "action_required"
+    },
+    {
+      "id": 48996511496,
+      "name": "ci",
+      "status": "completed",
+      "conclusion": "action_required"
+    },
+    {
+      "id": 48996511546,
+      "name": "node-platform-unit-tests",
+      "status": "completed",
+      "conclusion": "action_required"
+    },
+    {
+      "id": 48996511495,
+      "name": "python-ci",
+      "status": "completed",
+      "conclusion": "action_required"
+    }
+  ],
+  "scientific_acceptance": false,
+  "award_confirmed": false,
+  "money_earned": 0
+}

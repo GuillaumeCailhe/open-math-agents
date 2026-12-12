@@ -1,5 +1,5 @@
-> Standalone research snapshot. The checked Knolo contribution is prepared,
-> not yet submitted to the organizer. In this research repository use the
+> Standalone research snapshot. The checked Knolo contribution is submitted in
+> [organizer PR578](https://github.com/HiveForensics-AI/knolo-core/pull/578). In this research repository use the
 > published-runtime option below; workspace defaults require a Knolo checkout.
 > Run `node --test test.mjs host.test.mjs` from this folder, then
 > `node replay.mjs --runtime /absolute/knolo-runtime`.

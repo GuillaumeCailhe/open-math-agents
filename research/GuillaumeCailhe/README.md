@@ -1,3 +1,8 @@
+Current submission status (12 December2026): the Knolo Lane3 pack is
+submitted in [organizer PR578](https://github.com/HiveForensics-AI/knolo-core/pull/578).
+Its four workflows require maintainer approval (`action_required`). Local
+tests and receipts passed; no organizer acceptance or award is confirmed.
+
 # Research on prize problems — partial results, no prize earned
 
 This is a research draft on GuillaumeCailhe's own fork. It is not a submission
@@ -436,7 +441,7 @@ Private participant eligibility context is not included in this tree.
   receipt exports/verifications/citations. A separate Boolean ANF checker
   proves36wire identities for all2^36inputs, including arbitrary accumulator.
   Nine targeted tests pass, including corruption and abstention checks.
-  **Prepared, not submitted to the challenge yet.** The organizer advertises
+  **Submitted in [PR578](https://github.com/HiveForensics-AI/knolo-core/pull/578); CI requires maintainer approval.** The organizer advertises
   competitive100–400USD awards; a PR or merge alone earns no payment.
 * [Small-prize audit](round12/small-prizes/RESEARCH.md): old low dollar
   amounts are not automatically easy or still payable. Kimberling changed
