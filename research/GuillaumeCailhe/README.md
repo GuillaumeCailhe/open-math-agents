@@ -176,3 +176,42 @@ pattern is explicitly excluded from that spectral hypothesis: its all-positive
 matrix has norm n and must instead use C4-freeness. Finite fourth-power and
 eigenvalue observations are not promoted to asymptotic statements. The affine
 class therefore remains outside the solved classes.
+
+## Round6: common controls, approximation, and a refuted spectral shortcut
+
+The unrestricted prize problems remain unresolved. The new results are
+all-dimensional proofs within explicitly delimited classes and exact method
+obstructions, not extrapolations from larger finite searches.
+
+* [Compatible common-control fibres](erdos86/round6/cubic-structure/PROOF.md):
+  conditioning on a shared space of s_n linear controls can be made compatible
+  with coordinate edge flips by an affine retraction. If every fibre has
+  quadratic phases plus at most t individual parity perturbations, t fixed,
+  and2^{s_n}=o(n), the asymptotic density is at most1/2. A sparse example proves
+  this contains the earlier class strictly. The required common alignment
+  does not follow from per-direction cubic bias theorems.
+* [Approximate parity factors](erdos86/round6/approximate-parities/PROOF.md):
+  an error-robust sunflower inequality bounds mean density by
+  1/2+1/(2m)+sqrt(eta)+eta. It yields asymptotic1/2 when the mean Fourier
+  entropy of EDGE signs is o(log log n). The entropy hypothesis is not
+  automatic: an explicit admissible quadratic-gauge family has edge entropy
+  about n and density tending to1/2. Curvature entropy is a different quantity.
+* [Linear signed norm obstruction](erdos86/round6/affine-spectral/README.md):
+  the homogeneous101 model with zero constants has a positive two-level
+  compression with eigenvalue sqrt(k(n-k+1)), for even k. Thus liminf norm/n
+  is at least1/2. This REFUTES the unconditional sublinear norm hypothesis
+  proposed in round5. Its full positive graph has C4s: it is not a dense
+  C4-free counterexample or a refutation of Erdős86.
+* [Ramsey integrality barrier](erdos552/round6/RESEARCH.md): a family of
+  characteristic polynomials has integer/Galois-compatible multiplicities
+  and integer trace moments of every order, with an actual clique-defect
+  graph. For d=6mod8, a binary realization would force a projective plane
+  forbidden by Bruck–Ryser. This concerns one defect structure and one order,
+  not all defects, irregular graphs, or the whole linear-excess band.
+
+The integrating agent read the proofs and replayed the exact checkers.
+Separate agents reviewed the common-control and approximation arguments.
+Fixed ties in sign rounding and all asymptotic quantifiers are explicit.
+Finite checks are regression evidence; the written proofs carry the infinite
+statements. No novelty priority, external peer review, complete formalization,
+unrestricted solution, or entitlement to a prize is asserted.

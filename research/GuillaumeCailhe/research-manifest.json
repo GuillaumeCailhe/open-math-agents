@@ -110,6 +110,26 @@
     "sha256": "31a63bbbd4b96295de6b63bedac22391fd65279ed2a8564fa9368a2456e7e730"
   },
   {
+    "path": "erdos552/round6/check_formal_spectrum.py",
+    "bytes": 2416,
+    "sha256": "3d707de96b10d9447c1f17329b7915f3ab7f7bf79b904e374a76bd769b82be20"
+  },
+  {
+    "path": "erdos552/round6/formal-spectrum-checks.json",
+    "bytes": 250011,
+    "sha256": "fffb96c5277672c8a105ad8f8aa9d3dcd5ada0690ca1f69c8f912913bae3708e"
+  },
+  {
+    "path": "erdos552/round6/JOURNAL.md",
+    "bytes": 1637,
+    "sha256": "2adcc448cd23d4ce6f570d900d51958f8acefe80225ad3355a1e5a608fc8f24b"
+  },
+  {
+    "path": "erdos552/round6/RESEARCH.md",
+    "bytes": 9606,
+    "sha256": "2dea5f1ebb30b2c61d7fd49bb51e447da842d762dff133e7df2f81135210ecfb"
+  },
+  {
     "path": "erdos86/check_constant_curvature.py",
     "bytes": 1900,
     "sha256": "846d59eb4568976e5ff52662a2c9a4c1643254bf2de3423af9d9be86f0c9b89a"
@@ -600,19 +620,104 @@
     "sha256": "662254b0c4ff3f7c8dd3796a0eddba292ad77c66af9470dafe98efc0f76996ae"
   },
   {
+    "path": "erdos86/round6/affine-spectral/checks.json",
+    "bytes": 4376,
+    "sha256": "04d8769812e00c7d66427d631251e767fc493539c500735dbd5ec1729caa5c26"
+  },
+  {
+    "path": "erdos86/round6/affine-spectral/JOURNAL.md",
+    "bytes": 1426,
+    "sha256": "f2b60663e5f811ff92c650385d29f11d3a7a40519f80a0fa4c681684780a3851"
+  },
+  {
+    "path": "erdos86/round6/affine-spectral/README.md",
+    "bytes": 4528,
+    "sha256": "00d18d65a0e16a710cb6927bcf72ca976a283077216ec2926d4e7d04823dd454"
+  },
+  {
+    "path": "erdos86/round6/affine-spectral/REVIEW-common-controls.md",
+    "bytes": 4490,
+    "sha256": "ef2ef4c9a7cec90a6d7749cf20a54ad3f73919f45cfca473919d7ba8632bcde9"
+  },
+  {
+    "path": "erdos86/round6/affine-spectral/verify.py",
+    "bytes": 3610,
+    "sha256": "3fb62f71ca1900809d98d2b2f441b362279a0b86c3a53df07801ba0e5d8124e2"
+  },
+  {
+    "path": "erdos86/round6/approximate-parities/checks.json",
+    "bytes": 1056,
+    "sha256": "e30d9ef8da08f3e669b13e676ed90dcb97ec7c619422cf5208517f666ed6cd98"
+  },
+  {
+    "path": "erdos86/round6/approximate-parities/JOURNAL.md",
+    "bytes": 762,
+    "sha256": "5a2737e9072e6ac451e3c225fe4eadf4792584f65088211cf0d2b781421846e6"
+  },
+  {
+    "path": "erdos86/round6/approximate-parities/PROOF.md",
+    "bytes": 7528,
+    "sha256": "aa640ccbef8122c78516d31032180e9d732cb3abeb9667b73828ed7a69329e39"
+  },
+  {
+    "path": "erdos86/round6/approximate-parities/README.md",
+    "bytes": 1059,
+    "sha256": "b7397d248c18cdf547787219fb0fa818a069f381826edeee79c0025abd88cee1"
+  },
+  {
+    "path": "erdos86/round6/approximate-parities/verify.py",
+    "bytes": 5777,
+    "sha256": "3cbe4821475576911ab2dac48d16928b388da171214c5e1592ea8f37d9476d17"
+  },
+  {
+    "path": "erdos86/round6/cubic-structure/checks.json",
+    "bytes": 986,
+    "sha256": "0ff1a906ad0d1f739fcbdf1d92039e509287f5f691487f4e143ba9b89a160f9c"
+  },
+  {
+    "path": "erdos86/round6/cubic-structure/JOURNAL.md",
+    "bytes": 3408,
+    "sha256": "7d34b8794abe417c46708bbd088004ce6f8ac3068473d67923926524283cffa3"
+  },
+  {
+    "path": "erdos86/round6/cubic-structure/PROOF.md",
+    "bytes": 9102,
+    "sha256": "a7a97bd24eeb8561afc5a299bb1d072b67c9a9c377a751092c2a868d74e30b52"
+  },
+  {
+    "path": "erdos86/round6/cubic-structure/README.md",
+    "bytes": 3416,
+    "sha256": "591692364e50e03d3b14335044fe6b0870e967e0f6ef7809a5dc1fc21a70f8d0"
+  },
+  {
+    "path": "erdos86/round6/cubic-structure/REVIEW-approx.md",
+    "bytes": 3813,
+    "sha256": "67f8159e480e74279682c8aea4b9aec80591fd9b845e310a8e0d2c4de5ac0baa"
+  },
+  {
+    "path": "erdos86/round6/cubic-structure/verify.py",
+    "bytes": 7948,
+    "sha256": "5dfdd83dd48e9e109932c255541796c862129a0ebc8ac57b33a20b9aa12886d8"
+  },
+  {
     "path": "erdos86/verify_prefix_theorem.py",
     "bytes": 5968,
     "sha256": "bace1a9f77d50991e15c282b5154d92ee53162ee05d497fb808a79bb27d1e4af"
   },
   {
     "path": "README.md",
-    "bytes": 11532,
-    "sha256": "9a5dcf84a313bdeb8f8d2f547d2488b59b9fb9855aa0672e2ababdead3a3d28e"
+    "bytes": 14089,
+    "sha256": "d1f5fba6db508438d2669068118c26ff9df02e68a23bbd6711f3261e314b92ae"
   },
   {
     "path": "round5-provenance.json",
     "bytes": 11510,
     "sha256": "f7e70e24535fbafccedfbbedb611070f334dd8af48662ed38eaeea8cc03e4524"
+  },
+  {
+    "path": "round6-provenance.json",
+    "bytes": 5595,
+    "sha256": "a41a5993969f3b8e049a7110a514b2f05f72336b65292e02f30a2645ea6a5b0e"
   },
   {
     "path": "shallit9/audit/gaussian-msb-results.json",

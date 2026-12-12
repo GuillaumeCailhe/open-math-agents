@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "curvature_squares": 2815,
+  "positive_two_level_edges": 4608,
+  "fully_positive_boundary_squares": 511,
+  "integer_norm_witnesses": [
+    {
+      "n": 2,
+      "k_even": 2,
+      "norm_squared_lower_bound": 2,
+      "integer_witness_numerator": 2,
+      "integer_witness_denominator": 1
+    },
+    {
+      "n": 3,
+      "k_even": 2,
+      "norm_squared_lower_bound": 4,
+      "integer_witness_numerator": 12,
+      "integer_witness_denominator": 3
+    },
+    {
+      "n": 4,
+      "k_even": 2,
+      "norm_squared_lower_bound": 6,
+      "integer_witness_numerator": 36,
+      "integer_witness_denominator": 6
+    },
+    {
+      "n": 4,
+      "k_even": 4,
+      "norm_squared_lower_bound": 4,
+      "integer_witness_numerator": 4,
+      "integer_witness_denominator": 1
+    },
+    {
+      "n": 5,
+      "k_even": 2,
+      "norm_squared_lower_bound": 8,
+      "integer_witness_numerator": 80,
+      "integer_witness_denominator": 10
+    },
+    {
+      "n": 5,
+      "k_even": 4,
+      "norm_squared_lower_bound": 8,
+      "integer_witness_numerator": 40,
+      "integer_witness_denominator": 5
+    },
+    {
+      "n": 6,
+      "k_even": 2,
+      "norm_squared_lower_bound": 10,
+      "integer_witness_numerator": 150,
+      "integer_witness_denominator": 15
+    },
+    {
+      "n": 6,
+      "k_even": 4,
+      "norm_squared_lower_bound": 12,
+      "integer_witness_numerator": 180,
+      "integer_witness_denominator": 15
+    },
+    {
+      "n": 6,
+      "k_even": 6,
+      "norm_squared_lower_bound": 6,
+      "integer_witness_numerator": 6,
+      "integer_witness_denominator": 1
+    },
+    {
+      "n": 7,
+      "k_even": 2,
+      "norm_squared_lower_bound": 12,
+      "integer_witness_numerator": 252,
+      "integer_witness_denominator": 21
+    },
+    {
+      "n": 7,
+      "k_even": 4,
+      "norm_squared_lower_bound": 16,
+      "integer_witness_numerator": 560,
+      "integer_witness_denominator": 35
+    },
+    {
+      "n": 7,
+      "k_even": 6,
+      "norm_squared_lower_bound": 12,
+      "integer_witness_numerator": 84,
+      "integer_witness_denominator": 7
+    },
+    {
+      "n": 8,
+      "k_even": 2,
+      "norm_squared_lower_bound": 14,
+      "integer_witness_numerator": 392,
+      "integer_witness_denominator": 28
+    },
+    {
+      "n": 8,
+      "k_even": 4,
+      "norm_squared_lower_bound": 20,
+      "integer_witness_numerator": 1400,
+      "integer_witness_denominator": 70
+    },
+    {
+      "n": 8,
+      "k_even": 6,
+      "norm_squared_lower_bound": 18,
+      "integer_witness_numerator": 504,
+      "integer_witness_denominator": 28
+    },
+    {
+      "n": 8,
+      "k_even": 8,
+      "norm_squared_lower_bound": 8,
+      "integer_witness_numerator": 8,
+      "integer_witness_denominator": 1
+    },
+    {
+      "n": 9,
+      "k_even": 2,
+      "norm_squared_lower_bound": 16,
+      "integer_witness_numerator": 576,
+      "integer_witness_denominator": 36
+    },
+    {
+      "n": 9,
+      "k_even": 4,
+      "norm_squared_lower_bound": 24,
+      "integer_witness_numerator": 3024,
+      "integer_witness_denominator": 126
+    },
+    {
+      "n": 9,
+      "k_even": 6,
+      "norm_squared_lower_bound": 24,
+      "integer_witness_numerator": 2016,
+      "integer_witness_denominator": 84
+    },
+    {
+      "n": 9,
+      "k_even": 8,
+      "norm_squared_lower_bound": 16,
+      "integer_witness_numerator": 144,
+      "integer_witness_denominator": 9
+    },
+    {
+      "n": 10,
+      "k_even": 2,
+      "norm_squared_lower_bound": 18,
+      "integer_witness_numerator": 810,
+      "integer_witness_denominator": 45
+    },
+    {
+      "n": 10,
+      "k_even": 4,
+      "norm_squared_lower_bound": 28,
+      "integer_witness_numerator": 5880,
+      "integer_witness_denominator": 210
+    },
+    {
+      "n": 10,
+      "k_even": 6,
+      "norm_squared_lower_bound": 30,
+      "integer_witness_numerator": 6300,
+      "integer_witness_denominator": 210
+    },
+    {
+      "n": 10,
+      "k_even": 8,
+      "norm_squared_lower_bound": 24,
+      "integer_witness_numerator": 1080,
+      "integer_witness_denominator": 45
+    },
+    {
+      "n": 10,
+      "k_even": 10,
+      "norm_squared_lower_bound": 10,
+      "integer_witness_numerator": 10,
+      "integer_witness_denominator": 1
+    }
+  ],
+  "eigenvalue_computations": 0,
+  "uniform_sublinear_norm_lemma": "REFUTED by all-dimensional proof",
+  "erdos86_solved": false
+}
