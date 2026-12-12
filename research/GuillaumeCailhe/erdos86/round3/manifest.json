@@ -133,10 +133,6 @@
     "path": "round3/literature/search_matching_invariant.py",
     "bytes": 3609,
     "sha256": "02bee7c72b735a9fc05e70dbe57f7211148d9ea0e4716141caa86d6896a809b4"
-  },
-  {
-    "path": "round3/manifest.json",
-    "bytes": 4315,
-    "sha256": "d8ea845495b9db98b95ff982c60ac603ec82f72cd86d1a1f914c64d80495ffa7"
   }
 ]
+
