@@ -360,3 +360,39 @@ is corrected here without silently rewriting the frozen earlier document.
 This is a proof draft with AI cross-review, not external human acceptance,
 formal verification, an established novelty claim, or a solution for phases
 of arbitrary degree. No new unrestricted numerical upper bound is claimed.
+
+## Cycle10: two higher-degree classes, with a precise remaining frontier
+
+The all-cubic theorem from cycle9 is preserved. **Unrestricted Erdős86 and
+the case of all quartic phases remain open. No prize earned.**
+
+* [One quadratic product modulo quadratics](erdos86/round10/quartic-products/PROOF.md):
+  q_i=U_i V_i+A_i, with arbitrary quadratic factors, has asymptotic C4-free
+  density exactly1/2 and a uniform fixed-bias direction bound. Completing
+  the product yields a bounded-parity offset. Regular pairs have conditional
+  bias near+/-1/2, whose four-branch average gives a quarter-grid. Irregular
+  pairs reduce to one quadratic with an arbitrary control coefficient.
+  No quadratic gate is assumed invariant under other coordinate flips.
+* [Controlled cubic factors](erdos86/round10/affine-cubic/PROOF.md): phases
+  G(C)+sum H(C)F_cubic+sum K(C)Q_quad have half-density for fixed factor and
+  linear-control counts, with arbitrary control truth-table coefficients.
+  This includes bounded sums of linear-times-cubic terms and cubic offsets.
+  A balanced cubic of low functional quadratic rank first correlates with
+  a quadratic phase, allowing the biased-cubic structure theorem to be used.
+  A lexicographic factor-count induction then closes. It does not remove
+  quadratic-product terms from the general biased-quartic decomposition.
+* [A genuine frontier](erdos86/round10/coefficient-extension/FRONTIER.md):
+  Q1Q2+pQ3+sQ4 has EXACT sign bias1/8 even when all nonzero quadratic
+  combinations have arbitrarily high rank. It embeds as one direction in
+  a C4-free quartic-phase graph. This invalidates quarter-grid amplification
+  for that combined form, not a possible density theorem by other methods.
+* [Bounded-linear-control barrier](erdos86/round10/quartic-audit/QUADRATIC-PRODUCT-BARRIER.md):
+  a fixed-biased quadratic product needs at least r affine codimension to
+  become cubic, for arbitrarily large r. Thus the two successful classes
+  cannot simply be identified or added together.
+
+Each positive proof received separate line-by-line agent reviews and an
+integrating review. Both exact checkers were independently replayed; local
+Python dependencies are included. These remain proof drafts with AI review,
+not external human acceptance, formal verification or an established claim
+of novelty. No unrestricted numerical bound or prize solution is asserted.

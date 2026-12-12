@@ -1,0 +1,115 @@
+{
+  "scope": "UTF8/LF publication of frozen proof, final reviews and exact checks; raw execution hashes distinguished.",
+  "files": [
+    {
+      "path": "erdos86/round10/affine-cubic/PROOF.md",
+      "original_raw_sha256": "22f6091d7f8ec63fc4261fad7a0a3e65153cf3e8072583ef4071a737828c35c8",
+      "published_utf8_lf_sha256": "22f6091d7f8ec63fc4261fad7a0a3e65153cf3e8072583ef4071a737828c35c8"
+    },
+    {
+      "path": "erdos86/round10/affine-cubic/JOURNAL.md",
+      "original_raw_sha256": "54e2a3f668a5031815106e4f352ac8cf6040d71a232d38419f6cf692f839ed2f",
+      "published_utf8_lf_sha256": "54e2a3f668a5031815106e4f352ac8cf6040d71a232d38419f6cf692f839ed2f"
+    },
+    {
+      "path": "erdos86/round10/affine-cubic/verify.py",
+      "original_raw_sha256": "fc033bb5c9ab43adee9c03012935d78ffaec877d292eb86187dac15a9c1003a8",
+      "published_utf8_lf_sha256": "fc033bb5c9ab43adee9c03012935d78ffaec877d292eb86187dac15a9c1003a8"
+    },
+    {
+      "path": "erdos86/round10/affine-cubic/checks.json",
+      "original_raw_sha256": "db741265d40e9082c5ba0a54ae4e0fc092827a5204e721420552674d688e91b4",
+      "published_utf8_lf_sha256": "7d2c5b8a7868412a72a1fa8e2a86849a4952c503a752e88ee27c23f139c01c59"
+    },
+    {
+      "path": "erdos86/round10/affine-cubic/REVIEW-products.md",
+      "original_raw_sha256": "a27219880b021e22aa34f1255435462ca7ddf4fad25edae7a4d2d5f33212fad5",
+      "published_utf8_lf_sha256": "a27219880b021e22aa34f1255435462ca7ddf4fad25edae7a4d2d5f33212fad5"
+    },
+    {
+      "path": "erdos86/round10/quartic-products/PROOF.md",
+      "original_raw_sha256": "ef99916f54d1d832995930743614ae23f5362e2004d66d5185d55d06369cec22",
+      "published_utf8_lf_sha256": "ef99916f54d1d832995930743614ae23f5362e2004d66d5185d55d06369cec22"
+    },
+    {
+      "path": "erdos86/round10/quartic-products/verify.py",
+      "original_raw_sha256": "9471c702b9c28a29662aad4d35f116d944d4e5e1c553e5466172064cbb08056a",
+      "published_utf8_lf_sha256": "9471c702b9c28a29662aad4d35f116d944d4e5e1c553e5466172064cbb08056a"
+    },
+    {
+      "path": "erdos86/round10/quartic-products/quadratic_algebra.py",
+      "original_raw_sha256": "796eba8dacaf0b515774b02c7d46ada406f80865c9e77fd1abc35a45065fac15",
+      "published_utf8_lf_sha256": "d8c1d0ee5d7e64956b9693c79f9b01ed5f2e6b1971246fbbd09dbc7ad01075b4"
+    },
+    {
+      "path": "erdos86/round10/quartic-products/checks.json",
+      "original_raw_sha256": "1977fa921312f6fb38f51db76b42dca6987019b7801c4b50c1ee5092e90849d1",
+      "published_utf8_lf_sha256": "1977fa921312f6fb38f51db76b42dca6987019b7801c4b50c1ee5092e90849d1"
+    },
+    {
+      "path": "erdos86/round10/quartic-products/README.md",
+      "original_raw_sha256": "a7f3f81d9e32660f272925a4ba715d6b40a89fd90812f559afc7ec3e13dc4e90",
+      "published_utf8_lf_sha256": "a7f3f81d9e32660f272925a4ba715d6b40a89fd90812f559afc7ec3e13dc4e90"
+    },
+    {
+      "path": "erdos86/round10/quartic-products/JOURNAL.md",
+      "original_raw_sha256": "465a465d634699e9526980631fcd6311d8a1aed74e077eba0cb089c17fdc11e3",
+      "published_utf8_lf_sha256": "465a465d634699e9526980631fcd6311d8a1aed74e077eba0cb089c17fdc11e3"
+    },
+    {
+      "path": "erdos86/round10/quartic-products/REVIEW-affine-cubic.md",
+      "original_raw_sha256": "a3b6a8af06bad33460dc18b4a9f70812bfd3d1d32a00e08e2ceeb30385fbc579",
+      "published_utf8_lf_sha256": "a3b6a8af06bad33460dc18b4a9f70812bfd3d1d32a00e08e2ceeb30385fbc579"
+    },
+    {
+      "path": "erdos86/round10/quartic-audit/REVIEW-affine-cubic.md",
+      "original_raw_sha256": "dbd606234d5664af96d9463e2067f82474883fe5ac676d213c521893c5fd0159",
+      "published_utf8_lf_sha256": "dbd606234d5664af96d9463e2067f82474883fe5ac676d213c521893c5fd0159"
+    },
+    {
+      "path": "erdos86/round10/quartic-audit/REVIEW-quartic-products.md",
+      "original_raw_sha256": "57b538b1fbfd57403bd0d399292845f4513c6243fd11d6f2bff7372f2a5414c3",
+      "published_utf8_lf_sha256": "57b538b1fbfd57403bd0d399292845f4513c6243fd11d6f2bff7372f2a5414c3"
+    },
+    {
+      "path": "erdos86/round10/quartic-audit/QUADRATIC-PRODUCT-BARRIER.md",
+      "original_raw_sha256": "63d424064c8cafa2850e3e5b48ba19083242e50289f858b3d7c9f16a3208ab7d",
+      "published_utf8_lf_sha256": "63d424064c8cafa2850e3e5b48ba19083242e50289f858b3d7c9f16a3208ab7d"
+    },
+    {
+      "path": "erdos86/round10/quartic-audit/REVIEW-frontier.md",
+      "original_raw_sha256": "7f8e49937cb431de64a00332f5864145f5e3b01eba3313ee78b07819d7e7d66b",
+      "published_utf8_lf_sha256": "7f8e49937cb431de64a00332f5864145f5e3b01eba3313ee78b07819d7e7d66b"
+    },
+    {
+      "path": "erdos86/round10/quartic-audit/JOURNAL.md",
+      "original_raw_sha256": "285ad830e6507200884378e51d851da959f2409473f38137130d23cf693ac8a6",
+      "published_utf8_lf_sha256": "285ad830e6507200884378e51d851da959f2409473f38137130d23cf693ac8a6"
+    },
+    {
+      "path": "erdos86/round10/coefficient-extension/PROOF.md",
+      "original_raw_sha256": "d786cc013bafaa58e91e4e5b4e1fe61c5255d67bbfbefa55b0f98549d901587d",
+      "published_utf8_lf_sha256": "d786cc013bafaa58e91e4e5b4e1fe61c5255d67bbfbefa55b0f98549d901587d"
+    },
+    {
+      "path": "erdos86/round10/coefficient-extension/FRONTIER.md",
+      "original_raw_sha256": "93ac481e89e980db2cf42e33ad1f35e574791c253498dc38b890efec9d1ac919",
+      "published_utf8_lf_sha256": "93ac481e89e980db2cf42e33ad1f35e574791c253498dc38b890efec9d1ac919"
+    },
+    {
+      "path": "erdos86/round10/coefficient-extension/REVIEW-mixed-and-products.md",
+      "original_raw_sha256": "f4d900ac527015b2a8530c82d3ceb6827c6ed2e042bda1e372b58f1cb349a7f1",
+      "published_utf8_lf_sha256": "f4d900ac527015b2a8530c82d3ceb6827c6ed2e042bda1e372b58f1cb349a7f1"
+    },
+    {
+      "path": "erdos86/round10/coefficient-extension/JOURNAL.md",
+      "original_raw_sha256": "fd03c37c6a348b6996a4bccfe37a3c5094397dfe9108ec0e7d4705880dcdd232",
+      "published_utf8_lf_sha256": "fd03c37c6a348b6996a4bccfe37a3c5094397dfe9108ec0e7d4705880dcdd232"
+    },
+    {
+      "path": "erdos86/round10/integration-checks.json",
+      "original_raw_sha256": "4925e7452a8a6038374be13088b99db68d19ae18d9582c74494487e75d043653",
+      "published_utf8_lf_sha256": "3628d6965927941404cc5c9f43cd2c10b4513235d9a372f09b72b4180f927d4d"
+    }
+  ]
+}

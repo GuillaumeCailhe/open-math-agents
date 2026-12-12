@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "balanced_correlation": {
+    "truth_tables": 256,
+    "smallest_maximum_correlation": "3/4",
+    "quadratic_evaluations_are_independent": false
+  },
+  "restriction": {
+    "cubic_patterns": 16,
+    "telescoping_identity_points": 256
+  },
+  "mixed_factor_removal": {
+    "identity_points": 64,
+    "nonaffine_coefficients_included": true
+  },
+  "large_scans": 0,
+  "all_gauge_searches": 0
+}
