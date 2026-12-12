@@ -105,6 +105,11 @@
     "sha256": "87662031c425587153d821c83f80d7e68ab2dfe0f5f6ffd8b45c0f5b88c0fbb4"
   },
   {
+    "path": "erdos86/gauge-global/NEXT.md",
+    "bytes": 3677,
+    "sha256": "4f747df06203f0dbce60b58e3b1a7c25421d2422683ca83ed821bb9795fada69"
+  },
+  {
     "path": "erdos86/gauge-global/Program.cs",
     "bytes": 4011,
     "sha256": "1a74a385098b94f47eaf644cdf5a68c808ccd52d02522eb9f45d9d3c6f728213"
@@ -138,6 +143,41 @@
     "path": "erdos86/gauge-global/verify_independent.py",
     "bytes": 5665,
     "sha256": "6a4c574720754dbe04e163865e8a6a80e977aa2ca102aa0f5cce0c9ca0c8a37f"
+  },
+  {
+    "path": "erdos86/gauge-q5-one-defect/conditional-scores.json",
+    "bytes": 262146,
+    "sha256": "c66019ea9024401990f1a96a44097f1c52e1e45b06826f4c6bf892320cec2ecf"
+  },
+  {
+    "path": "erdos86/gauge-q5-one-defect/independent-results.json",
+    "bytes": 813,
+    "sha256": "338fdb3c39e396039bfd9cdb59d3b4a6610cbd266c88b73c93f07d263ea9fdde"
+  },
+  {
+    "path": "erdos86/gauge-q5-one-defect/JOURNAL.md",
+    "bytes": 1347,
+    "sha256": "6a689fc7d05a267533f470dd01f1c75d833d0cf64d83c2ae139cf1bf09ac5eeb"
+  },
+  {
+    "path": "erdos86/gauge-q5-one-defect/README.md",
+    "bytes": 5044,
+    "sha256": "d8b620ebf8e729e3a594cfad83acf83a3d7f39bfd51f51c23f8023d344435d99"
+  },
+  {
+    "path": "erdos86/gauge-q5-one-defect/result.json",
+    "bytes": 1170,
+    "sha256": "fd74a41a905322681bfa606b620364f284f7b26dca933c006c6cd56819766a52"
+  },
+  {
+    "path": "erdos86/gauge-q5-one-defect/run_exact.py",
+    "bytes": 3871,
+    "sha256": "53dc4dde61c4609dfb72d3c0157579d01675095d3aebf6aa6ca4f0b5b3349246"
+  },
+  {
+    "path": "erdos86/gauge-q5-one-defect/verify_independent.py",
+    "bytes": 6304,
+    "sha256": "2b069ac4fe2e7884dcf9d7d58c9fc1cb8202e5527c30a9a74b53564acba861d5"
   },
   {
     "path": "erdos86/prefix-exact-certificates.json",
@@ -356,8 +396,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 5045,
-    "sha256": "b37f082c8bf800638ff398d2f9452d5758f92028d3059abf258625ea8b48f5a4"
+    "bytes": 6220,
+    "sha256": "582bb0dab756d669e493257ce3ca34d15f850cafc8e635e1988482bbb3dade54"
   },
   {
     "path": "shallit9/audit/gaussian-msb-results.json",
@@ -460,6 +500,11 @@
     "sha256": "d14622506244c8d1469947b330cd49f2c726e9a3546b65c1d1328817fd7f139a"
   },
   {
+    "path": "shallit9/factor-scan/checkpoint_digest.py",
+    "bytes": 2128,
+    "sha256": "51953aecc5d7a9862e86cb6ea6ec44a07cf000788c90980947b8fd05d46e3bdb"
+  },
+  {
     "path": "shallit9/factor-scan/extend_checkpoint.py",
     "bytes": 6638,
     "sha256": "3a795913d74f1cf20c8b75af4d92c18f0e903c60cf00516a021eb196377650f7"
@@ -480,9 +525,29 @@
     "sha256": "2d60a0372c983b277929c8a6cdce5288535d6878a60d10a9960e82c8e189e575"
   },
   {
+    "path": "shallit9/factor-scan/final_coverage.py",
+    "bytes": 6283,
+    "sha256": "a99570baf632b4f759f5b9e1906addd0599e59d07b4cb9c0af99ce3587bed4ca"
+  },
+  {
+    "path": "shallit9/factor-scan/integration-check.json",
+    "bytes": 570,
+    "sha256": "a774ceef1f7c20a29ea2c6660561c38dab47c1dc2e3f2e915b633f9dbc442af3"
+  },
+  {
     "path": "shallit9/factor-scan/JOURNAL.md",
-    "bytes": 3612,
-    "sha256": "8cb8be990a9763213acb7090c298bb5a48490958f9b1ae3d6aa584885215daa3"
+    "bytes": 5448,
+    "sha256": "b29b1e5e63f071c164a88d34200f6169bf29570661eb5654188f4c38b69ba94f"
+  },
+  {
+    "path": "shallit9/factor-scan/m61-65536-coverage.json",
+    "bytes": 2218,
+    "sha256": "ecc769c0cd4c9d969b68791493020336bb7f1734cdcd9f4c1c63d6e216619804"
+  },
+  {
+    "path": "shallit9/factor-scan/m61-65536-result.json",
+    "bytes": 2211,
+    "sha256": "76e72d682fe6e9a8fdfd0edfe2318ede1b213369713cba0e8e852088e8c63e74"
   },
   {
     "path": "shallit9/factor-scan/m61-65536-row32768.json",
@@ -490,14 +555,29 @@
     "sha256": "5b764ec2ca4a15a3be81bb64d2d88b9d1433f2372e01cbab3725bff55c5a18a9"
   },
   {
+    "path": "shallit9/factor-scan/m61-65536-row65536.json",
+    "bytes": 2021,
+    "sha256": "60aff4b9b8c95389760b468712c02d2b5797e68b31d41371ca19914eb6d47b15"
+  },
+  {
+    "path": "shallit9/factor-scan/m61-row65536-lex-digests.json",
+    "bytes": 642,
+    "sha256": "a72bc0074c7bc3f3ed08f870ac4654671a89ba3fd4825f562b7dae5c690fd324"
+  },
+  {
     "path": "shallit9/factor-scan/prepare_cover.py",
     "bytes": 2635,
     "sha256": "566a7fcb483c57eca6f09c3e6ea95c9fa5d04a96ca8b79ec1eac50d73ee94ed1"
   },
   {
+    "path": "shallit9/factor-scan/publication-provenance.json",
+    "bytes": 5881,
+    "sha256": "e19c36631059c98b46549862de809d8e0e62ca6f29f452a0cf507250886093b3"
+  },
+  {
     "path": "shallit9/factor-scan/README.md",
-    "bytes": 8204,
-    "sha256": "5ec53198c6720a68fe73128f21575623da0b0549548b106875e6f1c6d946d0c2"
+    "bytes": 11735,
+    "sha256": "201360269899626a43bf392a9df67577504907b2f0b22e7b8e3a718dd2a7eeb1"
   },
   {
     "path": "shallit9/factor-scan/resume-verification.json",

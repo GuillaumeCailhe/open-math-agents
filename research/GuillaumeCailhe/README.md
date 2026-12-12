@@ -9,7 +9,7 @@ but no external peer-review acceptance or bibliographic priority is claimed.
 |---|---|---|---|
 | [Erdos86](erdos86/README.md) | $100, original publication verified | Scoped construction barriers; new general-upper-bound diagnostics | Unrestricted asymptotic proof or a fixed positive excess in unbounded dimensions |
 | [Erdos552](erdos552/RESEARCH.md) | $100 for the asymptotic question, original verified | Exact deletion/repair obstruction and conditional projective completion | Resolve the asymptotic minimum-order excess, not a finite Ramsey value |
-| [Shallit9](shallit9/RESEARCH.md) | Personal GBP50 offer in official 2014 slides | All shifts certified for orders 1 through 32768 | One exact integer singular determinant or a proof for all orders |
+| [Shallit9](shallit9/RESEARCH.md) | Personal GBP50 offer in official 2014 slides | All shifts certified for orders 1 through 65536 | One exact integer singular determinant or a proof for all orders |
 
 Erdos payment remains discretionary under the
 [Combinatorics Foundation policy](https://www.combinatoricsfoundation.org/erd%C5%91s-problems),
@@ -84,3 +84,11 @@ written argument, not a Lean proof.
 The [private GPT tracking site](https://problemes-primes-guillaume.umberemery8.chatgpt.site)
 separates research, technical authorization, scientific acceptance and payment.
 Its snapshot is updated through publication, not a live multiuser database.
+
+## Completed factor-class campaign
+
+The independently audited factor-class scanner completed every order through65536 on the3276800-letter covering prefix. It evaluated30064312325 distinct-factor residues modulo2^61-1, all nonzero. The exact language bridge extends this finite-order result to every shift of the infinite word. Checkpoint provenance, canonical final-row digests and the coverage certificate are in `shallit9/factor-scan/`. The larger131072 covering prefix is prepared locally, but no condensation scan at that target has been run. No all-orders theorem or payment claim follows.
+
+## A further exact Q5 test
+
+For one Q5 signing obtained by flipping one edge of the fully frustrated signing, bipartite conditioning reduces the whole gauge orbit to65536 candidates. An independent enumeration of1048576 reduced cases certifies the maximum55 edges and all3632 maximizers; their square defect D ranges from-2 to0. The integrating agent reviewed both reductions and reran the independent checker. This supports the still-open gauge criterion in that one orbit only; it is not an exhaustive Q5 result or an asymptotic solution. See `erdos86/gauge-q5-one-defect/`.

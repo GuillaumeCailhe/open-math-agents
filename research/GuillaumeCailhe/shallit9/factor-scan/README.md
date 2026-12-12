@@ -1,5 +1,7 @@
 # Exact condensation by factor classes
 
+**Completed finite result:** every integer Hankel determinant of Shallit9 is nonzero for every shift k>=0 and every order1<=n<=65536. The computation checked30064312325 distinct-factor residues modulo2^61-1, with no zero. It finished in3010.796s on one logical CPU at BelowNormal priority; peak working set was269127680bytes (256.7MiB). This does not solve the assertion for unbounded orders or establish a prize claim.
+
 This implementation computes one modular Hankel determinant per distinct factor, rather than once per occurrence in a covering prefix. It is an optimization of a finite certificate, not an all-orders proof of Shallit9. A modular zero is only a candidate; the run stops before using it as a denominator.
 
 The word is the fixed point of 1→12,2→23,3→14,4→32. For order n, D(k,n) depends only on the factor of length2n−1 at k. The implementation uses an exact suffix array and LCP array; no factor equality is inferred from a probabilistic hash.
@@ -62,6 +64,27 @@ The actual CLI requires spaces after each option name, for example `--order 6553
 
 Resume with `--resume checkpoint.npz --order 65536` and a tag of choice. Loading rejects changed source hashes or a checkpoint stopped on a modular zero. Extending to a **larger covering prefix** is a separate, now prototyped operation: `extend_checkpoint.py` rebuilds the partition and transfers the two certified rows by exact shared-prefix factor labels. `EXTENSION.md` proves the transfer and describes its small replay test. No large131072 extension has been launched or its memory fit claimed.
 
-At the first8192 milestone the campaign had no zero, had computed469704709 distinct-factor residues, used approximately162MiB RSS and256.7MiB peak, and saved a24.9MB complete checkpoint. The authoritative evolving records are `m61-65536-progress.json`, milestone JSON files, and the final result when present. No65536 result is claimed before that final record exists.
+The final authoritative records are:
 
-Publication layout: the optional vendor lookup and the original-scanner verifier now point to the parent Shallit folder. Arithmetic function bodies are unchanged; historical run hashes refer to the workspace source. Install the parent requirements in a virtual environment, or its vendor directory, before running these scripts. Checkpoint hashes pin the source of the run that produced them; original large checkpoint archives are retained locally and are not distributed here. The included row32768 JSON is a completed replication milestone, while target65536 remains unfinished in this snapshot.
+* `m61-65536-result.json`: completed run and source hashes;
+* `m61-65536-row65536.json`: immutable final checkpoint snapshot;
+* `m61-row65536-lex-digests.json`: cover-independent checksums of the last two rows;
+* `m61-65536-coverage.json`: lightweight final coverage/artifact certificate.
+
+The complete local checkpoint `m61-65536-row65536.npz` is48818964bytes, SHA256 `d22227b03b591d4b6316060a0a2162d8cb32351f11bf9974fabc60e253db20e4`. It contains row65535 in `pp`, row65536 in `prev`, the class history, suffix array and exact cover. No131072 condensation was launched.
+
+The32768 milestone is now complete:7515963397 distinct-factor residues, zero modular-zero classes,855.89s elapsed including8.44s preparation. Its checkpoint is35.16MB and preserves both residue rows. `m61-65536-row32768.json` is the immutable completed snapshot; its `target_order=65536` is a requested target, whereas `all_nonzero_through_order=32768` is the actual completed claim.
+
+`checkpoint_digest.py` extracts the last two saved rows in **lexicographic order of their distinct factors**, rather than ID order. Their signed64 little-endian vector hashes are therefore comparable across different complete covers and repeated executions, despite runtime metadata changing archive hashes. A small3200/6400-cover test gives identical hashes. For32768,458738 factors give SHA256 `e73e34623e0a4d83f9cf1fadf506e94eb676d614c7565284672f16666d21acb2`; the preceding row32767 has458724 factors and hash `d37f9bca37a71c82b6b93b9e70aa96ff6291eac534af9c5aee1fe6e425bf257a`. These checksums read existing values only and do not replace replay of the finite certification.
+
+At the final row65536 there are917490 distinct factors, with digest `dad33ef4b2c9194a79f66ab7a88361332772dbb3b1cb33b8298f3eca483308fd`. Row65535 has917476 factors, with digest `1c6e8741e8575ff85e7704fd1c6336ef2e1bd2d798669b5c3480fd661fd47ebb`.
+
+## Lightweight final verification and publication provenance
+
+`final_coverage.py` uses only the Python standard library. Its final run passed checks of the final JSON, original executed source hashes, streamed checkpoint SHA256, NPZ scalar metadata and counter arrays, the actual checkpoint word bytes, a separately reconstructed substitution word, bigram closure/coverage, Lucas–Lehmer, and the two digest counts/manifests. It emits `m61-65536-coverage.json`. It does **not** recompute the30.064billion determinant operations.
+
+Re-running that particular artifact checker requires the local NPZ archives and the original byte-pinned executed source files. Those heavy archives and original byte copies are not redistributed in the lightweight text publication. Published sources are normalized to LF, and published JSON can be compacted; consequently their byte hashes can differ from the raw executed records. The publication's separate provenance mapping records raw/canonical hashes, while certificates retain their original hashes. The coverage argument remains inspectable, and the source scanner can be replayed, without treating normalized-source SHA differences as new arithmetic results.
+
+The prepared131072 suffix-array archive certifies no additional determinant order. It is retained only for a possible, separately reviewed extension. Its factor counts give120258166789 distinct-factor operations through131072, versus30064312325 through the completed65536 run. No infinite factor-complexity law is claimed.
+
+Publication layout: the optional vendor lookup and the original-scanner verifier now point to the parent Shallit folder. Arithmetic function bodies are unchanged; historical run hashes refer to the workspace source. Install the parent requirements in a virtual environment, or its vendor directory, before running these scripts. Checkpoint hashes pin the source of the run that produced them; original large checkpoint archives are retained locally and are not distributed here. The included row32768 JSON is a completed replication milestone, and target65536 is now completed; see m61-65536-result.json and m61-65536-coverage.json.

@@ -1,0 +1,110 @@
+{
+  "scope": "Historical source/result/digest hashes in the coverage certificate bind the original workspace bytes. Published text uses LF endings and compact JSON, and dependency paths are adapted. This map distinguishes those byte representations; large execution checkpoints remain local. Rerun the campaign to produce artifacts bound to your own source bytes.",
+  "files": [
+    {
+      "path": "README.md",
+      "executed_or_original_raw_sha256": "3c81e20d5bf9bd9cc55fce23ad808740b65ab039c13a1428dc51f8002680b501",
+      "published_canonical_sha256": "201360269899626a43bf392a9df67577504907b2f0b22e7b8e3a718dd2a7eeb1"
+    },
+    {
+      "path": "JOURNAL.md",
+      "executed_or_original_raw_sha256": "59b25254d5af65e466d0f2fb850f7f6658d53a6cc0d960903951312cd5f0b46d",
+      "published_canonical_sha256": "b29b1e5e63f071c164a88d34200f6169bf29570661eb5654188f4c38b69ba94f"
+    },
+    {
+      "path": "factor_scan.py",
+      "executed_or_original_raw_sha256": "4760176323d661e64ee6e698a7dff09884fae838e707ae811035873d0450443a",
+      "published_canonical_sha256": "2d60a0372c983b277929c8a6cdce5288535d6878a60d10a9960e82c8e189e575"
+    },
+    {
+      "path": "campaign.py",
+      "executed_or_original_raw_sha256": "d14622506244c8d1469947b330cd49f2c726e9a3546b65c1d1328817fd7f139a",
+      "published_canonical_sha256": "d14622506244c8d1469947b330cd49f2c726e9a3546b65c1d1328817fd7f139a"
+    },
+    {
+      "path": "verify_factor_scan.py",
+      "executed_or_original_raw_sha256": "3d8a901790dd61af59e1731ad4b86045f959bcd39703020b7acd5aeb5050fd17",
+      "published_canonical_sha256": "963541bc216bcf7c25cc4008d65338ef5615210caa80cf83dbc10deaacc7ffc3"
+    },
+    {
+      "path": "verification.json",
+      "executed_or_original_raw_sha256": "928856b94c3bc487b7f7be162658910c5fc1d52d279f74caa987612944c0e7ed",
+      "published_canonical_sha256": "fefe763a8f3a56a3ec57bdf558bb48a0b7cd5dd42da257d61f9296a32859f894"
+    },
+    {
+      "path": "verify_resume.py",
+      "executed_or_original_raw_sha256": "15d53c789bed4bf0c8f9ee245452a49250df5d47c62a27afc0d7bd5cbb7a773e",
+      "published_canonical_sha256": "15d53c789bed4bf0c8f9ee245452a49250df5d47c62a27afc0d7bd5cbb7a773e"
+    },
+    {
+      "path": "resume-verification.json",
+      "executed_or_original_raw_sha256": "89b9a7fffe2a383c3e7a3359c3114494ba4498d84279bc441126120c8784c36e",
+      "published_canonical_sha256": "234bd88bbd176627a3d8ae69e4fca3328223401e23151bb0080bd31ed385d923"
+    },
+    {
+      "path": "extend_checkpoint.py",
+      "executed_or_original_raw_sha256": "3a795913d74f1cf20c8b75af4d92c18f0e903c60cf00516a021eb196377650f7",
+      "published_canonical_sha256": "3a795913d74f1cf20c8b75af4d92c18f0e903c60cf00516a021eb196377650f7"
+    },
+    {
+      "path": "verify_extension.py",
+      "executed_or_original_raw_sha256": "4a136a9c575b020e200b52c206e36876aed7d1ada417ed302a9ceafd3d40102c",
+      "published_canonical_sha256": "4a136a9c575b020e200b52c206e36876aed7d1ada417ed302a9ceafd3d40102c"
+    },
+    {
+      "path": "EXTENSION.md",
+      "executed_or_original_raw_sha256": "c91d3fa16bdc870b784faff84c3bed5b7bc94f1eb9a72594c86e00463f57500b",
+      "published_canonical_sha256": "c91d3fa16bdc870b784faff84c3bed5b7bc94f1eb9a72594c86e00463f57500b"
+    },
+    {
+      "path": "extension-verification.json",
+      "executed_or_original_raw_sha256": "db4236ded5482e9349a5d832ddfaff5a7ff1bd3f5bf9b7a5e49f2d8f944e4037",
+      "published_canonical_sha256": "0d39842dced7527391b96f8503a1484f5bc9140da05ea39567c69e4948a136e5"
+    },
+    {
+      "path": "prepare_cover.py",
+      "executed_or_original_raw_sha256": "566a7fcb483c57eca6f09c3e6ea95c9fa5d04a96ca8b79ec1eac50d73ee94ed1",
+      "published_canonical_sha256": "566a7fcb483c57eca6f09c3e6ea95c9fa5d04a96ca8b79ec1eac50d73ee94ed1"
+    },
+    {
+      "path": "m61-65536-row32768.json",
+      "executed_or_original_raw_sha256": "5571da76a5e00a98c40710b4031530389fd0296210d5857ddc09a4d038dbf773",
+      "published_canonical_sha256": "5b764ec2ca4a15a3be81bb64d2d88b9d1433f2372e01cbab3725bff55c5a18a9"
+    },
+    {
+      "path": "m61-65536-result.json",
+      "executed_or_original_raw_sha256": "6875115fa472f96e7996cbe3c9f2781769fb1f603f86aa4a51bdf9712e92dddc",
+      "published_canonical_sha256": "76e72d682fe6e9a8fdfd0edfe2318ede1b213369713cba0e8e852088e8c63e74"
+    },
+    {
+      "path": "m61-65536-row65536.json",
+      "executed_or_original_raw_sha256": "54c2179ecc0114918ee58caf2945569e7f2bea02a6d7b46614af586c57115713",
+      "published_canonical_sha256": "60aff4b9b8c95389760b468712c02d2b5797e68b31d41371ca19914eb6d47b15"
+    },
+    {
+      "path": "m61-row65536-lex-digests.json",
+      "executed_or_original_raw_sha256": "39aff4e27a120db02ab83693e6c6f8a90d05fb088e07120f3a305570012ad42d",
+      "published_canonical_sha256": "a72bc0074c7bc3f3ed08f870ac4654671a89ba3fd4825f562b7dae5c690fd324"
+    },
+    {
+      "path": "m61-65536-coverage.json",
+      "executed_or_original_raw_sha256": "be312fb7aeadff7f1da2b7ef4b71052032abd9ab7a84f513fed22b56d01e913e",
+      "published_canonical_sha256": "ecc769c0cd4c9d969b68791493020336bb7f1734cdcd9f4c1c63d6e216619804"
+    },
+    {
+      "path": "checkpoint_digest.py",
+      "executed_or_original_raw_sha256": "51953aecc5d7a9862e86cb6ea6ec44a07cf000788c90980947b8fd05d46e3bdb",
+      "published_canonical_sha256": "51953aecc5d7a9862e86cb6ea6ec44a07cf000788c90980947b8fd05d46e3bdb"
+    },
+    {
+      "path": "final_coverage.py",
+      "executed_or_original_raw_sha256": "a99570baf632b4f759f5b9e1906addd0599e59d07b4cb9c0af99ce3587bed4ca",
+      "published_canonical_sha256": "a99570baf632b4f759f5b9e1906addd0599e59d07b4cb9c0af99ce3587bed4ca"
+    },
+    {
+      "path": "integration-check.json",
+      "executed_or_original_raw_sha256": "d081f95a8f1b12ebd1ccd997ef646c7995ab767ba9946e99c4918ea9e734fc3a",
+      "published_canonical_sha256": "a774ceef1f7c20a29ea2c6660561c38dab47c1dc2e3f2e915b633f9dbc442af3"
+    }
+  ]
+}
