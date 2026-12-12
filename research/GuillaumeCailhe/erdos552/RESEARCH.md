@@ -1,6 +1,6 @@
 # Erdős 552, round 4: interpolation and near-Moore geometry
 
-Status on 12 December 2026: the paid asymptotic question remains unresolved. No publication or prize claim. The strongest new calculation here is an exact cut obstruction for a specified construction method; the geometric converse below is conditional. Neither is a lower bound for all C4-free graphs. No novelty is claimed for the polarity family or external Cayley witness.
+Status on 12 December 2026: the paid asymptotic question remains unresolved. No peer-reviewed solution or prize claim. The strongest new calculation here is an exact cut obstruction for a specified construction method; the geometric converse below is conditional. Neither is a lower bound for all C4-free graphs. No novelty is claimed for the polarity family or external Cayley witness.
 
 ## Target and baseline
 

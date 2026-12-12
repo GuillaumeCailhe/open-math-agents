@@ -1,7 +1,7 @@
 {
-  "order": 10753,
-  "residues": 17502098944,
-  "seconds": 998.48,
+  "order": 14849,
+  "residues": 24108123648,
+  "seconds": 1321.91,
   "zero_candidates": 0,
   "peak_working_set_bytes": 217436160,
   "stage": "in_progress_snapshot",
