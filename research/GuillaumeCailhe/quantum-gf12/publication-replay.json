@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "standalone_layout_replayed": true,
+  "cycle11_external_path_required": false,
+  "official_distribution": "kickmix1.0.0",
+  "variants": 6,
+  "cases_per_variant": 1222,
+  "adapter_cases_per_mode": 512,
+  "cpu_limit": {
+    "priority_class": "0x4000",
+    "affinity_mask": 1,
+    "single_cpu": true
+  },
+  "optimized_ccx": 42,
+  "optimized_cx": 1005,
+  "controlled_ccx": 54,
+  "full_benchmark_run": false
+}
