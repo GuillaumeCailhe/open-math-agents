@@ -319,3 +319,44 @@ The remaining target is the ordered TWO-gate class, whose limiting extremal
 density equals that for all cubic phases. It is not settled by the one-gate
 theorem. No numerical unrestricted improvement, external acceptance,
 scientific priority or prize is claimed.
+
+## Cycle9: all cubic edge phases are now covered
+
+This supersedes the earlier open status of the cubic and ordered two-gate
+cases in cycle8. **Unrestricted Erdős86 remains open here. No prize earned.**
+
+**[Cubic theorem](erdos86/round9/bias-bootstrap/PROOF.md):** every sequence
+of C4-free Q_n graphs whose F2 edge phases have degree at most3 has limiting
+upper density at most1/2. The cubic-class extremal limit is exactly1/2.
+For every fixed positive bias threshold only boundedly many cubic directions
+exceed it, independent of ambient dimension. Other directions may be arbitrary.
+
+The proof imports the established unrestricted density bound strictly below
+5/8 and the individual Haramaty--Shpilka biased-cubic structure theorem.
+It proves a uniform induction for presentations G(C)+sum H_a(C)Q_a, with
+bounded linear controls, arbitrary G, affine H and boundedly many quadratics.
+Ramsey compression leaves two parity controls on a coordinate clique.
+Ranks are tested AFTER choosing a dense outside fibre. High-rank directions
+have bias near a quarter-grid, so positive ones would be too dense to occur
+in unbounded number. Low-rank combinations remove a quadratic factor and
+the induction closes. No nonlinear evaluation independence is assumed.
+
+[Vanishing mean edge-error closure](erdos86/round9/bias-bootstrap/COROLLARY-robust-cubic.md)
+also holds for approximation by the cubic class, without asserting that
+arbitrary extremizers admit such an approximation.
+
+Three separate agents reviewed the complete proof line by line, with no
+mathematical gap reported; the integrating agent replayed four independent
+exact checkers. The tests check the delicate algebra, not the infinite
+theorem by finite extrapolation. The manuscript gives the full quantifiers
+and finite recursion; one universal dimension threshold is existential
+from the imported asymptotic bound, with no practical value claimed.
+
+[Primary source and attribution correction](erdos86/round9/mandatory-edges/PRIMARY-BOUND.md):
+arXiv1201.0209 is by Balogh--Hu--Lidický--Liu, not Baber as mistakenly named
+in one cycle8 bibliography line. Their Theorem1 gives0.6068. The attribution
+is corrected here without silently rewriting the frozen earlier document.
+
+This is a proof draft with AI cross-review, not external human acceptance,
+formal verification, an established novelty claim, or a solution for phases
+of arbitrary degree. No new unrestricted numerical upper bound is claimed.

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "counts": {
+    "Gauss_bruteforce_comparisons": 400,
+    "rank_drop_checks": 800,
+    "quarter_grid_cases": 128,
+    "factor_eliminations": 48
+  },
+  "regular_rank_threshold": 16,
+  "current_dimension": 25,
+  "tau": "1/64",
+  "scope": "Exact checks of algebraic steps only. Not a formal verification of Ramsey/induction or an unrestricted graph theorem."
+}

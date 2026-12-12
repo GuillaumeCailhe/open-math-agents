@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "cases": 1024,
+  "global_combination_rank_lower_bound": 26,
+  "conditioning_codimension": 2,
+  "proved_error_bound": "1/2048",
+  "maximum_actual_grid_error": "5/32768",
+  "positive_cases_above_1_over_64": 269,
+  "ambient_assignments_enumerated": 0,
+  "all_gauge_searches": 0
+}
