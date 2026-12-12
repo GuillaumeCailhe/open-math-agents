@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "moving_core": {
+    "B": 4,
+    "all_odd_squares": 1792,
+    "petal_linear_rank": 6,
+    "core_bilinear_rank": 8,
+    "nonzero_core_shifts": 256,
+    "selected_biases": {
+      "2": "1/16",
+      "4": "1/16"
+    }
+  },
+  "conditional_TV": {
+    "q": 2,
+    "ell": 1,
+    "R": 8,
+    "proved_bound": "3/16",
+    "actual_TV_on_fibres": {
+      "0": "5/64",
+      "1": "1/32"
+    }
+  },
+  "fixed_bias_direction_bound_proved": false,
+  "all_gauge_searches": 0
+}

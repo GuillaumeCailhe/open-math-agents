@@ -249,3 +249,43 @@ The integrating agent read every proof and replayed all four new exact
 checkers. Separate agents cross-reviewed each workshop. Review reports are
 included. This is AI cross-review, not human peer review or formal proof.
 No award, full solution, or scientific priority is asserted.
+
+## Cycle8: a fixed-bias theorem for gated quadratics and an exact reduction
+
+The unrestricted prize conjecture and the all-cubic case remain unsolved.
+The current positive theorem has an affine offset, not an arbitrary quadratic
+offset. No novelty priority, human peer review or award is claimed.
+
+* [Gated-quadratic theorem](erdos86/round8/bias-combinatorics/PROOF.md):
+  C4-free graphs with phases L_i Q_i+ell_i, L_i and ell_i affine and Q_i
+  quadratic of arbitrary rank, have asymptotic density at most1/2. For each
+  fixed positive density threshold only boundedly many directions exceed
+  it, with explicit dimension-independent constants. Ramsey cross-gate
+  patterns replace the unsupported global-alignment step for this class.
+  This adds a class; it does not contain all earlier bounded-parity classes.
+* [Robust closure](erdos86/round8/root-polynomial-factors/PROOF-robust-closure.md):
+  the conclusion survives vanishing mean edge disagreement from that class,
+  even when the approximation graph itself has C4s. No such approximation
+  is asserted for general cubic phases.
+* [Two ordered gates](erdos86/round8/cubic-curvature/REDUCTION-controls.md):
+  the limiting extremal density for all cubic edge phases equals the limit
+  for A_i+P_i B_i+S_i D_i, with quadratic A_i,B_i,D_i and ordered prefix/
+  suffix parities P_i,S_i. Individual fixed-bias controls, finite Ramsey
+  selection and outside-fibre averaging prove this reduction. Their common
+  limiting density is NOT proved to be1/2.
+* [Local affine certificates](erdos86/round8/fixed-bias-structure/PROOF.md):
+  k quadratics without a simultaneous zero admit an affine partition of
+  codimension at most k² on which some original XOR is constantly1.
+  The four-edge case gives16 additional affine queries beyond individual
+  controls. Certificates are pair-dependent and not globally aligned.
+* [Translations and the remaining offset](erdos86/round8/cubic-curvature/README.md):
+  exact conditional-TV bounds handle pair translations of regular quadratic
+  factors. A proved normal form for LQ plus a quadratic offset retains a
+  bounded-parity, positively biased offset, but its missing good-branch
+  edges block the pure-gate matching argument. No removal of that offset.
+
+The integrating agent read the proofs and independently replayed all three
+workshop checkers plus the control-restriction checker. Separate agents
+reviewed the positive theorem, ordered reduction and robust closure. The
+fixed-bias graph examples distinguish individual parity complexity from
+simultaneous alignment; none produces an asymptotic density gap.

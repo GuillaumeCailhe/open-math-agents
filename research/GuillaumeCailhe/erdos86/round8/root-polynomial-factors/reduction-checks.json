@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "cross_vector_patterns": 64,
+  "fibre_identities": 16384,
+  "quadratic_degree_and_own_invariance_checks": 3072,
+  "scope": "Exact algebraic restriction checks; no C4-free two-gate half-density claim."
+}

@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "counts": {
+    "gate_assignments": 2688,
+    "admissible_gate_assignments": 792,
+    "prescribed_functions": 256,
+    "graph_family_cases": 4,
+    "affine_offset_cases": 28672,
+    "unate_functions": 104
+  },
+  "fixed_bias_graph_family": [
+    {
+      "r": 1,
+      "n": 4,
+      "biases": [
+        "3/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "density": "11/16",
+      "first_relevant": 3,
+      "first_Walsh_span_dimension": 3
+    },
+    {
+      "r": 2,
+      "n": 6,
+      "biases": [
+        "5/8",
+        "3/8",
+        "1/4",
+        "1/4",
+        "0",
+        "0"
+      ],
+      "density": "5/8",
+      "first_relevant": 5,
+      "first_Walsh_span_dimension": 5
+    },
+    {
+      "r": 3,
+      "n": 8,
+      "biases": [
+        "9/16",
+        "7/16",
+        "1/4",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "density": "19/32",
+      "first_relevant": 7,
+      "first_Walsh_span_dimension": 7
+    },
+    {
+      "r": 4,
+      "n": 10,
+      "biases": [
+        "17/32",
+        "15/32",
+        "1/4",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "density": "23/40",
+      "first_relevant": 9,
+      "first_Walsh_span_dimension": 9
+    }
+  ],
+  "scope": "Small exact regressions supporting the written all-dimension proof; no global extremal or novelty claim."
+}
