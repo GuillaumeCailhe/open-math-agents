@@ -92,3 +92,20 @@ The independently audited factor-class scanner completed every order through6553
 ## A further exact Q5 test
 
 For one Q5 signing obtained by flipping one edge of the fully frustrated signing, bipartite conditioning reduces the whole gauge orbit to65536 candidates. An independent enumeration of1048576 reduced cases certifies the maximum55 edges and all3632 maximizers; their square defect D ranges from-2 to0. The integrating agent reviewed both reductions and reran the independent checker. This supports the still-open gauge criterion in that one orbit only; it is not an exhaustive Q5 result or an asymptotic solution. See `erdos86/gauge-q5-one-defect/`.
+
+## Round5: general proofs under explicit hypotheses, not a prize solution
+
+The unrestricted problem86 remains open in this draft. A new all-dimensional
+[cycle-incidence argument](erdos86/round5/spectral-repair/README.md) rules out
+repairing arbitrary C4-free graphs into the odd-square class by deleting a
+vanishing fraction of cube edges: level-pair graphs already require deletion
+of at least1/16 of all cube edges, asymptotically at least1/12. These graphs
+have density1/2 and both colors C4-free, so the obstruction does not refute a
+different repair theorem into the larger two-color class or the global gauge
+criterion. A separate agent reviewed the proof; the exact finite checker passed.
+
+The [funding audit and fallback](erdos552/round5/README.md) recheck the original
+100USD offer for552(ii) and the payer's current discretionary/AI policy. No
+new easier alternative met all funding checks. A general irregular defect
+identity is proved and checked; the regular specialization is credited to
+existing work and is not a new solution. No claim or third-party contact was made.

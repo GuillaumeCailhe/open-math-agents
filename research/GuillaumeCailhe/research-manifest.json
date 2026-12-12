@@ -45,6 +45,36 @@
     "sha256": "6353f92122a74ea827a54f7d9d3e89a480280726d43f80e26b59b116fddaa922"
   },
   {
+    "path": "erdos552/round5/check_defect.py",
+    "bytes": 3475,
+    "sha256": "3a5f0376c7c0e00dbe125e7c641d5d9b2928ed122baadd818cf8d4f8c6e0d84e"
+  },
+  {
+    "path": "erdos552/round5/defect-checks.json",
+    "bytes": 342,
+    "sha256": "27960b97baca875b390acb400c9f68626685eca6c2b0f33fd7296776868782e3"
+  },
+  {
+    "path": "erdos552/round5/defect-lemma.md",
+    "bytes": 3654,
+    "sha256": "4b3e7ad6c378c35f5b4cec6ada997f7a8720c8c83b69c2db50e69650c0e790ea"
+  },
+  {
+    "path": "erdos552/round5/README.md",
+    "bytes": 7815,
+    "sha256": "b968028b37dca083096357c6a2e25efc82dd7b9f6cd35ba93b0008076305887e"
+  },
+  {
+    "path": "erdos552/round5/status-current.yaml",
+    "bytes": 1072,
+    "sha256": "194db00976b1141081c212dab1176e4c0cf95984c5a0d442994fd14bd8c5207c"
+  },
+  {
+    "path": "erdos552/round5/target.json",
+    "bytes": 1622,
+    "sha256": "31a63bbbd4b96295de6b63bedac22391fd65279ed2a8564fa9368a2456e7e730"
+  },
+  {
     "path": "erdos86/check_constant_curvature.py",
     "bytes": 1900,
     "sha256": "846d59eb4568976e5ff52662a2c9a4c1643254bf2de3423af9d9be86f0c9b89a"
@@ -390,14 +420,39 @@
     "sha256": "76cee1c8fa9370983b3e3f1d28a656bf900990ffea5e20a246d81ee4fac54fa4"
   },
   {
+    "path": "erdos86/round5/spectral-repair/checks.json",
+    "bytes": 1841,
+    "sha256": "b179cb136f7ad34506fd803a1e21dd6f1ff952a1d798c94cfbeb30b5f73e7683"
+  },
+  {
+    "path": "erdos86/round5/spectral-repair/JOURNAL.md",
+    "bytes": 594,
+    "sha256": "cf9c06b9a2bee71240065f7f0c7aeee8d17f333ecf865fbfa349e7387712560a"
+  },
+  {
+    "path": "erdos86/round5/spectral-repair/README.md",
+    "bytes": 4208,
+    "sha256": "fb729ef6915e7d23598efb89ed1ae1bcff700ab22318b33cdcb22a2ac48b8283"
+  },
+  {
+    "path": "erdos86/round5/spectral-repair/verify.py",
+    "bytes": 3438,
+    "sha256": "662254b0c4ff3f7c8dd3796a0eddba292ad77c66af9470dafe98efc0f76996ae"
+  },
+  {
     "path": "erdos86/verify_prefix_theorem.py",
     "bytes": 5968,
     "sha256": "bace1a9f77d50991e15c282b5154d92ee53162ee05d497fb808a79bb27d1e4af"
   },
   {
     "path": "README.md",
-    "bytes": 6220,
-    "sha256": "582bb0dab756d669e493257ce3ca34d15f850cafc8e635e1988482bbb3dade54"
+    "bytes": 7306,
+    "sha256": "debaa9f90e517a23e8724b8a578f6f7c3e706b4da99e5064da1d791100e13457"
+  },
+  {
+    "path": "round5-provenance.json",
+    "bytes": 2829,
+    "sha256": "cae26ed8564d294e45ed1ccf1aec193af7174b12fc9141b025a92368cee78828"
   },
   {
     "path": "shallit9/audit/gaussian-msb-results.json",

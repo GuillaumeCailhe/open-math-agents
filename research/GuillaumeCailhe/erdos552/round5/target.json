@@ -1,0 +1,45 @@
+{
+  "checked_date": "2026-12-12",
+  "selected_target": "Erdos552(ii)",
+  "historical_amount": {
+    "currency": "USD",
+    "amount": 100,
+    "original_offer_verified": true,
+    "source": "https://www.renyi.hu/~p_erdos/1989-32.pdf",
+    "pages": [
+      88,
+      89
+    ],
+    "year": 1989
+  },
+  "current_sponsor_policy": {
+    "sponsor": "Combinatorics Foundation",
+    "source": "https://www.combinatoricsfoundation.org/erd%C5%91s-problems",
+    "verified_today": true,
+    "published_original_offer_required": true,
+    "reputable_mathematics_peer_review_required": true,
+    "community_acceptance_required": true,
+    "no_prior_comparable_journal_solution": true,
+    "discretion": "all, part, or none; no legal requirement",
+    "ai": "Minimal human contribution implies small share; exact share unspecified; policy mutable",
+    "claim_procedure": "After satisfying requirements, contact Steve Butler with offer and solution-publication documentation; no contact performed.",
+    "guaranteed_payment": false
+  },
+  "status": {
+    "current_primary_register": "open",
+    "register_status_date": "2025-08-31",
+    "register_fetched_today": true,
+    "full_resolution_found_in_bounded_primary_literature_search": false,
+    "absence_of_solution_certified": false
+  },
+  "actionable_work": {
+    "file": "defect-lemma.md",
+    "test": "check_defect.py",
+    "test_status": "PASS",
+    "new_solution": false,
+    "novelty_claim": false,
+    "remaining_gap": "No mechanism proving unbounded normalized excess along infinitely many degrees."
+  },
+  "alternative_new_prize_confirmed": false,
+  "external_mutations": 0
+}

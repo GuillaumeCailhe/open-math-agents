@@ -1,0 +1,55 @@
+{
+  "scope": "Historical hashes in run records describe raw execution bytes. Published notes and scripts are normalized to UTF8/LF. No arithmetic source bodies are altered.",
+  "files": [
+    {
+      "path": "erdos86/round5/spectral-repair/README.md",
+      "original_raw_sha256": "fb729ef6915e7d23598efb89ed1ae1bcff700ab22318b33cdcb22a2ac48b8283",
+      "published_utf8_lf_sha256": "fb729ef6915e7d23598efb89ed1ae1bcff700ab22318b33cdcb22a2ac48b8283"
+    },
+    {
+      "path": "erdos86/round5/spectral-repair/JOURNAL.md",
+      "original_raw_sha256": "cf9c06b9a2bee71240065f7f0c7aeee8d17f333ecf865fbfa349e7387712560a",
+      "published_utf8_lf_sha256": "cf9c06b9a2bee71240065f7f0c7aeee8d17f333ecf865fbfa349e7387712560a"
+    },
+    {
+      "path": "erdos86/round5/spectral-repair/verify.py",
+      "original_raw_sha256": "662254b0c4ff3f7c8dd3796a0eddba292ad77c66af9470dafe98efc0f76996ae",
+      "published_utf8_lf_sha256": "662254b0c4ff3f7c8dd3796a0eddba292ad77c66af9470dafe98efc0f76996ae"
+    },
+    {
+      "path": "erdos86/round5/spectral-repair/checks.json",
+      "original_raw_sha256": "c45c3ae5ade608517f104ba7ccda23573eb22c5d0a51a0bd5fbd7a291619dab7",
+      "published_utf8_lf_sha256": "b179cb136f7ad34506fd803a1e21dd6f1ff952a1d798c94cfbeb30b5f73e7683"
+    },
+    {
+      "path": "erdos552/round5/README.md",
+      "original_raw_sha256": "b968028b37dca083096357c6a2e25efc82dd7b9f6cd35ba93b0008076305887e",
+      "published_utf8_lf_sha256": "b968028b37dca083096357c6a2e25efc82dd7b9f6cd35ba93b0008076305887e"
+    },
+    {
+      "path": "erdos552/round5/target.json",
+      "original_raw_sha256": "31a63bbbd4b96295de6b63bedac22391fd65279ed2a8564fa9368a2456e7e730",
+      "published_utf8_lf_sha256": "31a63bbbd4b96295de6b63bedac22391fd65279ed2a8564fa9368a2456e7e730"
+    },
+    {
+      "path": "erdos552/round5/status-current.yaml",
+      "original_raw_sha256": "194db00976b1141081c212dab1176e4c0cf95984c5a0d442994fd14bd8c5207c",
+      "published_utf8_lf_sha256": "194db00976b1141081c212dab1176e4c0cf95984c5a0d442994fd14bd8c5207c"
+    },
+    {
+      "path": "erdos552/round5/defect-lemma.md",
+      "original_raw_sha256": "4b3e7ad6c378c35f5b4cec6ada997f7a8720c8c83b69c2db50e69650c0e790ea",
+      "published_utf8_lf_sha256": "4b3e7ad6c378c35f5b4cec6ada997f7a8720c8c83b69c2db50e69650c0e790ea"
+    },
+    {
+      "path": "erdos552/round5/check_defect.py",
+      "original_raw_sha256": "3a5f0376c7c0e00dbe125e7c641d5d9b2928ed122baadd818cf8d4f8c6e0d84e",
+      "published_utf8_lf_sha256": "3a5f0376c7c0e00dbe125e7c641d5d9b2928ed122baadd818cf8d4f8c6e0d84e"
+    },
+    {
+      "path": "erdos552/round5/defect-checks.json",
+      "original_raw_sha256": "9480929d14676ca9ee7c480fb0b887211f05946d9212a9e0e93e397e75719163",
+      "published_utf8_lf_sha256": "27960b97baca875b390acb400c9f68626685eca6c2b0f33fd7296776868782e3"
+    }
+  ]
+}
