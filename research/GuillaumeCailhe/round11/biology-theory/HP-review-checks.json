@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "valid_fixtures": 89,
+  "rejected_invalid_fixtures": 10,
+  "rejection_categories": [
+    "return-to-start",
+    "repeated-consecutive",
+    "nonunit-axis",
+    "diagonal",
+    "wrong-length",
+    "third-coordinate",
+    "nonintegral-coordinates",
+    "unknown-absolute-step",
+    "wrong-relative-prefix",
+    "unknown-relative-step"
+  ],
+  "independent_contact_oracle": "grid-neighbor dictionary",
+  "external_fixture_contacts": 42,
+  "verifier_sha256": "0787c5bd56012ce163549b1387a4c81ed1a0f3d96aa01bd11f742d6d41f43640",
+  "assertions_enabled": true,
+  "new_benchmark_record_found": false
+}

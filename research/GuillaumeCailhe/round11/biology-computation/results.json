@@ -1,0 +1,111 @@
+{
+  "client_date": "2026-12-12",
+  "status": "measured baseline; no record or prize",
+  "best": {
+    "S85": 52,
+    "S100a": 47,
+    "S100b": 46
+  },
+  "reference_contacts": {
+    "S85": 53,
+    "S100a": 48,
+    "S100b": 50
+  },
+  "bounds": [
+    {
+      "target": "S85",
+      "H_count": 59,
+      "covalent_HH_bonds": 49,
+      "minimum_row_plus_column": 16,
+      "grid_isoperimetric_upper_contacts": 53,
+      "parity_upper_contacts": 58,
+      "combined_upper_contacts": 53
+    },
+    {
+      "target": "S100a",
+      "H_count": 55,
+      "covalent_HH_bonds": 39,
+      "minimum_row_plus_column": 15,
+      "grid_isoperimetric_upper_contacts": 56,
+      "parity_upper_contacts": 55,
+      "combined_upper_contacts": 55
+    },
+    {
+      "target": "S100b",
+      "H_count": 56,
+      "covalent_HH_bonds": 39,
+      "minimum_row_plus_column": 15,
+      "grid_isoperimetric_upper_contacts": 58,
+      "parity_upper_contacts": 56,
+      "combined_upper_contacts": 56
+    }
+  ],
+  "runs": [
+    {
+      "file": "S100a-baseline-seed11002-result.json",
+      "target": "S100a",
+      "initial_contacts": 0,
+      "best_contacts": 47,
+      "steps": 10000000,
+      "seed": 11002,
+      "search_seconds": 6.373026399989612,
+      "target_beaten": false
+    },
+    {
+      "file": "S100b-baseline-seed11003-result.json",
+      "target": "S100b",
+      "initial_contacts": 0,
+      "best_contacts": 46,
+      "steps": 10000000,
+      "seed": 11003,
+      "search_seconds": 6.861392399994656,
+      "target_beaten": false
+    },
+    {
+      "file": "S85-baseline-seed11001-result.json",
+      "target": "S85",
+      "initial_contacts": 0,
+      "best_contacts": 49,
+      "steps": 1000000,
+      "seed": 11001,
+      "search_seconds": 0.5191901999642141,
+      "target_beaten": false
+    },
+    {
+      "file": "S85-longer-seed11001-result.json",
+      "target": "S85",
+      "initial_contacts": 0,
+      "best_contacts": 52,
+      "steps": 30000000,
+      "seed": 11001,
+      "search_seconds": 17.556769499962684,
+      "target_beaten": false
+    },
+    {
+      "file": "S85-warm-low-seed11011-result.json",
+      "target": "S85",
+      "initial_contacts": 52,
+      "best_contacts": 52,
+      "steps": 100000000,
+      "seed": 11011,
+      "search_seconds": 45.91767910000635,
+      "target_beaten": false
+    }
+  ],
+  "total_proposals": 151000000,
+  "total_search_seconds": 77.22805759991752,
+  "RNA_PR332": {
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "head_sha": "d0efa8da23c7751ae66d6655adc36c3b68db1f14",
+    "review_timeline_comments": 0,
+    "read_only": true
+  },
+  "source_sha256": {
+    "search_hp.py": "85f4111fe15dfc630d1cbf478a15a436edf2d8e7bf1289a482656be3ff23934d",
+    "verify_fold.py": "0787c5bd56012ce163549b1387a4c81ed1a0f3d96aa01bd11f742d6d41f43640",
+    "targets.json": "689af4955bc571fea43c01fca42783ce89525d6e03fc7e3f6535bb7351109808",
+    "target-source.json": "9d1b0c8aa6efaa860b71e88e1bf98bfa323ec78be66954cdd08e7eaf208c9b7d"
+  }
+}

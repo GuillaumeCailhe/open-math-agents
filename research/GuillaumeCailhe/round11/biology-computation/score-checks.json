@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "fixed_first_bond_SAWs_n9": 1479,
+  "native_vs_pairwise_scores": 23664,
+  "invalid_certificates_rejected": 3,
+  "external_S64_contacts": 42,
+  "certificates": [
+    {
+      "file": "S100a-baseline-seed11002-best.json",
+      "contacts": 47
+    },
+    {
+      "file": "S100b-baseline-seed11003-best.json",
+      "contacts": 46
+    },
+    {
+      "file": "S85-baseline-seed11001-best.json",
+      "contacts": 49
+    },
+    {
+      "file": "S85-longer-seed11001-best.json",
+      "contacts": 52
+    }
+  ],
+  "seconds": 2.0598002999904566,
+  "scorer_source_sha256": "85f4111fe15dfc630d1cbf478a15a436edf2d8e7bf1289a482656be3ff23934d"
+}

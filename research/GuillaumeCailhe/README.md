@@ -396,3 +396,30 @@ integrating review. Both exact checkers were independently replayed; local
 Python dependencies are included. These remain proof drafts with AI review,
 not external human acceptance, formal verification or an established claim
 of novelty. No unrestricted numerical bound or prize solution is asserted.
+
+
+## Cycle11: biology and exact circuit components
+
+The earlier cubic/quartic-subclass drafts are preserved. Unrestricted
+Erdős86 remains open in our work; no award earned. New independent fronts:
+
+* [1-Dollo audit](round11/biology-theory/RESEARCH.md): detailed reconstruction
+  of the existing PR340 author's closure/recognition proof, explicitly
+  credited, plus an independent exhaustive small oracle. No new competing
+  priority, formal Lean completion or hosted acceptance is claimed.
+* [HP folding](round11/biology-computation/README.md): published abstract
+  H/P targets, exact independent certificate checking and bounded heuristic
+  searches. See the report for scores versus existing best folds; no
+  record or cash reward is inferred from a valid local fold.
+* [Finite-field circuit](round11/quantum-circuits/README.md): exact
+  GF(2^12) multiply-accumulate with42CCX,1236CX,36qubits,zero scratch.
+  All16,777,216operand pairs checked by exact packed gate simulation for
+  two accumulators, with an algebraic proof for arbitrary accumulator.
+  No official full-decoder score or competition eligibility established.
+* [Prize screening](round11/PRIZE-STATUS.md): distinguishes historical
+  offers, closed/ineligible leads, unconfirmed cash and a conditional
+  computational competition. No advertised pool is counted as money earned.
+
+Cross-reviews are by AI agents, not external scientific acceptance. The
+initial GF512 circuit is retained with the correction that DQI uses12bits.
+Private participant eligibility context is not included in this tree.

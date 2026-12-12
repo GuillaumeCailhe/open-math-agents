@@ -1,0 +1,202 @@
+{
+  "repository": "lefttosolve-bio/left-to-solve-biology",
+  "index_read_date": "2026-12-12",
+  "entries": [
+    {
+      "name": "and-net-attractive-cycle-local-negative-cycle.json",
+      "sha": "f7f6ba34a7e09af30eac2824488eca33d05e9d61"
+    },
+    {
+      "name": "and-net-no-local-negative-cycle-no-fixed-point-min-dimension.json",
+      "sha": "5ade8e120f48fea1ac736d874c73b3f0c1c9aba1"
+    },
+    {
+      "name": "bd-reducers-of-fixation-exist.json",
+      "sha": "daf3b7658655085fc3174d0f9de515c1b451d686"
+    },
+    {
+      "name": "chvatal-sankoff-dna-alphabet.json",
+      "sha": "532f8e44e3e4610936939bb78eb26ab7b4b13e86"
+    },
+    {
+      "name": "competitive-lv3-limit-cycles.json",
+      "sha": "0ea8875e346809e54e620c60bad818bc043264a3"
+    },
+    {
+      "name": "contact-process-z2-critical-rate-lower-bound.json",
+      "sha": "3161275754d9be7ae581014308d1ab9f0873d7c6"
+    },
+    {
+      "name": "ctln-target-free-clique-smallest-counterexample.json",
+      "sha": "a17965e197369b8e9b967a044c135b177627f949"
+    },
+    {
+      "name": "cubic-kolmogorov-hilbert-number.json",
+      "sha": "63c1177556ef3e3230c4186b1f15eb190288fa7d"
+    },
+    {
+      "name": "dna-codes-constant-gc-content.json",
+      "sha": "92759e986969e0850c3e4885d9b9727512a114c9"
+    },
+    {
+      "name": "dna-edit-distance-codes-short.json",
+      "sha": "8ad40c77f76fa270d617c3ae97481c3a01aeeca3"
+    },
+    {
+      "name": "eden-fpp-time-constant-z2.json",
+      "sha": "48f69b83bb9c416cc0f4a3bad692bf0ada28245f"
+    },
+    {
+      "name": "ell-graph-suppressors-moran-bd.json",
+      "sha": "86ce3d04471417fd37712688eeea7bb034595ad5"
+    },
+    {
+      "name": "feliu-helmer-one-reversible-reaction-three-steady-states.json",
+      "sha": "1203c0f99bafdb545a5945056d143fb5fd01240e"
+    },
+    {
+      "name": "glucose-insulin-sdm-global-stability.json",
+      "sha": "ae85c662adb8d3595c82c1ff2d7a841c8e2ae579"
+    },
+    {
+      "name": "group-testing-hu-hwang-wang-cutoff.json",
+      "sha": "8a04a7791293fa298440f4a0da3d62eaaa30ffc5"
+    },
+    {
+      "name": "hexagonal-grid-firefighter-one-per-turn.json",
+      "sha": "dd90e08104aeac3b647680a7e2a3936822f40644"
+    },
+    {
+      "name": "hodgkin-huxley-fold-of-cycles.json",
+      "sha": "a4d994c6ab17948b7e3882b0b04b5bb74a569f56"
+    },
+    {
+      "name": "household-herd-immunity-hd-exceeds-hc.json",
+      "sha": "eacf6d131f70caa238896d7e6cf6a15e77c6826c"
+    },
+    {
+      "name": "hp-2d-square-benchmark-100mers.json",
+      "sha": "e999c823c9389c6963cbf3f91e0a10666e519579"
+    },
+    {
+      "name": "klarner-constant-lattice-animals.json",
+      "sha": "ec4bec380d2874745557ecc4eb46c77a5ef33e52"
+    },
+    {
+      "name": "leslie-holling-iii-limit-cycles.json",
+      "sha": "8cac46d86170997d23249a443b6f325d6e04ed21"
+    },
+    {
+      "name": "luria-delbruck-dsd-threshold.json",
+      "sha": "e3bd8bb61d8981d124f4bd2122f927417e1b94b1"
+    },
+    {
+      "name": "mackey-glass-decreasing-local-implies-global.json",
+      "sha": "fc6c583418e46ef2b0ce0758fc2d831f5ac0b413"
+    },
+    {
+      "name": "max-number-of-ess.json",
+      "sha": "1f5437adbd3f6f0971f0deca7e9e2a2cbf671265"
+    },
+    {
+      "name": "minimizer-density-lower-bound-dna.json",
+      "sha": "1d3e6ae915ca4224b7f3c5f7964d187017c79045"
+    },
+    {
+      "name": "mp-distance-number-of-states.json",
+      "sha": "845ef6920ebc58ba91411a72f13292edbf6265a2"
+    },
+    {
+      "name": "multitype-final-size-detailed-balance-k3.json",
+      "sha": "7255d60e08b8444c2c78ec2bb544451ea70f72ba"
+    },
+    {
+      "name": "n-site-phosphorylation-2n-1-steady-states.json",
+      "sha": "3798ef827805cbd07c5e66a28f743563d0a200cf"
+    },
+    {
+      "name": "nicholson-blowflies-smith-conjecture.json",
+      "sha": "20fd0ce248e9fac30bfd8105c203d8fa64d101bf"
+    },
+    {
+      "name": "nimfa-sis-decay-complete-graph-bound.json",
+      "sha": "78a22a0be5c977e1e5b004ccfc54c135c94e5300"
+    },
+    {
+      "name": "nk-model-uniform-local-maxima-growth-constant.json",
+      "sha": "a352bdc6b5bc2dc90146bed072a3f11b7aff6ba1"
+    },
+    {
+      "name": "oncolytic-virotherapy-abernathy-conjecture.json",
+      "sha": "ec13e38ed4e31fb98655583a59ee05de62f116fa"
+    },
+    {
+      "name": "perfect-phylogeny-local-obstructions-four-states.json",
+      "sha": "929eea89b7b26f1ce4279eca476926a73babea0c"
+    },
+    {
+      "name": "persistent-phylogeny-1-dollo-complexity.json",
+      "sha": "2169a0e51b9e31625cf1898e319351c491c4c5ba"
+    },
+    {
+      "name": "planar-mass-action-hilbert-number.json",
+      "sha": "ec604fa3606853ec5f1a253c9b9fef65b15b831e"
+    },
+    {
+      "name": "prion-general-incidence-global-stability.json",
+      "sha": "4aec8ef71e3d73ce34077af9fbdc6194e0087d25"
+    },
+    {
+      "name": "random-edge-auso-semismooth-fitness-landscape.json",
+      "sha": "fab73d51fd8d03892e29256345a34d98346e626b"
+    },
+    {
+      "name": "random-rna-max-base-pairs-constant.json",
+      "sha": "9938ffcfeb58902f7dcaf211289c67787deaec0e"
+    },
+    {
+      "name": "ranked-spr-hspr-diameter.json",
+      "sha": "f162489c7d00b017668c49e01c85940df19d65b5"
+    },
+    {
+      "name": "ross-macdonald-waning-immunity-global-stability.json",
+      "sha": "a22df7b7c3fe081ef6905138c49d3a74a617916c"
+    },
+    {
+      "name": "sairs-global-stability-conjecture.json",
+      "sha": "16993696d721b209b71e49fa0921183047cf1b27"
+    },
+    {
+      "name": "semple-steel-threshold-six-states.json",
+      "sha": "19e01f4eb10dcfc0a60d4f29310e25265f7af8b2"
+    },
+    {
+      "name": "sirs-nonmonotone-saturated-incidence-four-limit-cycles.json",
+      "sha": "79733dd8ba0f77616b525c1698b376cce406d948"
+    },
+    {
+      "name": "sirs-power-incidence-hopf-cyclicity-six.json",
+      "sha": "cb7c71a335a4d945ed542817f358e42d91503300"
+    },
+    {
+      "name": "smoluchowski-self-similar-uniqueness.json",
+      "sha": "f81c29a90a108701784cb427d8ce0d3ee5d8b972"
+    },
+    {
+      "name": "tanglegram-maximum-crossing-number.json",
+      "sha": "890cae606bc884d5c47a8504b0110569354c9745"
+    },
+    {
+      "name": "transposition-diameter-s18.json",
+      "sha": "3a727ec07592908d2b175eae0f0fdeabb93abc2a"
+    },
+    {
+      "name": "unknotting-number-10-crossing-knots.json",
+      "sha": "27a059fd8aa469ffd22e89a67899410915ab3395"
+    },
+    {
+      "name": "wilhelm-heinrich-oscillator-unique-limit-cycle.json",
+      "sha": "784f1d2d8210ecd6ff5e4bf2f87f87eac0d4f734"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "closure_equivalence_instances": 10956,
+  "recognizer_instances": 10956,
+  "incompatible_instances": 488,
+  "event_tree_witnesses": 10468,
+  "coverage": [
+    {
+      "n": 1,
+      "support_families": 2,
+      "prescribed_families": 2,
+      "instances": 4
+    },
+    {
+      "n": 2,
+      "support_families": 8,
+      "prescribed_families": 7,
+      "instances": 56
+    },
+    {
+      "n": 3,
+      "support_families": 64,
+      "prescribed_families": 26,
+      "instances": 1664
+    },
+    {
+      "n": 4,
+      "support_families": 577,
+      "prescribed_families": 16,
+      "instances": 9232
+    }
+  ],
+  "elapsed_seconds": 0.718816,
+  "taxa_max": 4,
+  "all_n_proof_is_separate": true,
+  "external_code_imported": false,
+  "large_scans": 0
+}

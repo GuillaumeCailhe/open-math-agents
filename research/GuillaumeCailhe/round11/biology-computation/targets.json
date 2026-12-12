@@ -1,0 +1,35 @@
+{
+  "S85": {
+    "sequence": "HHHHPPPPHHHHHHHHHHHHPPPPPPHHHHHHHHHHHHPPPHHHHHHHHHHHHPPPHHHHHHHHHHHHPPPHPPHHPPHHPPHPH",
+    "length": 85,
+    "sha256": "84ab37fca4d4012eb48dcf98e6e4f2104bbe3f34b5dc84983b4d86555d9dc3a7",
+    "published_rle": "4H 4P 12H 6P 12H 3P 12H 3P 12H 3P 1H 2P 2H 2P 2H 2P 1H 1P 1H",
+    "published_contacts": 53,
+    "target_contacts": 54,
+    "elementary_parity_contact_upper": 58
+  },
+  "S100a": {
+    "sequence": "PPPPPPHPHHPPPPPHHHPHHHHHPHHPPPPHHPPHHPHHHHHPHHHHHHHHHHPHHPHHHHHHHPPPPPPPPPPPHHHHHHHPPHPHHHPPPPPPHPHH",
+    "length": 100,
+    "sha256": "c12edf6dc926ab0a8b9984e41e3f15108449827f85ccb513fd2aa3bc6c0af5ee",
+    "published_rle": "6P 1H 1P 2H 5P 3H 1P 5H 1P 2H 4P 2H 2P 2H 1P 5H 1P 10H 1P 2H 1P 7H 11P 7H 2P 1H 1P 3H 6P 1H 1P 2H",
+    "published_contacts": 48,
+    "target_contacts": 49,
+    "elementary_parity_contact_upper": 55
+  },
+  "S100b": {
+    "sequence": "PPPHHPPHHHHPPHHHPHHPHHPHHHHPPPPPPPPHHHHHHPPHHHHHHPPPPPPPPPHPHHPHHHHHHHHHHHPPHHHPHHPHPPHPHHHPPPPPPHHH",
+    "length": 100,
+    "sha256": "ca534082d678e4a34b1e1353621c2e6e8239a4146ca17a5b3dcdc88e5982ff7a",
+    "published_rle": "3P 2H 2P 4H 2P 3H 1P 2H 1P 2H 1P 4H 8P 6H 2P 6H 9P 1H 1P 2H 1P 11H 2P 3H 1P 2H 1P 1H 2P 1H 1P 3H 6P 3H",
+    "published_contacts": 50,
+    "target_contacts": 51,
+    "elementary_parity_contact_upper": 56
+  },
+  "S64-fixture": {
+    "sequence": "HHHHHHHHHHHHPHPHPPHHPPHHPPHPPHHPPHHPPHPPHHPPHHPPHPHPHHHHHHHHHHHH",
+    "relative_fold": "ggslsrrsllrsrrlrlrrllrrllrrlrrllrrllrrlrrllrrllrrlrlrrsrlssslsll",
+    "published_contacts": 42,
+    "source": "https://www.cs.ubc.ca/labs/algorithms/Projects/REMC-HPPFP/README.txt"
+  }
+}

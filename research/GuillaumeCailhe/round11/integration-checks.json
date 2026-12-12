@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "biology_phylogeny": {
+    "status": "PASS",
+    "closure_equivalence_instances": 10956,
+    "recognizer_instances": 10956,
+    "incompatible_instances": 488,
+    "event_tree_witnesses": 10468,
+    "coverage": [
+      {
+        "n": 1,
+        "support_families": 2,
+        "prescribed_families": 2,
+        "instances": 4
+      },
+      {
+        "n": 2,
+        "support_families": 8,
+        "prescribed_families": 7,
+        "instances": 56
+      },
+      {
+        "n": 3,
+        "support_families": 64,
+        "prescribed_families": 26,
+        "instances": 1664
+      },
+      {
+        "n": 4,
+        "support_families": 577,
+        "prescribed_families": 16,
+        "instances": 9232
+      }
+    ],
+    "elapsed_seconds": 0.718816,
+    "taxa_max": 4,
+    "all_n_proof_is_separate": true,
+    "external_code_imported": false,
+    "large_scans": 0
+  },
+  "hp_independent_review": {
+    "status": "PASS",
+    "valid_fixtures": 89,
+    "rejected_invalid_fixtures": 10,
+    "rejection_categories": [
+      "return-to-start",
+      "repeated-consecutive",
+      "nonunit-axis",
+      "diagonal",
+      "wrong-length",
+      "third-coordinate",
+      "nonintegral-coordinates",
+      "unknown-absolute-step",
+      "wrong-relative-prefix",
+      "unknown-relative-step"
+    ],
+    "independent_contact_oracle": "grid-neighbor dictionary",
+    "external_fixture_contacts": 42,
+    "verifier_sha256": "0787c5bd56012ce163549b1387a4c81ed1a0f3d96aa01bd11f742d6d41f43640",
+    "assertions_enabled": true,
+    "new_benchmark_record_found": false
+  },
+  "gf512": {
+    "tower_c0": 1,
+    "tower_c1": 2,
+    "theta": 38,
+    "modulus": 529,
+    "evaluation_points": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "basis_columns": [
+      1,
+      38,
+      386,
+      146,
+      276,
+      435,
+      484,
+      140,
+      246
+    ],
+    "register_qubits": 27,
+    "scratch_qubits": 0,
+    "gates": {
+      "CX": 674,
+      "CCX": 30
+    },
+    "baseline_karatsuba_ccx": 43,
+    "checks": {
+      "tensor_pairs": 262144,
+      "packed_circuit_trajectories": 524288,
+      "failures": 0,
+      "arbitrary_accumulator": "termwise exact conjugation proof; exhaustive c=0,511",
+      "input_restoration": true,
+      "nonzero_phase_gates": 0
+    },
+    "seconds": 2.243814699992072,
+    "official_verifier_run": false,
+    "competition_eligibility": "unverified",
+    "full_benchmark_improvement": "not measured"
+  },
+  "gf4096": {
+    "modulus": 4179,
+    "tower_coefficients": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "theta": 1582,
+    "basis_columns": [
+      1,
+      1582,
+      2735,
+      829,
+      1592,
+      1227,
+      3720,
+      2065,
+      2989,
+      1101,
+      868,
+      1664
+    ],
+    "evaluation_points": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "register_qubits": 36,
+    "scratch_qubits": 0,
+    "gates": {
+      "CX": 1236,
+      "CCX": 42
+    },
+    "generic_library_karatsuba_ccx": 63,
+    "paper_reported_gf12_multiplier_ccx": 51,
+    "checks": {
+      "independent_bilinear_basis_pairs": 144,
+      "packed_operand_pairs": 16777216,
+      "packed_circuit_trajectories": 33554432,
+      "accumulator_initials": [
+        0,
+        4095
+      ],
+      "failures": 0,
+      "input_restoration": true,
+      "arbitrary_accumulator": "exact termwise conjugation proof",
+      "quantum_phases": "X/CX/CCX only, exact phase-free permutation"
+    },
+    "seconds": 3.2816894000279717,
+    "official_verifier_run": false,
+    "competition_eligibility": "unverified",
+    "full_benchmark_improvement": "not measured"
+  },
+  "kmx_export": {
+    "lines": 1318,
+    "sha256": "72bb0b96fc860221784eb70fe89c42de35ad276ff460f1fbfd15ad3dc7d38a1d",
+    "official_parser_run": false
+  },
+  "rna_ci_rechecked": {
+    "head": "d0efa8da23c7751ae66d6655adc36c3b68db1f14",
+    "workflow_id": 48955243060,
+    "status": "completed",
+    "conclusion": "action_required"
+  },
+  "new_biology_cash_prize_verified": false,
+  "competition_eligibility_verified": false,
+  "full_quantum_benchmark_run": false,
+  "unrestricted_erdos86_solved": false,
+  "prize_earned": 0
+}
